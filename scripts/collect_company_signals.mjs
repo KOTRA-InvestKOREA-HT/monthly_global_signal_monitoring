@@ -26,7 +26,10 @@ import { COLLECTION_SETTINGS, newsDigestInputs } from './collection_args.mjs';
 //      AEM 모델은 AEM 호스트(qualcomm.com)에서만 본다. 받아 둔 체크포인트의 차단 페이지 본문을 다시 쓰지 않게 버전을 올린다.
 // v21: 앞자리가 12를 넘는 슬래시 날짜(27/10/2025)를 일-월-연으로 읽고, 링크가 0개인 공식 페이지를 page_empty 오류로 남기며,
 //      찾아낸 피드를 한 번만 받는다(실패가 호스트 쉼을 부르지 않는다). 받아 둔 체크포인트의 날짜 미상 행·빠진 오류를 다시 쓰지 않게 올린다.
-export const CONTENT_COLLECTION_VERSION = 'article-body-v21-empty-page';
+// v22: 본문에 기업 이름이 한 번도 없거나 동명 기업 문맥인 외부 기사를 내보내기 전에 빼고, 본문·제목의 이름 있는 HTML
+//      엔티티를 풀고, 로그인 화면을 본문에서 빼고, Google News 날짜를 aggregator_feed 로 따로 적는다. 본문 글자와 날짜 출처가
+//      바뀌므로 진행 중인 달에 올리면 그 달 수집·판정이 다시 돈다. 달이 바뀐 뒤 배포하면 비용이 없다.
+export const CONTENT_COLLECTION_VERSION = 'article-body-v22-body-entity';
 // 기업당 사업동향 탐색 후보 상한과 운영 수집 인자는 collection_args.mjs 에 있다. 판정 파이프라인이 이 파일에서
 // 읽어 가므로 다시 내보낸다.
 export { TREND_DISCOVERY_PER_COMPANY, collectorCommand, newsDigestInputs } from './collection_args.mjs';
@@ -294,8 +297,27 @@ function decodeXml(value = "") {
     .replace(/&amp;/g, "&");
 }
 
+// 받은 주소가 로그인·동의 화면인지. 발행사가 상세 페이지 대신 이런 화면으로 넘기면 본문 자리에 화면 문구가 남는다.
+// 9월 Hitachi Metals 행은 facebook.com/login 의 꼬리말("Create ad … Cookies … Terms")이 본문으로 판정까지 넘어갔다.
+// 주소로만 좁게 본다. "subscribe-login" 같은 경로는 넣지 않는다. 그 페이지에는 실제 기사 도입부가 함께 실린다.
+export function loginWallPage(url) {
+  let parsed;
+  try {
+    parsed = new URL(String(url || ""));
+  } catch {
+    return false;
+  }
+  const host = parsed.hostname.toLowerCase();
+  const pathname = parsed.pathname.toLowerCase();
+  if (/(?:^|\.)facebook\.com$/.test(host) && /^\/login(?:\/|\.php|$)/.test(pathname)) return true;
+  if (host === "accounts.google.com" || /^consent\./.test(host)) return true;
+  return /^\/(?:login|signin|sign-in)\/?$/.test(pathname) && parsed.searchParams.has("next");
+}
+
+const decodeHtmlNames = (value = "") => String(value).replace(/&([a-z]+);/gi, (match, name) => HTML_NAMED_ENTITIES[name] ?? match);
+
 function cleanText(value = "") {
-  return decodeXml(value).replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  return decodeHtmlNames(decodeXml(value).replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
 }
 
 // 주석은 태그를 지우는 정규식에 걸리지 않는다. `<!-- <img src=...> -->` 처럼 주석 안에
@@ -313,6 +335,8 @@ function cleanHtmlText(value = "") {
     .replace(/<br\s*\/?>/gi, "\n")
     .replace(/<\/(p|div|li|h[1-6]|tr|section|article|main)>/gi, "\n")
     .replace(/<[^>]+>/g, " ")
+    // 태그를 지운 뒤에 푼다. 먼저 풀면 본문에 글자로 적힌 "&lt;b&gt;" 가 태그로 바뀌어 지워진다.
+    .replace(/&([a-z]+);/gi, (match, name) => HTML_NAMED_ENTITIES[name] ?? match)
     .replace(/\u00a0/g, " ")
     .replace(/[ \t]+/g, " ")
     .replace(/\n\s+/g, "\n")
@@ -391,10 +415,12 @@ function tagAttribute(block, tag, name) {
 // 비어 있는 <description/> 은 이 정규식에 걸리지 않는다(Veolia 피드의 최근 항목이 그렇다).
 const FEED_SUMMARY_TAGS = ["content:encoded", "description", "content", "summary"];
 
-// 요약 안의 HTML 엔티티. decodeXml 은 XML 다섯 개와 숫자 엔티티만 푼다. 피드 요약은 HTML 을 한 번 더 이스케이프해
-// 싣는 일이 많아 &nbsp;·&rsquo; 같은 이름 있는 엔티티가 남는다. 모르는 이름은 그대로 둔다. 인용 대조는
-// normalizeQuote(local_report.mjs)가 Latin-1 엔티티까지 풀어서 하므로, 남아도 근거 확인은 깨지지 않는다.
-const FEED_HTML_ENTITIES = {
+// 이름 있는 HTML 엔티티. decodeXml 은 XML 다섯 개와 숫자 엔티티만 푼다. 예전에는 피드 요약·스크립트 본문에만 이 표를
+// 썼고, 상세 페이지 본문은 기사 ID 가 바뀌지 않게 그대로 두었다. 그 결과 9월 본문 611건 중 213건에 &nbsp;(2,190회)·
+// &rsquo; 같은 엔티티가 글자로 남아 판정 근거와 요약 원문에 섞였다. v22 부터 본문(cleanHtmlText)·제목(cleanText)에도
+// 푼다(수집 버전을 올려 달이 바뀔 때 함께 적용된다). 모르는 이름은 그대로 둔다. 인용 대조는 normalizeQuote(local_report.mjs)가
+// Latin-1 엔티티까지 풀어서 하므로, 남아도 근거 확인은 깨지지 않는다.
+const HTML_NAMED_ENTITIES = {
   nbsp: " ", ensp: " ", emsp: " ", thinsp: " ", lsquo: "‘", rsquo: "’", ldquo: "“", rdquo: "”", sbquo: "‚",
   bdquo: "„", laquo: "«", raquo: "»", ndash: "–", mdash: "—", hellip: "…", bull: "•", middot: "·", trade: "™",
   reg: "®", copy: "©", euro: "€", pound: "£", yen: "¥", deg: "°", times: "×", plusmn: "±", sect: "§",
@@ -404,12 +430,10 @@ const FEED_HTML_ENTITIES = {
 };
 
 // 피드 항목의 요약을 본문 후보 글로 바꾼다. CDATA 를 벗기고, XML 이스케이프를 한 번 풀어 HTML 로 만든 뒤
-// cleanHtmlText 로 태그를 지운다(이때 이중 이스케이프가 한 번 더 풀린다). 상세 페이지 본문 추출(cleanHtmlText·
-// extractArticleText)은 건드리지 않는다. 바꾸면 이미 본문이 있던 기사의 근거 글자가 달라져 기사 ID 가 바뀐다.
+// cleanHtmlText 로 태그를 지운다(이때 이중 이스케이프와 이름 있는 엔티티가 한 번 더 풀린다).
 export function feedSummaryText(raw = "") {
   const unwrapped = String(raw || "").replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1");
   return cleanHtmlText(decodeXml(unwrapped))
-    .replace(/&([a-z]+);/gi, (match, name) => FEED_HTML_ENTITIES[name] ?? match)
     // 워드프레스 피드가 덧붙이는 꼬리말이다. 기사 내용이 아니다.
     .replace(/\s*The post .{1,400}? appeared first on .{1,200}?\.?\s*$/s, "")
     .replace(/[ \t]+/g, " ")
@@ -436,10 +460,9 @@ function feedSummaryBody(summary, contentCharLimit) {
 }
 
 // 스크립트 데이터(Arc·JSON-LD·RSC)에 실린 HTML 을 글로 바꾼다. 이 데이터는 &rsquo;·&nbsp; 같은 이름 있는 엔티티를
-// 그대로 싣는 일이 많아 피드 요약처럼 한 번 더 푼다. 상세 페이지 HTML 추출(cleanHtmlText)은 바꾸지 않는다.
+// 그대로 싣는 일이 많은데, cleanHtmlText 가 태그를 지운 뒤 함께 푼다.
 function embeddedHtmlText(raw = "") {
   return cleanHtmlText(String(raw || ""))
-    .replace(/&([a-z]+);/gi, (match, name) => FEED_HTML_ENTITIES[name] ?? match)
     .replace(/[ \t]+/g, " ")
     .replace(/[ \t]*\n\s*/g, "\n")
     .trim();
@@ -1344,11 +1367,11 @@ function relevantAliases(company) {
 
 // 대체 수집 질의도 사업동향 질의처럼 기간으로 검색 창을 정한다(trendSearchWindow). when:Nd 는 요청 시점에서
 // N일 전이라, 마감 한참 뒤에 돌리면 기간 밖 새 기사가 maxPerSource 자리를 채우고 그 달 기사가 밀려난다.
-export function buildQuery(company, dateRange) {
+export function buildQuery(company, dateRange, sourceConfig = {}) {
   const names = relevantAliases(company);
   let nameClause = names.map((name) => `"${name}"`).join(" OR ");
   if (names.length > 1) nameClause = `(${nameClause})`;
-  return `${nameClause} (${SIGNAL_TERMS.join(" OR ")}) ${trendSearchWindow(dateRange)}`;
+  return `${nameClause} (${SIGNAL_TERMS.join(" OR ")})${queryExclusionClause(company, sourceConfig)} ${trendSearchWindow(dateRange)}`;
 }
 
 // 한국 관련 검색. 대체 수집 질의는 "press release"·"earnings" 같은 신호 낱말로 찾아서, 한국 투자 기사가 검색 결과
@@ -1356,11 +1379,11 @@ export function buildQuery(company, dateRange) {
 // 6건 상한에 잘렸고, 이 질의로는 2번째였다. 영문판 한국 매체도 같은 Google News(영어) 색인에 있다.
 const KOREA_TERMS = ["Korea", "Korean"];
 
-export function buildKoreaQuery(company, dateRange) {
+export function buildKoreaQuery(company, dateRange, sourceConfig = {}) {
   const names = relevantAliases(company);
   let nameClause = names.map((name) => `"${name}"`).join(" OR ");
   if (names.length > 1) nameClause = `(${nameClause})`;
-  return `${nameClause} (${KOREA_TERMS.join(" OR ")}) ${trendSearchWindow(dateRange)}`;
+  return `${nameClause} (${KOREA_TERMS.join(" OR ")})${queryExclusionClause(company, sourceConfig)} ${trendSearchWindow(dateRange)}`;
 }
 
 // 주가 해설. 외부 기사를 늘리면 시세·목표주가·지분 변동 기사가 먼저 자리를 채운다. 9월 수집의 외부 기사에서
@@ -1486,13 +1509,48 @@ export function sameNameCollision(row, company, sourceConfig) {
   return Boolean(rule.requiredForm) && !title.includes(rule.requiredForm);
 }
 
-// 외부 행을 상한 전에 뺄 까닭. 빼지 않으면 빈 문자열이다. 공식 출처 행은 늘 빈 문자열이다.
+// 외부 행을 뺄 까닭. 빼지 않으면 빈 문자열이다. 공식 출처 행은 늘 빈 문자열이다.
+// 상한 전(검색 결과)에는 본문이 없어 1·2·4 만 걸린다. 본문을 받은 뒤의 7·8 은 내보내기 직전 재검사(exportExternalFilter)에서 걸린다.
 export function externalNoiseReason(row, company, sourceConfig) {
   if (!isExternalRow(row)) return "";
   if (routineNotice(row)) return "routine_notice";
   if (marketResearchPromo(row)) return "market_research";
   if (sameNameCollision(row, company, sourceConfig)) return "same_name";
-  return "";
+  return bodyEntityReason(row, company, sourceConfig);
+}
+
+// 7·8. 본문으로 본 대상 기업 여부. company_sources.json 의 external_news_body_checks 에 기업별로
+// { case_sensitive, namesake_terms, identity_terms } 를 적는다. 적지 않은 기업도 7 은 본다.
+// 7. 제목과 본문 어디에도 기업을 부르는 이름(companyTitleNames 와 표시명)이 없으면 그 기업 기사가 아니다. 9월 외부 기사 가운데
+//    이렇게 빠질 행 27건을 하나씩 열어 보니 모두 다른 회사 기사였다("£3m Celtic Star …"(3M), Leonardo DRS 의 KDDX 추진체(Airbus)).
+//    한 번이라도 나오면 남긴다. 한 번 언급된 행을 빼면 승인된 실제 기사(Tata–JSR 포토레지스트 계약, Umicore 울산 합작)가 사라졌다.
+//    제목에 이름을 요구하지 않는 것도 같은 까닭이다. 9월 승인 기사 20행이 제목에 기업명을 달지 않았다.
+//    case_sensitive 기업(3M·JSR 등)은 이름을 대소문자까지 맞춘다. "£3m" 은 3M 이 아니다.
+// 8. 본문에 동명 기업 표현(namesake_terms)이 있고 대상 기업 표현(identity_terms)이 하나도 없으면 동명 기업 기사다.
+//    제목 규칙(4)은 "Merck" 만 쓴 Merck & Co 기사를 못 가른다. 9월 Keytruda·SciBrunch·안약 기사 3건이 Merck(KGaA) 행으로 들어왔다.
+// 본문이 없으면 보지 않는다. 본문 없는 기사는 승인되지 않지만 제목은 후속 확인 목록의 단서로 남는다.
+function bodyCheck(company, sourceConfig) {
+  return sourceConfig?.external_news_body_checks?.[company?.company] || {};
+}
+
+export function bodyEntityReason(row, company, sourceConfig) {
+  if (!isExternalRow(row) || !hasArticleBody(row)) return "";
+  const check = bodyCheck(company, sourceConfig);
+  const text = `${row.title || ""}\n${row.content_text || row.content_excerpt || ""}`;
+  const mentions = (terms, caseSensitive) => terms.some((term) => {
+    const escaped = String(term).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp(`(?:^|[^A-Za-z0-9])${escaped}(?:$|[^A-Za-z0-9])`, caseSensitive ? "" : "i").test(text);
+  });
+  if (mentions(check.namesake_terms || [], false) && !mentions(check.identity_terms || [], false)) return "same_name_context";
+  const names = [...companyTitleNames(company, sourceConfig), company?.display_name].filter(Boolean);
+  return mentions(names, check.case_sensitive === true) ? "" : "target_not_mentioned";
+}
+
+// Google 질의에서 빼는 표현(company_sources.json 의 external_news_query_exclusions). 결과가 RSS 상한(약 100건)에 닿는
+// 기업은 동명 기사가 그 자리를 먼저 채운다. 상한 전 거르기(4)는 받은 것 안에서만 고르므로 처음부터 덜 받는다.
+export function queryExclusionClause(company, sourceConfig) {
+  const terms = sourceConfig?.external_news_query_exclusions?.[company?.company] || [];
+  return terms.map((term) => ` -"${String(term).replace(/"/g, "")}"`).join("");
 }
 
 // 3. 제목에 기업을 부르는 이름. 표시명·별칭·검색용 이름에 company_sources.json 의 external_news_title_names
@@ -1601,6 +1659,9 @@ export function exportExternalFilter(rows, companies = [], sourceConfig = {}) {
 export function parseRssOrAtom(xml, company, collectedAt, collector, query, defaultSource, feedKind = "") {
   const rows = [];
   const isOfficialCollector = collector.startsWith("official_");
+  // Google News 항목의 날짜는 발행사가 아니라 Google 이 붙인 값이다. 등급(확정)과 충돌 판정은 공식 피드와 같지만
+  // 출처를 따로 적어, 이 날짜 하나에만 기대는 행을 셀 수 있게 한다(body_quality.google_date_only_rows).
+  const feedDateSource = isOfficialCollector ? "feed" : "aggregator_feed";
   const sourceFieldsFor = (itemUrl) =>
     isOfficialCollector
       ? officialSourceFields(feedKind, defaultSource, query, itemUrl)
@@ -1631,7 +1692,7 @@ export function parseRssOrAtom(xml, company, collectedAt, collector, query, defa
       // "Dealroom" 같은 이름만 남고 어디로 가야 하는지는 남지 않았다.
       ...publisherFields(sourceText, tagAttribute(item, "source", "url")),
       ...chooseDateEvidence([
-        dateEvidence(tagText(item, "pubDate"), "feed", "published"),
+        dateEvidence(tagText(item, "pubDate"), feedDateSource, "published"),
         dateEvidence(extractDateFromUrl(itemUrl), "url", "context"),
       ]),
       collected_at: collectedAt,
@@ -1652,7 +1713,7 @@ export function parseRssOrAtom(xml, company, collectedAt, collector, query, defa
       url: entryUrl,
       source: defaultSource,
       ...chooseDateEvidence([
-        dateEvidence(tagText(entry, "published"), "feed", "published"),
+        dateEvidence(tagText(entry, "published"), feedDateSource, "published"),
         dateEvidence(tagText(entry, "updated"), "modified_meta", "modified"),
         dateEvidence(extractDateFromUrl(entryUrl), "url", "context"),
       ]),
@@ -2816,7 +2877,8 @@ async function fetchDetailOutcome(row, detailUrl, args, collectedAt, company,
     let limitedContent = content.slice(0, args.contentCharLimit);
     // PDF·XLSX 를 글자로 읽어 저장하면 2만 자짜리 "본문"이 생기지만 내용은 없다. 근거로 넘기기
     // 전에 추출 실패로 구분한다. 행은 남겨 목록의 제목·날짜를 지키고, 본문만 비워 재수집 대상이 되게 한다.
-    const unextractable = unextractableBody(limitedContent);
+    // 로그인·동의 화면으로 넘어간 페이지는 글자가 많아도 기사가 아니다(loginWallPage).
+    const unextractable = loginWallPage(document.resolvedUrl) ? "login_wall" : unextractableBody(limitedContent);
     if (unextractable) {
       contentFetchStatus = `unextractable_${unextractable}`;
       limitedContent = "";
@@ -2911,7 +2973,8 @@ export function trendDigestInputs(args, technology = trendTechnology, keywordCon
 // 출처 설정에서 기업 이름을 키로 갖는 항목. 수집기는 여기서 자기 기업 몫만 읽는다(collectOfficialFeeds·
 // collectOfficialPages·collectOfficialSitemaps·collectSecFilings 와 publisher_recovery 의 configuredOfficialHosts).
 const PER_COMPANY_SOURCE_KEYS = new Set(["official_feeds", "official_pages", "official_sitemaps", "sec_filers",
-  "external_news_title_names", "external_news_same_name_exclusions"]);
+  "external_news_title_names", "external_news_same_name_exclusions", "external_news_body_checks",
+  "external_news_query_exclusions"]);
 
 // 기업 체크포인트 식별자. 전에는 출처 설정 전체를 넣어, 한 기업의 출처만 고쳐도 77개 기업을 모두 다시 받았다.
 // 이제 그 기업의 결과를 바꿀 수 있는 것만 넣는다: 회사 항목, 출처 설정의 자기 몫, 사업동향 탐색 입력의 자기 몫,
@@ -3062,7 +3125,7 @@ export function trendCompanyNames(company, overrides, searchNames = []) {
   return [...new Map(names.map((name) => [name.toLowerCase(), name])).values()].slice(0, 3);
 }
 
-export function buildTrendQuery(company, technology, keywordConfig, dateRange, searchTerms = null) {
+export function buildTrendQuery(company, technology, keywordConfig, dateRange, searchTerms = null, sourceConfig = {}) {
   const overrides = companySearchTerms(company, searchTerms);
   const keywords = trendKeywords(technology, keywordConfig, company, searchTerms);
   const catalogTerms = keywordConfig?.groups?.[technology.technology_group]?.keywords || [];
@@ -3077,7 +3140,7 @@ export function buildTrendQuery(company, technology, keywordConfig, dateRange, s
   if (!terms.length) return "";
   const names = trendCompanyNames(company, overrides, companySearchNames(company, searchTerms));
   const nameClause = names.length > 1 ? `(${names.map((name) => `"${name}"`).join(" OR ")})` : `"${names[0]}"`;
-  return `${nameClause} (${terms.map((term) => `"${term}"`).join(" OR ")}) ${trendSearchWindow(dateRange)}`;
+  return `${nameClause} (${terms.map((term) => `"${term}"`).join(" OR ")})${queryExclusionClause(company, sourceConfig)} ${trendSearchWindow(dateRange)}`;
 }
 
 // 사전 필터. 제목과 발췌에 타겟 기술 키워드가 실제로 있는 기사만 남긴다. Google 질의는 OR 를
@@ -3149,7 +3212,7 @@ async function searchGoogleNews(params, timeoutSeconds) {
 
 async function collectTrendDiscovery(company, technology, keywordConfig, dateRange, timeoutSeconds, collectedAt, searchTerms = null,
   sourceConfig = {}) {
-  const query = buildTrendQuery(company, technology, keywordConfig, dateRange, searchTerms);
+  const query = buildTrendQuery(company, technology, keywordConfig, dateRange, searchTerms, sourceConfig);
   if (!query) return { rows: [], requestCount: 0, query: "" };
   const params = new URLSearchParams({ q: query, hl: "en-US", gl: "US", ceid: "US:en" });
   const xml = await searchGoogleNews(params, timeoutSeconds);
@@ -3160,18 +3223,23 @@ async function collectTrendDiscovery(company, technology, keywordConfig, dateRan
     const title = cleanText(tagText(item, "title"));
     if (title) snippets.set(title, cleanText(tagText(item, "description")));
   }
-  const rows = filterByDateRange(
-    parseRssOrAtom(xml, company, collectedAt, "google_news_trend", query, "Google News"),
-    dateRange,
-  ).map((row) => ({ ...row, ...fallbackSourceFields(90), official_source_url: "",
+  const parsed = parseRssOrAtom(xml, company, collectedAt, "google_news_trend", query, "Google News");
+  const inPeriod = filterByDateRange(parsed, dateRange);
+  const rows = inPeriod.map((row) => ({ ...row, ...fallbackSourceFields(90), official_source_url: "",
     discovery_snippet: snippets.get(row.title) || "" }))
     .filter((row) => !stockCommentary(row) && !externalNoiseReason(row, company, sourceConfig));
-  return { rows, requestCount: 1, query };
+  return { rows, requestCount: 1, query, counts: searchCounts(parsed, inPeriod, rows) };
+}
+
+// 검색 한 번이 돌려준 항목이 어디서 얼마나 줄었는지. 상한에 잘린 양을 모르면 상한을 늘릴지 판단할 수 없다.
+// rss_items 가 100 근처면 Google 이 결과를 잘랐을 수 있다(RSS 는 약 100건까지만 준다).
+function searchCounts(parsed, inPeriod, screened) {
+  return { rss_items: parsed.length, in_period: inPeriod.length, screened: screened.length };
 }
 
 // officialRows: 본문까지 받은 이 기업의 공식 행. 그 보도자료를 옮겨 실은 외부 기사를 상한 전에 뺀다(copiesOfficialRow).
 async function collectGoogleNews(company, dateRange, maxPerSource, timeoutSeconds, collectedAt, sourceConfig = {}, officialRows = []) {
-  const query = buildQuery(company, dateRange);
+  const query = buildQuery(company, dateRange, sourceConfig);
   const params = new URLSearchParams({
     q: query,
     hl: "en-US",
@@ -3179,10 +3247,9 @@ async function collectGoogleNews(company, dateRange, maxPerSource, timeoutSecond
     ceid: "US:en",
   });
   const xml = await searchGoogleNews(params, timeoutSeconds);
-  const found = filterByDateRange(
-    parseRssOrAtom(xml, company, collectedAt, "google_news_rss", query, "Google News"),
-    dateRange,
-  )
+  const parsed = parseRssOrAtom(xml, company, collectedAt, "google_news_rss", query, "Google News");
+  const inPeriod = filterByDateRange(parsed, dateRange);
+  const found = inPeriod
     .map((row) => ({
       ...row,
       ...fallbackSourceFields(90),
@@ -3196,20 +3263,20 @@ async function collectGoogleNews(company, dateRange, maxPerSource, timeoutSecond
     rows: orderExternalRows(screened.rows, company, sourceConfig).slice(0, maxPerSource),
     requestCount: 1,
     dropped: screened.dropped,
+    counts: searchCounts(parsed, inPeriod, screened.rows),
   };
 }
 
 async function collectKoreaNews(company, dateRange, timeoutSeconds, collectedAt, sourceConfig = {}) {
-  const query = buildKoreaQuery(company, dateRange);
+  const query = buildKoreaQuery(company, dateRange, sourceConfig);
   const params = new URLSearchParams({ q: query, hl: "en-US", gl: "US", ceid: "US:en" });
   const xml = await searchGoogleNews(params, timeoutSeconds);
-  const rows = filterByDateRange(
-    parseRssOrAtom(xml, company, collectedAt, "google_news_korea", query, "Google News"),
-    dateRange,
-  ).map((row) => ({ ...row, ...fallbackSourceFields(90), official_source_url: "" }))
+  const parsed = parseRssOrAtom(xml, company, collectedAt, "google_news_korea", query, "Google News");
+  const inPeriod = filterByDateRange(parsed, dateRange);
+  const rows = inPeriod.map((row) => ({ ...row, ...fallbackSourceFields(90), official_source_url: "" }))
     .filter((row) => !stockCommentary(row) && !externalNoiseReason(row, company, sourceConfig)
       && titleNamesCompanyExpanded(row.title, company, sourceConfig));
-  return { rows, requestCount: 1, query };
+  return { rows, requestCount: 1, query, counts: searchCounts(parsed, inPeriod, rows) };
 }
 
 // 같은 기사인지 볼 URL 키. 추적 파라미터와 # 만 뗀다(stripTracking). 예전에는 쿼리 전체를 지우고 경로를 소문자로
@@ -3680,6 +3747,7 @@ export async function collectCompany(company, sourceConfig, selectedSources, arg
         () => collectGoogleNews(company, dateRange, args.maxPerSource, args.timeoutSeconds, collectedAt, sourceConfig,
           rows.filter(row => row.source_type === 'official')));
       stats.fallback_found = fallback.rows.length;
+      if (fallback.counts) stats.fallback_search = fallback.counts;
       if (fallback.dropped && Object.keys(fallback.dropped).length) stats.fallback_noise_dropped = fallback.dropped;
       if (!replayed) requestCount += fallback.requestCount;
       if (!replayed && fallback.requestCount > 0) await sleep(args.rateLimitSeconds * 1000);
@@ -3737,6 +3805,7 @@ export async function collectCompany(company, sourceConfig, selectedSources, arg
       if (!replayed && discovered.requestCount > 0) await sleep(args.rateLimitSeconds * 1000);
       if (!discovered.query) stats.trend_discovery = "no_query";
       stats.trend_discovery_found = discovered.rows.length;
+      if (discovered.counts) stats.trend_discovery_search = discovered.counts;
       const keywords = trendKeywords(technology, keywordConfig, company, searchTerms);
       // 공식 보도자료를 옮겨 실은 기사는 자리를 받기 전에 뺀다(copiesOfficialRow).
       const officialRows = rows.filter(row => row.source_type === 'official');
@@ -3767,6 +3836,7 @@ export async function collectCompany(company, sourceConfig, selectedSources, arg
       if (!replayed) requestCount += found.requestCount;
       if (!replayed && found.requestCount > 0) await sleep(args.rateLimitSeconds * 1000);
       stats.korea_news_found = found.rows.length;
+      if (found.counts) stats.korea_news_search = found.counts;
       const selected = [];
       const officialRows = rows.filter(row => row.source_type === 'official');
       for (const row of found.rows) {
@@ -3802,6 +3872,69 @@ export function markUnreadableOutletErrors(errors, sourceConfig) {
   return errors.map((error) => (DETAIL_ERROR_SOURCES.has(error.source) && !/google_probe_paused/i.test(error.error || "")
     && unreadableOutlet({ publisher: String(error.source_name || "").replace(/^Google News:\s*/i, "") }, sourceConfig)
     ? { ...error, unreadable_outlet: true } : error));
+}
+
+// 검색 세 갈래(대체 수집·사업동향·한국 관련)가 받은 항목이 어디서 줄었는지의 합계. 어느 기업이든 rss_items 가
+// 100 근처면 Google 이 결과를 잘랐을 수 있다(max_rss_items). fallback_cut_by_source_cap 은 잡음을 거른 뒤에도
+// 출처 상한(maxPerSource)에 잘린 대체 수집 기사 수다. 상한을 늘릴지는 이 수와 본문 품질 지표를 함께 보고 정한다.
+export function searchScreenSummary(statsList) {
+  const total = () => ({ rss_items: 0, in_period: 0, screened: 0, max_rss_items: 0 });
+  const result = { fallback: total(), trend_discovery: total(), korea_news: total(), fallback_cut_by_source_cap: 0 };
+  for (const stats of statsList) {
+    for (const [key, field] of [["fallback", "fallback_search"], ["trend_discovery", "trend_discovery_search"],
+      ["korea_news", "korea_news_search"]]) {
+      const counts = stats?.[field];
+      if (!counts) continue;
+      const target = result[key];
+      target.rss_items += counts.rss_items || 0;
+      target.in_period += counts.in_period || 0;
+      target.screened += counts.screened || 0;
+      target.max_rss_items = Math.max(target.max_rss_items, counts.rss_items || 0);
+    }
+    if (stats?.fallback_search) {
+      result.fallback_cut_by_source_cap += Math.max(0, (stats.fallback_search.screened || 0) - (stats.fallback_found || 0));
+    }
+  }
+  return result;
+}
+
+// 본문 품질 지표. 거르는 기준이 아니라 추적용이다. 짧은 줄 비율·제목 위치를 거부 기준으로 쓰면 9월에 승인된 실제
+// 기사 10건(SEC 8-K, PDF, 일본어 보도자료)이 걸렸다. 수치가 나빠지면 추출기(extractArticleText)를 고칠 신호로 본다.
+//  title_near_start_share: 본문 앞 1500자 안에 제목(앞 40자)이 있는 비율.
+//  chrome_prefix_rows: 본문이 사이트 메뉴("Go to Page Content", "Skip to content")로 시작하는 행.
+//  cross_url_duplicate_body_rows: 같은 기업에서 받은 주소가 다른데 본문 앞 400자가 같은 행(9월 Renishaw 연차보고서
+//  두 주소가 둘 다 승인됐다).
+//  google_date_only_rows: 게시일이 Google News 날짜(aggregator_feed) 하나에만 기대는 행.
+export function bodyQualitySummary(rows) {
+  const titleKey = (title) => articleTitleKey(String(title || "").replace(/\s+-\s+[^-]+$/, "")).slice(0, 40);
+  const withBody = rows.filter((row) => hasArticleBody(row));
+  const nearStart = withBody.filter((row) => {
+    const key = titleKey(row.title);
+    return key.length >= 10 && articleTitleKey(String(row.content_text || "").slice(0, 1500)).includes(key);
+  });
+  const groups = new Map();
+  for (const row of withBody) {
+    const head = articleTitleKey(String(row.content_text || "").slice(0, 400));
+    if (head.length < 200) continue;
+    const key = `${row.company}\u0000${head}`;
+    groups.set(key, [...(groups.get(key) || []), row]);
+  }
+  const duplicates = [...groups.values()].filter((group) =>
+    new Set(group.map((row) => row.content_source_url || row.url)).size > 1);
+  const external = rows.filter((row) => row.source_type !== "official");
+  return {
+    body_rows: withBody.length,
+    title_near_start_share: withBody.length ? Number((nearStart.length / withBody.length).toFixed(3)) : null,
+    chrome_prefix_rows: withBody.filter((row) =>
+      /^\W*(?:go to page content|skip to (?:the )?(?:main )?content)/i.test(String(row.content_text || ""))).length,
+    raw_entity_body_rows: withBody.filter((row) => /&[a-z]+;/i.test(String(row.content_text || ""))).length,
+    login_wall_rows: rows.filter((row) => row.content_fetch_status === "unextractable_login_wall").length,
+    cross_url_duplicate_body_rows: duplicates.reduce((total, group) => total + group.length, 0),
+    feed_summary_body_rows: rows.filter((row) => row.content_source === "feed_summary").length,
+    external_rows: external.length,
+    external_no_body_rows: external.filter((row) => !hasArticleBody(row)).length,
+    google_date_only_rows: rows.filter((row) => row.published_at_source === "aggregator_feed").length,
+  };
 }
 
 async function main() {
@@ -3906,6 +4039,8 @@ async function main() {
     stock_commentary_dropped: exportFilter.stockCommentaryDropped,
     // 내보내기 전에 외부 기사 잡음 규칙으로 뺀 수(대개 규칙을 고치기 전에 받아 둔 체크포인트 몫이다).
     external_noise_dropped: exportFilter.noiseDropped,
+    search_screen: searchScreenSummary(companyResults.map((result) => result.stats)),
+    body_quality: bodyQualitySummary(finalRows),
     external_news_reserved: companyResults.reduce((total, result) => total + (result.stats?.fallback_reserved || 0), 0),
     external_news_per_company: args.maxExternalNews,
     korea_news_found: companyResults.reduce((total, result) => total + (result.stats?.korea_news_found || 0), 0),

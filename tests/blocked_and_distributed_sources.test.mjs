@@ -282,7 +282,8 @@ test('sewpg.com is no longer read; the AEM host list adds no source-config key',
   assert.equal(sewpg.some(page => /sewpg\.com/.test(`${page.url} ${page.domain}`)), false);
   // AEM 호스트 목록은 코드에 둔다. 출처 설정 최상위 키가 늘면 77개 기업의 수집 식별자가 모두 바뀐다.
   assert.deepEqual(Object.keys(realSources), ['description', 'official_feeds', 'official_pages', 'sec_filers', 'official_sitemaps',
-    'external_news_title_names', 'external_news_same_name_exclusions', 'external_news_unreadable_outlets']);
+    'external_news_title_names', 'external_news_same_name_exclusions', 'external_news_unreadable_outlets',
+    'external_news_body_checks', 'external_news_query_exclusions']);
   // Press Release Finder 설정은 Syensqo 몫에만 실린다. 다른 기업의 식별자에는 들어가지 않는다.
   const slice = name => JSON.stringify(companySourceConfig(realSources, { company: name }).official_pages);
   assert.match(slice('Syensqo'), /pressreleasefinder/);

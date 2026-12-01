@@ -2,6 +2,7 @@
   "comment": "게시일 근거의 등급. 기사가 스스로 밝힌 게시일만 확정이고, 정황으로 미루어 짐작한 날짜는 추정이다. 수집(JS)·검토(JS)·PDF 생성(Python)이 같은 파일을 읽어 같은 기준을 쓴다.",
   "confirmed": [
     "feed",
+    "aggregator_feed",
     "meta",
     "jsonld",
     "time_tag",
@@ -24,6 +25,7 @@
     "time_tag",
     "itemprop",
     "feed",
+    "aggregator_feed",
     "listing",
     "url",
     "text",
@@ -36,6 +38,7 @@
   ],
   "notes": {
     "feed": "공식 RSS/Atom의 pubDate·published. 발행처가 구조화해 제공한 게시일이다.",
+    "aggregator_feed": "Google News 검색 결과(RSS)의 pubDate. 발행사가 아니라 Google 이 붙인 값이다. 9월 수집에서 발행사 게시일과 견준 286건 중 258건이 같은 날, 22건이 하루 차이(시간대)였고 실제로 틀린 것은 1~2%라 확정으로 둔다. 발행사 날짜와 어긋나면 공식 피드와 똑같이 충돌로 보류된다. 출처를 따로 적는 것은 이 날짜에만 기대는 행을 세기 위해서다.",
     "listing": "공식 보도자료 목록에서 해당 기사 항목에 붙은 날짜.",
     "body_text": "본문에서 처음 찾은 날짜. 사건 발생일일 수 있어 게시일로 확정하지 않는다.",
     "modified_meta": "수정일. 7월 기사에 붙은 8월 수정일을 8월 신규 기사로 잡지 않으려고 따로 둔다.",
