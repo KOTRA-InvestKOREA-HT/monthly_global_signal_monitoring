@@ -1,451 +1,620 @@
 {
   "status": "completed_with_copy_failures",
-  "requests": 16,
-  "cached": 675,
-  "completed": 691,
-  "total": 691,
+  "requests": 812,
+  "cached": 421,
+  "completed": 726,
+  "total": 726,
   "no_body_skipped": 5,
   "date_hints": 0,
   "failed_articles": [],
   "diagnostics": [
     {
-      "article_id": "ddab7cfb7499239ce14db1b5",
+      "article_id": "d33f9d84d7cb1d8b1834407c",
       "attempt": 1,
-      "stage": "verify",
       "reason": "evidence_mismatch",
-      "file": "reviews/diagnostics/ddab7cfb7499239ce14db1b5/16a65311-0ce4-44b3-9b0d-166dfefbae74-verify-attempt-1.json"
+      "file": "reviews/diagnostics/d33f9d84d7cb1d8b1834407c/fc358833-02d7-4442-ac63-7c107b3f12c7-attempt-1.json"
     },
     {
-      "article_id": "ddab7cfb7499239ce14db1b5",
-      "attempt": 2,
-      "stage": "verify",
+      "article_id": "e2f54e976906c90b1f77c99f",
+      "attempt": 1,
       "reason": "evidence_mismatch",
-      "file": "reviews/diagnostics/ddab7cfb7499239ce14db1b5/f989d2be-d8fe-40c6-b778-8fa3d8f7b119-verify-attempt-2.json"
+      "file": "reviews/diagnostics/e2f54e976906c90b1f77c99f/e0662835-afa5-4d45-a185-a491ea36f781-attempt-1.json"
+    },
+    {
+      "article_id": "cb7cfe33dd14add5be8e2744",
+      "attempt": 1,
+      "reason": "evidence_mismatch",
+      "file": "reviews/diagnostics/cb7cfe33dd14add5be8e2744/a7bd0e4f-b0f4-4713-bc6e-f0e1474670f0-attempt-1.json"
     }
   ],
   "concurrency": 4,
-  "quote_removals": [],
-  "recheck_pending": [
+  "quote_removals": [
     {
-      "article_id": "ddab7cfb7499239ce14db1b5",
+      "article_id": "d33f9d84d7cb1d8b1834407c",
       "candidate_ids": [
         "investment:5"
-      ],
-      "reason": "verifier:evidence_mismatch"
+      ]
+    },
+    {
+      "article_id": "f9b160a0aa1cd48f4eb0101e",
+      "candidate_ids": [
+        "relevant"
+      ]
+    },
+    {
+      "article_id": "1c2e05fb729993494fe1ebe3",
+      "candidate_ids": [
+        "investment:5"
+      ]
+    },
+    {
+      "article_id": "ba17646e8c9339ac4daaf100",
+      "candidate_ids": [
+        "investment:4"
+      ]
+    },
+    {
+      "article_id": "fc992c5e71f7668983a52f97",
+      "candidate_ids": [
+        "investment:4"
+      ]
     }
   ],
+  "recheck_pending": [],
   "verification": {
     "model": "gemini-3.5-flash-lite",
-    "requested": 16,
-    "verified": 10,
+    "requested": 28,
+    "verified": 28,
     "partial": 0,
     "pending": 0,
-    "changed": 3,
-    "failed": 1,
-    "rejected_responses": 2,
-    "errors": {
-      "evidence_mismatch": 2,
-      "503:capacity": 4
-    }
+    "changed": 6,
+    "failed": 0,
+    "rejected_responses": 0,
+    "errors": {}
   },
   "key_runs": [
     {
       "key": 1,
+      "status": "paused",
+      "reason": "quota",
+      "requests": 480,
+      "completed": 426
+    },
+    {
+      "key": 2,
       "status": "completed",
-      "requests": 16,
-      "completed": 691
+      "requests": 332,
+      "completed": 726
     }
   ],
-  "approved_candidates": 144,
-  "collection_retryable": [],
+  "approved_candidates": 89,
+  "collection_retryable": [
+    "Corning",
+    "DOW",
+    "Thermo Fisher",
+    "Amkor Technology",
+    "Qualcomm",
+    "Eli Lilly and Company",
+    "Boeing",
+    "Ouster",
+    "Applied Materials",
+    "ASML",
+    "Besi",
+    "Vestas",
+    "Infineon",
+    "Bayer",
+    "Merck",
+    "Schott Pharma",
+    "BASF",
+    "Evonik Industries",
+    "Umicore",
+    "Solvay",
+    "Syensqo",
+    "Hexagon AB",
+    "ABB",
+    "Maxon",
+    "Siemens-Gamesa",
+    "Renishaw",
+    "Nexeon",
+    "Rio Tinto",
+    "EVG",
+    "Veolia",
+    "Airbus",
+    "Safran",
+    "Air Liquide",
+    "Arkema",
+    "Hitachi Metals",
+    "Toppan Holdings",
+    "Nabtesco",
+    "Asahi Glass",
+    "JSR",
+    "Shin-Etsu Chemicals",
+    "Tokyo Electron",
+    "Tosoh",
+    "Mitsubishi Chemical",
+    "Sumitomo Chemical",
+    "Asahi Kasei",
+    "Toray",
+    "Shanghai Electric Wind Power"
+  ],
+  "collection_retry_passes": 1,
+  "collection_retryable_before_retry": [
+    "Corning",
+    "Cytiva",
+    "BorgWarner",
+    "DOW",
+    "Thermo Fisher",
+    "Amkor Technology",
+    "Onsemi",
+    "Qualcomm",
+    "Skyworks",
+    "Eli Lilly and Company",
+    "GE Healthcare",
+    "Boeing",
+    "3M",
+    "Ouster",
+    "Applied Materials",
+    "ASML",
+    "Besi",
+    "NXP",
+    "Norsk Hydro",
+    "Vestas",
+    "Infineon",
+    "Schmalz",
+    "Bayer",
+    "Merck",
+    "Schott Pharma",
+    "BASF",
+    "Evonik Industries",
+    "Heraeus",
+    "Umicore",
+    "Solvay",
+    "Syensqo",
+    "Hexagon AB",
+    "ABB",
+    "Maxon",
+    "Siemens-Gamesa",
+    "Renishaw",
+    "Nexeon",
+    "Rio Tinto",
+    "HyproMag",
+    "EVG",
+    "Veolia",
+    "Airbus",
+    "Safran",
+    "Air Liquide",
+    "Arkema",
+    "DNP",
+    "Hitachi Metals",
+    "Toppan Holdings",
+    "Nabtesco",
+    "Asahi Glass",
+    "JSR",
+    "Shin-Etsu Chemicals",
+    "Tokyo Electron",
+    "Tosoh",
+    "Mitsubishi Chemical",
+    "Sumitomo Chemical",
+    "Asahi Kasei",
+    "Toray",
+    "Cheng Uei Precision",
+    "Shanghai Electric Wind Power"
+  ],
   "period": {
-    "from_date": "2026-10-01",
-    "to_date": "2026-10-31"
+    "from_date": "2026-11-01",
+    "to_date": "2026-11-30"
   },
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "issue_number": "5",
+  "issue_number": "7",
   "copy_failures": [
     {
-      "company": "HyproMag",
-      "kind": "investment",
-      "investment_signal_no": 2,
-      "title": "HyProMag USA Pre-Feasibility Study Outlines Future Expansion Options to Quadruple Planned U.S. Rare Earth Magnet Capacity Indicating an Incremental Post-Tax NPV of up to US$2.1 Billion - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnozajhqSWFsRlFGVFpZZjNkX0p6MmY3X0hva2ZyY2FjYkN0WHg1ZUJqOWs0b0RKOUZLYWVLeFdQTGJ3QUtBOFBlTUVkLThDWTZZalNxcmVDbHlEQjdmQXFTYnJlU0VNaWxubjdKZHdjbER0aHl6OWlMZ3RBc0N0eHRkS0tPdGJ6WlVjT2MwYXpiRlAzb0E?oc=5",
+      "company": "Nabtesco",
+      "kind": "business",
+      "title": "FY2026/12 Q3 Results Briefing Web-conference Material",
+      "url": "https://www.nabtesco.com/en/news/20261113-18973/",
       "problems": [
-        "bilingual_percent_mismatch"
+        "ungrounded_numbers:69.8 billion yen"
+      ]
+    },
+    {
+      "company": "Toray",
+      "kind": "business",
+      "title": "Toray Advanced Materials President Kim Young-seop Receives Industrial Service Medal - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQUZBdjh5RUJRVlh1bXBCNGY1c3R3T0Q3Sk1ldURkMUlSMEtzNXpHTVlhZGFXV3ZKY3VocVhsRWk0eWFKYVB5NGxyMVhXTmJXRnFlTkRrRHhvRG5OYzU3M1N6TFVRRms?oc=5",
+      "problems": [
+        "ungrounded_numbers:13"
       ]
     }
   ],
   "judgement_run": {
-    "id": "42780448022",
+    "id": "46590136109",
     "attempt": "1",
-    "sha": "9037ebd42580ef20da5bb10acf20fe3757f2011c",
+    "sha": "ca4237f69ddedf68b50ddf3c9b9f3edc8304f19a",
     "ref": "main"
   },
   "summary_writer": {
     "model": "gemini-3.5-flash-lite",
-    "articles": 226,
-    "requests": 93,
-    "cached": 259,
-    "written": 10,
+    "articles": 157,
+    "requests": 35,
+    "cached": 140,
+    "written": 34,
     "written_by": {
-      "gemini-3.5-flash-lite": 10
+      "gemini-3.5-flash-lite": 34
     },
     "failed": [
       {
-        "article_id": "78612d1fd2bd804f17185272",
-        "company": "HyproMag",
-        "candidate_id": "investment:2",
+        "article_id": "372111113767937be1b6f251",
+        "company": "Nabtesco",
+        "candidate_id": "relevant",
         "problems": [
-          "bilingual_percent_mismatch"
+          "ungrounded_numbers:69.8 billion yen"
         ],
         "rejected_copy": {
-          "summary_en": "HyProMag USA completed an independent pre-feasibility study by PegasusTSI Inc. and BBA USA Inc. evaluating a three-plant expansion and a centralized finishing hub. The study indicates an incremental post-tax net present value of US$1.85 billion to US$2.06 billion and a post-tax internal rate of return of 31% to 36%.",
-          "summary_ko": "미국 희토류 자석 공장 확장 사전타당성조사 완료 - HyProMag USA는 PegasusTSI Inc.와 BBA USA Inc.의 사전타당성조사를 통해 신규 공장 3곳과 중앙 허브 확장 시 세후 NPV 18억 5,400만~20억 6,200만 달러 및 세후 IRR 31~36%가 도출되었다고 밝혔음."
+          "summary_en": "Nabtesco posted 69.8 billion yen in precision reduction gear sales, driven by favorable capital expenditure demand from Chinese and Korean automobile manufacturers for robotics, and started delivering \"RVmini\" from the second half of 2026 as planned.",
+          "summary_ko": "Nabtesco는 정밀 감속기 매출 69.8 billion 엔을 기록했으며, 로봇용 부문에서 중국 및 한국 자동차 제조사의 우호적인 설비투자 수요에 힘입어 'RVmini' 납품을 2026년 하반기에 계획대로 시작했음."
+        }
+      },
+      {
+        "article_id": "a188ab7c24c758c3110752e5",
+        "company": "Toray",
+        "candidate_id": "relevant",
+        "problems": [
+          "ungrounded_numbers:13"
+        ],
+        "rejected_copy": {
+          "summary_en": "Toray Advanced Materials Korea invested approximately 500 billion won between 2023 and 2025, primarily in the Gumi and Saemangeum national industrial complexes. At the Gumi National Industrial Complex, the company expanded production capacity by adding its 13th and 14th film production lines for multilayer ceramic capacitors, a third carbon fiber production line, and a second meta-aramid fiber production line. At the Saemangeum National Industrial Complex, it added a second polyphenylene sulfide production line.",
+          "summary_ko": "Toray Advanced Materials Korea는 2023년부터 2025년까지 Gumi National Industrial Complex와 Saemangeum National Industrial Complex를 중심으로 약 5,000억 원을 투자했음. Gumi National Industrial Complex에서는 적층세라믹콘덴서(MLCC)용 제13 및 제14 필름 생산 라인, 제3 탄소섬유 생산 라인, 제2 메타아라미드 섬유 생산 라인을 추가해 생산 능력을 확충했으며, Saemangeum National Industrial Complex에는 제2 polyphenylene sulfide (PPS) 생산 라인을 증설했음."
         }
       }
     ],
-    "errors": {
-      "unavailable": 2
-    },
+    "errors": {},
     "rejected": {
-      "bilingual_percent_mismatch": 1
+      "ungrounded_numbers": 2
     },
     "key_runs": [
       {
         "key": 1,
-        "requests": 79,
-        "stopped": "quota"
-      },
-      {
-        "key": 2,
-        "requests": 14
+        "requests": 35
       }
     ]
   },
   "summary_reviewer": {
     "model": "gemini-3.5-flash-lite",
-    "articles": 59,
-    "requests": 59,
-    "cached": 9,
+    "articles": 62,
+    "requests": 62,
+    "cached": 0,
     "reviewed": 66,
     "flagged": [
       {
-        "article_id": "674e4d78cb0cf5b2c8449d2c",
-        "company": "Eli Lilly and Company",
-        "candidate_id": "investment:5",
-        "check": "certainty",
-        "copy_phrase": "is retiring",
-        "source_phrase": "to retire",
-        "note": "The source states Patrik Jonsson's retirement as a future event, whereas the copy states it as present or ongoing."
-      },
-      {
-        "article_id": "8037799df096aca6557c1c28",
-        "company": "Charles River",
-        "candidate_id": "relevant",
-        "check": "term",
-        "copy_phrase": "엔드포인트",
-        "source_phrase": "",
-        "note": "The word 엔드포인트 is a Hangul transliteration of the English common noun endpoint and should be translated as an established Korean term such as 평가지표."
-      },
-      {
-        "article_id": "ec7fd45857d6ef78c5df7fa1",
-        "company": "Mitsubishi Chemical",
-        "candidate_id": "investment:5",
-        "check": "certainty",
-        "copy_phrase": "appointed Masaru Utsunomiya as Chief Technology Officer and Executive Officer",
-        "source_phrase": "Effective January 1, 2027",
-        "note": "The English copy states the appointment as done, whereas the source specifies a future effective date."
-      },
-      {
-        "article_id": "ec7fd45857d6ef78c5df7fa1",
-        "company": "Mitsubishi Chemical",
-        "candidate_id": "investment:5",
-        "check": "mismatch",
-        "copy_phrase": "appointed",
-        "source_phrase": "",
-        "note": "The English copy states the appointment as completed, whereas the Korean copy states it as a future plan."
-      },
-      {
-        "article_id": "d351cda7566a7331f7c425c1",
-        "company": "Eli Lilly and Company",
+        "article_id": "e6e902bd629f95dd3b8ecc4a",
+        "company": "Nabtesco",
         "candidate_id": "investment:5",
         "check": "unsupported",
-        "copy_phrase": "글로벌 조직 통합",
+        "copy_phrase": "ordinary general meeting of shareholders",
         "source_phrase": "",
-        "note": "The sources do not state that there was a global organizational integration."
+        "note": "The copy mentions the ordinary general meeting of shareholders, which is not stated in the sources."
       },
       {
-        "article_id": "d351cda7566a7331f7c425c1",
-        "company": "Eli Lilly and Company",
+        "article_id": "e6e902bd629f95dd3b8ecc4a",
+        "company": "Nabtesco",
         "candidate_id": "investment:5",
-        "check": "certainty",
-        "copy_phrase": "임명해",
-        "source_phrase": "Ilya Yuffa will take on an expanded role as executive vice president and president, Lilly Global Markets",
-        "note": "The copy states Ilya Yuffa's appointment as a completed action while the sources state it as a future event for Jan. 1, 2027."
+        "check": "unsupported",
+        "copy_phrase": "주주총회",
+        "source_phrase": "",
+        "note": "The copy mentions the shareholders meeting, which is not stated in the sources."
       },
       {
-        "article_id": "d351cda7566a7331f7c425c1",
-        "company": "Eli Lilly and Company",
+        "article_id": "e6e902bd629f95dd3b8ecc4a",
+        "company": "Nabtesco",
         "candidate_id": "investment:5",
         "check": "mismatch",
-        "copy_phrase": "임명해",
+        "copy_phrase": "late March 2027",
         "source_phrase": "",
-        "note": "The English summary states Ilya Yuffa will become executive vice president in the future, while the Korean summary states it as done."
+        "note": "The English summary specifies late March 2027, whereas the Korean summary omits the year 2027 and the specific timing late."
       },
       {
-        "article_id": "6d5dd69690eb2b8c63b00cae",
-        "company": "Besi",
+        "article_id": "2fd3af953c5ddcec936429eb",
+        "company": "Asahi Glass",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "수행하며",
+        "source_phrase": "",
+        "note": "English summary states the proof-of-concept work as future (will conduct), whereas Korean summary presents it in the present or connective tense (수행하며)."
+      },
+      {
+        "article_id": "16b761c0da41cca68b16b293",
+        "company": "GE Healthcare",
+        "candidate_id": "relevant",
+        "check": "unsupported",
+        "copy_phrase": "to expand its molecular imaging platform",
+        "source_phrase": "reflecting continued expansion of the Omni platform for a range of molecular imaging needs.",
+        "note": "The source states that the inclusion reflects continued expansion, not that it was done to expand the platform."
+      },
+      {
+        "article_id": "16b761c0da41cca68b16b293",
+        "company": "GE Healthcare",
+        "candidate_id": "relevant",
+        "check": "unsupported",
+        "copy_phrase": "분자 영상 수요에 대응하기 위해",
+        "source_phrase": "reflecting continued expansion of the Omni platform for a range of molecular imaging needs.",
+        "note": "The source does not state the purpose of responding to molecular imaging demands."
+      },
+      {
+        "article_id": "16b761c0da41cca68b16b293",
+        "company": "GE Healthcare",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "to expand its molecular imaging platform",
+        "source_phrase": "",
+        "note": "The English summary states the purpose is to expand the platform, whereas the Korean summary states the purpose is to respond to molecular imaging demands."
+      },
+      {
+        "article_id": "4a6474f516548f7c53a5a4c3",
+        "company": "JSR",
+        "candidate_id": "investment:1",
+        "check": "unsupported",
+        "copy_phrase": "첨단 소재",
+        "source_phrase": "",
+        "note": "The source text does not mention advanced materials."
+      },
+      {
+        "article_id": "d0662462858338096db7e722",
+        "company": "GE Healthcare",
+        "candidate_id": "relevant",
+        "check": "unsupported",
+        "copy_phrase": "United States",
+        "source_phrase": "",
+        "note": "The source text does not state the country United States."
+      },
+      {
+        "article_id": "d0662462858338096db7e722",
+        "company": "GE Healthcare",
+        "candidate_id": "relevant",
+        "check": "unsupported",
+        "copy_phrase": "미국",
+        "source_phrase": "",
+        "note": "The source text does not state the country United States."
+      },
+      {
+        "article_id": "f26aeeecc2313007c5923b13",
+        "company": "Chemours",
+        "candidate_id": "investment:5",
+        "check": "certainty",
+        "copy_phrase": "Chemours appointed",
+        "source_phrase": "will join",
+        "note": "The copy states the appointment as done, whereas the sources state that she will join in the future."
+      },
+      {
+        "article_id": "f26aeeecc2313007c5923b13",
+        "company": "Chemours",
+        "candidate_id": "investment:5",
+        "check": "mismatch",
+        "copy_phrase": "effective January 4, 2027",
+        "source_phrase": "",
+        "note": "The English summary states the appointment is effective January 4, 2027, whereas the Korean summary states she was appointed now and will take office on January 4, 2027."
+      },
+      {
+        "article_id": "5c6b6a83b1bc17ea3be94fad",
+        "company": "Applied Materials",
         "candidate_id": "investment:4",
-        "check": "unsupported",
-        "copy_phrase": "연구개발",
-        "source_phrase": "",
-        "note": "The sources do not state that the collaboration is for research and development."
-      },
-      {
-        "article_id": "1a2b3ce4eae345917527e5a4",
-        "company": "Infineon",
-        "candidate_id": "relevant",
-        "check": "term",
-        "copy_phrase": "칩 매립",
-        "source_phrase": "",
-        "note": "The term '칩 매립' is an unestablished literal translation for chip embedding."
-      },
-      {
-        "article_id": "2750bfcac949d1d7a0a6857a",
-        "company": "Air Products",
-        "candidate_id": "investment:5",
         "check": "certainty",
-        "copy_phrase": "Air Products appointed Kurt Lefevere and Francesco Maione as Group Presidents, effective November 1, 2026.",
-        "source_phrase": "Air Products (NYSE: APD) today announced that Kurt Lefevere and Francesco Maione have been appointed Group Presidents, effective November 1, 2026.",
-        "note": "The source states the appointment is effective November 1, 2026, which is in the future relative to the published date of October 26, 2026, but the English copy states it as already done."
+        "copy_phrase": "합류해",
+        "source_phrase": "will join the EPIC Center as an innovation partner",
+        "note": "The source states that Besi will join as a partner in the future, whereas the copy states it as a completed action."
       },
       {
-        "article_id": "93de510176261407728a48ea",
+        "article_id": "5c6b6a83b1bc17ea3be94fad",
         "company": "Applied Materials",
         "candidate_id": "investment:4",
         "check": "term",
-        "copy_phrase": "가속 주식매매 계약",
+        "copy_phrase": "가속 주식 매입 계약",
         "source_phrase": "",
-        "note": "The term '가속 주식매매 계약' is a literal translation that is not an established Korean financial term."
+        "note": "The term '가속 주식 매입 계약' is a literal compound translation that is not an established Korean financial term for acquiring another company's shares."
       },
       {
-        "article_id": "93de510176261407728a48ea",
-        "company": "Applied Materials",
+        "article_id": "f0498a45754e47384a258b3a",
+        "company": "Ouster",
         "candidate_id": "relevant",
         "check": "term",
-        "copy_phrase": "다이온웨이퍼",
+        "copy_phrase": "네이티브",
         "source_phrase": "",
-        "note": "The term '다이온웨이퍼' is a literal compound coined from English parts rather than an established Korean term."
+        "note": "The term '네이티브' is a Hangul transliteration of an English word and is not an established Korean term in this context."
       },
       {
-        "article_id": "a5b3fb220bd3b04d0cf83db9",
+        "article_id": "3bc8d5012475013a71f4861d",
+        "company": "DOW",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "노후화된 자산을 대체할",
+        "source_phrase": "",
+        "note": "The detail regarding replacing existing assets appears in the Korean summary but is missing in the English summary."
+      },
+      {
+        "article_id": "615970e89099d889fe81c6b2",
+        "company": "Ouster",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "유닛",
+        "source_phrase": "",
+        "note": "The term '유닛' is a Hangul transliteration of an English common noun and should be expressed using an established Korean term."
+      },
+      {
+        "article_id": "a54e0036388a1a0bc05ec42e",
+        "company": "Onsemi",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "조기 접근",
+        "source_phrase": "",
+        "note": "The phrase 조기 접근 is a literal compound coined from English parts and is not an established Korean term."
+      },
+      {
+        "article_id": "efbdfe6418efa6948eb9945c",
         "company": "Infineon",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "참조 플랫폼",
+        "source_phrase": "",
+        "note": "The term 참조 플랫폼 is a literal translation; the established Korean term is 레퍼런스 플랫폼."
+      },
+      {
+        "article_id": "4c1657b1600a6f08bb69c9b1",
+        "company": "Umicore",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "플로시트",
+        "source_phrase": "",
+        "note": "'플로시트' is a Hangul transliteration of an English noun and should be translated into an established Korean term."
+      },
+      {
+        "article_id": "b6f62ba6678d965a1b070aef",
+        "company": "Nexeon",
         "candidate_id": "investment:3",
-        "check": "mismatch",
-        "copy_phrase": "Austria",
-        "source_phrase": "",
-        "note": "Austria appears in the English summary but is missing in the Korean summary."
-      },
-      {
-        "article_id": "5c022ecb7376a6719c0ac562",
-        "company": "Eli Lilly and Company",
-        "candidate_id": "relevant",
-        "check": "certainty",
-        "copy_phrase": "presented",
-        "source_phrase": "These data will be shared in an oral presentation at the European Society for Medical Oncology (ESMO) Annual Congress in Madrid, Spain .",
-        "note": "The source states that the data will be shared in the future, whereas the copy states it as already presented."
-      },
-      {
-        "article_id": "cdeb6e89fc543db614816683",
-        "company": "Eli Lilly and Company",
-        "candidate_id": "relevant",
-        "check": "certainty",
-        "copy_phrase": "생산하며",
-        "source_phrase": "will produce",
-        "note": "The copy states as current what the sources state as future."
-      },
-      {
-        "article_id": "b2d52d543afbf71c7d075075",
-        "company": "3M",
-        "candidate_id": "investment:4",
-        "check": "certainty",
-        "copy_phrase": "구축 및 확장하기로 했음",
-        "source_phrase": "AWS plans to deploy and scale 3M's Expanded Beam Optical (EBO) platform for its data center infrastructure.",
-        "note": "The copy states the deployment and scaling as a settled decision, whereas the source states it as planned."
-      },
-      {
-        "article_id": "b2d52d543afbf71c7d075075",
-        "company": "3M",
-        "candidate_id": "investment:4",
-        "check": "term",
-        "copy_phrase": "광학 연결성",
-        "source_phrase": "optical connectivity",
-        "note": "광학 연결성 is a literal compound; 광 연결성 is the established Korean term in the tech press."
-      },
-      {
-        "article_id": "fe4e4e568a6fc949b0099398",
-        "company": "3M",
-        "candidate_id": "investment:4",
-        "check": "mismatch",
-        "copy_phrase": "private placement of newly issued shares in the fourth quarter of 2026",
-        "source_phrase": "",
-        "note": "Summary_en applies the fourth quarter of 2026 date to the private placement, whereas summary_ko applies it to the strategic investment closing."
-      },
-      {
-        "article_id": "adbccb98d0acbc646fd190a6",
-        "company": "Asahi Glass",
-        "candidate_id": "relevant",
-        "check": "certainty",
-        "copy_phrase": "진행되며",
-        "source_phrase": "AGC Biologics plans to manufacture the recombinant enzymes at the 100-liter and 1,000-liter scales.",
-        "note": "The copy states the manufacturing scale as definitive rather than planned."
-      },
-      {
-        "article_id": "adbccb98d0acbc646fd190a6",
-        "company": "Asahi Glass",
-        "candidate_id": "relevant",
-        "check": "mismatch",
-        "copy_phrase": "100리터 및 1,000리터 규모로 진행되며",
-        "source_phrase": "",
-        "note": "The Korean copy states the manufacturing at specific scales as definitive, while the English copy states it as planned."
-      },
-      {
-        "article_id": "33fcf72ae99c820626664a55",
-        "company": "ASML",
-        "candidate_id": "relevant",
         "check": "unsupported",
-        "copy_phrase": "supported by the sale of 113 new lithography systems",
-        "source_phrase": "In the third quarter we reported a record total net sales of €11.7 billion, towards the high end of our guidance, reflecting the strong execution of our ramp-up.",
-        "note": "The copy states that the net sales were supported by the sale of 113 new lithography systems, but the sources do not state this causal relationship."
+        "copy_phrase": "to develop its advanced silicon anode materials",
+        "source_phrase": "The Fund's recent £53 million backing for Nexeon demonstrates how targeted investment can help innovative businesses develop their technologies, scale their operations and create opportunities for future economic growth.",
+        "note": "The sources do not state that the £53 million backing was provided for the purpose of developing advanced silicon anode materials."
       },
       {
-        "article_id": "942110f0fdc8559c097006af",
-        "company": "Applied Materials",
-        "candidate_id": "investment:4",
-        "check": "term",
-        "copy_phrase": "다이투웨이퍼",
+        "article_id": "a8ac476524f9fe04d1427966",
+        "company": "Tokyo Electron",
+        "candidate_id": "investment:5",
+        "check": "mismatch",
+        "copy_phrase": "announced organizational and personnel changes",
         "source_phrase": "",
-        "note": "다이투웨이퍼 is a literal Hangul transliteration of the English compound die-to-wafer rather than an established Korean term."
-      },
-      {
-        "article_id": "942110f0fdc8559c097006af",
-        "company": "Applied Materials",
-        "candidate_id": "relevant",
-        "check": "term",
-        "copy_phrase": "다이투웨이퍼",
-        "source_phrase": "",
-        "note": "다이투웨이퍼 is a literal Hangul transliteration of the English compound die-to-wafer rather than an established Korean term."
-      },
-      {
-        "article_id": "942110f0fdc8559c097006af",
-        "company": "Applied Materials",
-        "candidate_id": "relevant",
-        "check": "certainty",
-        "copy_phrase": "고성능 3D 집적 소자를 구현하고 있음",
-        "source_phrase": "to enable future high-performance 3D integrated devices",
-        "note": "The source states enabling future high-performance 3D integrated devices as a future objective, whereas the copy states it as currently done."
-      },
-      {
-        "article_id": "cd77380066dac205584c9ef0",
-        "company": "Applied Materials",
-        "candidate_id": "investment:4",
-        "check": "certainty",
-        "copy_phrase": "체결했음",
-        "source_phrase": "will join the company's EPIC Center in Silicon Valley as a research partner",
-        "note": "The copy states the partnership as done (체결했음), whereas the source states it as future (will join)."
+        "note": "English states that the changes were announced, whereas Korean states that the reorganization and appointments are scheduled to be carried out."
       }
     ],
     "enforce": [
       {
-        "article_id": "674e4d78cb0cf5b2c8449d2c",
-        "company": "Eli Lilly and Company",
+        "article_id": "e6e902bd629f95dd3b8ecc4a",
+        "company": "Nabtesco",
         "candidate_id": "investment:5",
         "problems": [
-          "review_certainty: The source states Patrik Jonsson's retirement as a future event, whereas the copy states it as present or ongoing. Copy: \"is retiring\" Source: \"to retire\""
+          "review_unsupported: The copy mentions the ordinary general meeting of shareholders, which is not stated in the sources. Copy: \"ordinary general meeting of shareholders\"",
+          "review_unsupported: The copy mentions the shareholders meeting, which is not stated in the sources. Copy: \"주주총회\""
         ]
       },
       {
-        "article_id": "ec7fd45857d6ef78c5df7fa1",
-        "company": "Mitsubishi Chemical",
+        "article_id": "4a6474f516548f7c53a5a4c3",
+        "company": "JSR",
+        "candidate_id": "investment:1",
+        "problems": [
+          "review_unsupported: The source text does not mention advanced materials. Copy: \"첨단 소재\""
+        ]
+      },
+      {
+        "article_id": "f26aeeecc2313007c5923b13",
+        "company": "Chemours",
         "candidate_id": "investment:5",
         "problems": [
-          "review_certainty: The English copy states the appointment as done, whereas the source specifies a future effective date. Copy: \"appointed Masaru Utsunomiya as Chief Technology Officer and Executive Officer\" Source: \"Effective January 1, 2027\""
+          "review_certainty: The copy states the appointment as done, whereas the sources state that she will join in the future. Copy: \"Chemours appointed\" Source: \"will join\""
         ]
       },
       {
-        "article_id": "d351cda7566a7331f7c425c1",
-        "company": "Eli Lilly and Company",
-        "candidate_id": "investment:5",
-        "problems": [
-          "review_unsupported: The sources do not state that there was a global organizational integration. Copy: \"글로벌 조직 통합\"",
-          "review_certainty: The copy states Ilya Yuffa's appointment as a completed action while the sources state it as a future event for Jan. 1, 2027. Copy: \"임명해\" Source: \"Ilya Yuffa will take on an expanded role as executive vice president and president, Lilly Global Markets\""
-        ]
-      },
-      {
-        "article_id": "6d5dd69690eb2b8c63b00cae",
-        "company": "Besi",
-        "candidate_id": "investment:4",
-        "problems": [
-          "review_unsupported: The sources do not state that the collaboration is for research and development. Copy: \"연구개발\""
-        ]
-      },
-      {
-        "article_id": "2750bfcac949d1d7a0a6857a",
-        "company": "Air Products",
-        "candidate_id": "investment:5",
-        "problems": [
-          "review_certainty: The source states the appointment is effective November 1, 2026, which is in the future relative to the published date of October 26, 2026, but the English copy states it as already done. Copy: \"Air Products appointed Kurt Lefevere and Francesco Maione as Group Presidents, effective November 1, 2026.\" Source: \"Air Products (NYSE: APD) today announced that Kurt Lefevere and Francesco Maione have been appointed Group Presidents, effective November 1, 2026.\""
-        ]
-      },
-      {
-        "article_id": "b2d52d543afbf71c7d075075",
-        "company": "3M",
-        "candidate_id": "investment:4",
-        "problems": [
-          "review_certainty: The copy states the deployment and scaling as a settled decision, whereas the source states it as planned. Copy: \"구축 및 확장하기로 했음\" Source: \"AWS plans to deploy and scale 3M's Expanded Beam Optical (EBO) platform for its data center infrastructure.\""
-        ]
-      },
-      {
-        "article_id": "942110f0fdc8559c097006af",
-        "company": "Applied Materials",
-        "candidate_id": "relevant",
-        "problems": [
-          "review_certainty: The source states enabling future high-performance 3D integrated devices as a future objective, whereas the copy states it as currently done. Copy: \"고성능 3D 집적 소자를 구현하고 있음\" Source: \"to enable future high-performance 3D integrated devices\""
-        ]
-      },
-      {
-        "article_id": "cd77380066dac205584c9ef0",
+        "article_id": "5c6b6a83b1bc17ea3be94fad",
         "company": "Applied Materials",
         "candidate_id": "investment:4",
         "problems": [
-          "review_certainty: The copy states the partnership as done (체결했음), whereas the source states it as future (will join). Copy: \"체결했음\" Source: \"will join the company's EPIC Center in Silicon Valley as a research partner\""
+          "review_certainty: The source states that Besi will join as a partner in the future, whereas the copy states it as a completed action. Copy: \"합류해\" Source: \"will join the EPIC Center as an innovation partner\""
+        ]
+      },
+      {
+        "article_id": "b6f62ba6678d965a1b070aef",
+        "company": "Nexeon",
+        "candidate_id": "investment:3",
+        "problems": [
+          "review_unsupported: The sources do not state that the £53 million backing was provided for the purpose of developing advanced silicon anode materials. Copy: \"to develop its advanced silicon anode materials\" Source: \"The Fund's recent £53 million backing for Nexeon demonstrates how targeted investment can help innovative businesses develop their technologies, scale their operations and create opportunities for future economic growth.\""
         ]
       }
     ],
     "discarded": 0,
     "errors": {
-      "unavailable": 10
+      "quota": 1
     },
     "stopped": {
-      "reason": "unavailable",
-      "http_status": 503
+      "reason": "quota",
+      "http_status": 429
     },
     "unchecked": [],
     "kept": [],
-    "first_flagged": 25,
-    "first_enforce": 8,
+    "first_flagged": 22,
+    "first_enforce": 5,
     "rounds": []
   },
   "box_writer": {
     "model": "gemini-3.5-flash-lite",
     "targets": 3,
-    "cached": 1,
-    "requests": 2,
-    "written": 2,
+    "cached": 0,
+    "requests": 7,
+    "written": 1,
     "nothing_new": 0,
-    "failed": [],
+    "failed": [
+      {
+        "company": "JSR",
+        "article_id": "4a6474f516548f7c53a5a4c3",
+        "problems": [
+          "business_headline"
+        ]
+      },
+      {
+        "company": "Vestas",
+        "article_id": "a5276265501fe9f6df724f6f",
+        "problems": [
+          "source_quote_not_in_article",
+          "bilingual_percent_mismatch"
+        ]
+      }
+    ],
     "errors": {}
-  }
+  },
+  "published_with_retryable_companies": [
+    "Corning",
+    "DOW",
+    "Thermo Fisher",
+    "Amkor Technology",
+    "Qualcomm",
+    "Eli Lilly and Company",
+    "Boeing",
+    "Ouster",
+    "Applied Materials",
+    "ASML",
+    "Besi",
+    "Vestas",
+    "Infineon",
+    "Bayer",
+    "Merck",
+    "Schott Pharma",
+    "BASF",
+    "Evonik Industries",
+    "Umicore",
+    "Solvay",
+    "Syensqo",
+    "Hexagon AB",
+    "ABB",
+    "Maxon",
+    "Siemens-Gamesa",
+    "Renishaw",
+    "Nexeon",
+    "Rio Tinto",
+    "EVG",
+    "Veolia",
+    "Airbus",
+    "Safran",
+    "Air Liquide",
+    "Arkema",
+    "Hitachi Metals",
+    "Toppan Holdings",
+    "Nabtesco",
+    "Asahi Glass",
+    "JSR",
+    "Shin-Etsu Chemicals",
+    "Tokyo Electron",
+    "Tosoh",
+    "Mitsubishi Chemical",
+    "Sumitomo Chemical",
+    "Asahi Kasei",
+    "Toray",
+    "Shanghai Electric Wind Power"
+  ]
 }

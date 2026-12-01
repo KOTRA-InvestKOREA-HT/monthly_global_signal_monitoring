@@ -1,11 +1,11 @@
 {
-  "relevant_signal_count": 208,
-  "companies_with_relevant_signals": 60,
-  "approved_count": 82,
-  "near_miss_count": 126,
-  "report_signal_count": 74,
-  "date_pending_count": 8,
+  "relevant_signal_count": 135,
+  "companies_with_relevant_signals": 56,
+  "approved_count": 46,
+  "near_miss_count": 89,
+  "report_signal_count": 35,
+  "date_pending_count": 11,
   "out_of_period_count": 0,
-  "companies_in_report": 25,
+  "companies_in_report": 18,
   "provider": "gemini"
 }
