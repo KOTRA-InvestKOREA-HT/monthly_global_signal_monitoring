@@ -1,203 +1,124 @@
 {
   "status": "completed_with_copy_failures",
-  "requests": 812,
-  "cached": 421,
-  "completed": 726,
-  "total": 726,
-  "no_body_skipped": 5,
+  "requests": 139,
+  "cached": 607,
+  "completed": 721,
+  "total": 721,
+  "no_body_skipped": 0,
   "date_hints": 0,
   "failed_articles": [],
   "diagnostics": [
     {
-      "article_id": "d33f9d84d7cb1d8b1834407c",
+      "article_id": "4f9432f456cdbd373c3f3539",
       "attempt": 1,
       "reason": "evidence_mismatch",
-      "file": "reviews/diagnostics/d33f9d84d7cb1d8b1834407c/fc358833-02d7-4442-ac63-7c107b3f12c7-attempt-1.json"
+      "file": "reviews/diagnostics/4f9432f456cdbd373c3f3539/d04d65e7-64c6-4e16-b95e-01c2602b99e5-attempt-1.json"
     },
     {
-      "article_id": "e2f54e976906c90b1f77c99f",
+      "article_id": "031702671a6f15e805e810c5",
       "attempt": 1,
+      "stage": "verify",
       "reason": "evidence_mismatch",
-      "file": "reviews/diagnostics/e2f54e976906c90b1f77c99f/e0662835-afa5-4d45-a185-a491ea36f781-attempt-1.json"
-    },
-    {
-      "article_id": "cb7cfe33dd14add5be8e2744",
-      "attempt": 1,
-      "reason": "evidence_mismatch",
-      "file": "reviews/diagnostics/cb7cfe33dd14add5be8e2744/a7bd0e4f-b0f4-4713-bc6e-f0e1474670f0-attempt-1.json"
+      "file": "reviews/diagnostics/031702671a6f15e805e810c5/969a0aef-d1af-45e5-9e17-c86d31600353-verify-attempt-1.json"
     }
   ],
   "concurrency": 4,
   "quote_removals": [
     {
-      "article_id": "d33f9d84d7cb1d8b1834407c",
+      "article_id": "1a7fa6b1a73b20428b3a20b9",
       "candidate_ids": [
-        "investment:5"
+        "investment:2"
       ]
     },
     {
-      "article_id": "f9b160a0aa1cd48f4eb0101e",
+      "article_id": "8344a487d39b964bb50636c1",
       "candidate_ids": [
+        "investment:1",
+        "investment:4",
         "relevant"
       ]
     },
     {
-      "article_id": "1c2e05fb729993494fe1ebe3",
+      "article_id": "f1ad5e38df76c581753bdea9",
+      "candidate_ids": [
+        "investment:2",
+        "relevant"
+      ]
+    },
+    {
+      "article_id": "5ca4251f2a8c6f8512decae0",
       "candidate_ids": [
         "investment:5"
       ]
     },
     {
-      "article_id": "ba17646e8c9339ac4daaf100",
+      "article_id": "8117036f71ade6ebe345fe60",
       "candidate_ids": [
-        "investment:4"
+        "investment:2"
       ]
     },
     {
-      "article_id": "fc992c5e71f7668983a52f97",
+      "article_id": "89b3740da69d954fe97983ec",
       "candidate_ids": [
-        "investment:4"
+        "investment:1",
+        "investment:2",
+        "investment:3",
+        "investment:4",
+        "investment:5",
+        "relevant"
       ]
     }
   ],
   "recheck_pending": [],
   "verification": {
     "model": "gemini-3.5-flash-lite",
-    "requested": 28,
-    "verified": 28,
+    "requested": 23,
+    "verified": 22,
     "partial": 0,
     "pending": 0,
-    "changed": 6,
+    "changed": 4,
     "failed": 0,
-    "rejected_responses": 0,
-    "errors": {}
+    "rejected_responses": 1,
+    "errors": {
+      "evidence_mismatch": 1
+    }
   },
   "key_runs": [
     {
       "key": 1,
-      "status": "paused",
-      "reason": "quota",
-      "requests": 480,
-      "completed": 426
-    },
-    {
-      "key": 2,
       "status": "completed",
-      "requests": 332,
-      "completed": 726
+      "requests": 139,
+      "completed": 721
     }
   ],
-  "approved_candidates": 89,
+  "approved_candidates": 121,
   "collection_retryable": [
     "Corning",
-    "DOW",
-    "Thermo Fisher",
-    "Amkor Technology",
-    "Qualcomm",
-    "Eli Lilly and Company",
-    "Boeing",
-    "Ouster",
-    "Applied Materials",
-    "ASML",
-    "Besi",
     "Vestas",
-    "Infineon",
     "Bayer",
-    "Merck",
-    "Schott Pharma",
-    "BASF",
-    "Evonik Industries",
     "Umicore",
-    "Solvay",
-    "Syensqo",
-    "Hexagon AB",
-    "ABB",
-    "Maxon",
-    "Siemens-Gamesa",
-    "Renishaw",
-    "Nexeon",
-    "Rio Tinto",
-    "EVG",
-    "Veolia",
-    "Airbus",
-    "Safran",
-    "Air Liquide",
-    "Arkema",
-    "Hitachi Metals",
-    "Toppan Holdings",
-    "Nabtesco",
-    "Asahi Glass",
-    "JSR",
-    "Shin-Etsu Chemicals",
-    "Tokyo Electron",
-    "Tosoh",
-    "Mitsubishi Chemical",
-    "Sumitomo Chemical",
-    "Asahi Kasei",
-    "Toray",
-    "Shanghai Electric Wind Power"
+    "Siemens-Gamesa"
   ],
   "collection_retry_passes": 1,
   "collection_retryable_before_retry": [
     "Corning",
-    "Cytiva",
-    "BorgWarner",
-    "DOW",
-    "Thermo Fisher",
     "Amkor Technology",
-    "Onsemi",
     "Qualcomm",
-    "Skyworks",
-    "Eli Lilly and Company",
-    "GE Healthcare",
     "Boeing",
-    "3M",
     "Ouster",
     "Applied Materials",
     "ASML",
-    "Besi",
-    "NXP",
-    "Norsk Hydro",
     "Vestas",
-    "Infineon",
-    "Schmalz",
     "Bayer",
-    "Merck",
-    "Schott Pharma",
-    "BASF",
-    "Evonik Industries",
-    "Heraeus",
     "Umicore",
-    "Solvay",
-    "Syensqo",
-    "Hexagon AB",
-    "ABB",
-    "Maxon",
     "Siemens-Gamesa",
-    "Renishaw",
-    "Nexeon",
     "Rio Tinto",
-    "HyproMag",
-    "EVG",
-    "Veolia",
     "Airbus",
     "Safran",
     "Air Liquide",
-    "Arkema",
-    "DNP",
-    "Hitachi Metals",
-    "Toppan Holdings",
-    "Nabtesco",
-    "Asahi Glass",
     "JSR",
-    "Shin-Etsu Chemicals",
     "Tokyo Electron",
-    "Tosoh",
-    "Mitsubishi Chemical",
-    "Sumitomo Chemical",
-    "Asahi Kasei",
     "Toray",
-    "Cheng Uei Precision",
     "Shanghai Electric Wind Power"
   ],
   "period": {
@@ -206,85 +127,65 @@
   },
   "provider": "gemini",
   "model": "gemini-3.5-flash-lite",
-  "issue_number": "7",
+  "issue_number": "6",
   "copy_failures": [
     {
-      "company": "Nabtesco",
-      "kind": "business",
-      "title": "FY2026/12 Q3 Results Briefing Web-conference Material",
-      "url": "https://www.nabtesco.com/en/news/20261113-18973/",
+      "company": "Merck",
+      "kind": "investment",
+      "investment_signal_no": 5,
+      "title": "Merck bets on Asia growth with $338m Korea investment - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Lemo0NGtsU0twYklGeVlQUTl0UEpOSUp0ZG9IQlMzQXhEN0FnYUVKV0JuakE4UTVFak9CQ1NmR0Y0SFpGSktDVU9MTjZnQWJZb1I5czhLSQ?oc=5",
       "problems": [
-        "ungrounded_numbers:69.8 billion yen"
-      ]
-    },
-    {
-      "company": "Toray",
-      "kind": "business",
-      "title": "Toray Advanced Materials President Kim Young-seop Receives Industrial Service Medal - THE ELEC, Korea Electronics Industry Media",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQUZBdjh5RUJRVlh1bXBCNGY1c3R3T0Q3Sk1ldURkMUlSMEtzNXpHTVlhZGFXV3ZKY3VocVhsRWk0eWFKYVB5NGxyMVhXTmJXRnFlTkRrRHhvRG5OYzU3M1N6TFVRRms?oc=5",
-      "problems": [
-        "ungrounded_numbers:13"
+        "ungrounded_dates:October"
       ]
     }
   ],
   "judgement_run": {
-    "id": "46590136109",
+    "id": "46801239742",
     "attempt": "1",
-    "sha": "ca4237f69ddedf68b50ddf3c9b9f3edc8304f19a",
+    "sha": "1024cee9df8bdb464b4ec77cc3ebb0f71644079a",
     "ref": "main"
   },
   "summary_writer": {
     "model": "gemini-3.5-flash-lite",
-    "articles": 157,
-    "requests": 35,
-    "cached": 140,
-    "written": 34,
+    "articles": 200,
+    "requests": 52,
+    "cached": 174,
+    "written": 49,
     "written_by": {
-      "gemini-3.5-flash-lite": 34
+      "gemini-3.5-flash-lite": 49
     },
     "failed": [
       {
-        "article_id": "372111113767937be1b6f251",
-        "company": "Nabtesco",
-        "candidate_id": "relevant",
+        "article_id": "304d6f004466e1eb54e21713",
+        "company": "Merck",
+        "candidate_id": "investment:5",
         "problems": [
-          "ungrounded_numbers:69.8 billion yen"
+          "ungrounded_dates:October"
         ],
         "rejected_copy": {
-          "summary_en": "Nabtesco posted 69.8 billion yen in precision reduction gear sales, driven by favorable capital expenditure demand from Chinese and Korean automobile manufacturers for robotics, and started delivering \"RVmini\" from the second half of 2026 as planned.",
-          "summary_ko": "Nabtesco는 정밀 감속기 매출 69.8 billion 엔을 기록했으며, 로봇용 부문에서 중국 및 한국 자동차 제조사의 우호적인 설비투자 수요에 힘입어 'RVmini' 납품을 2026년 하반기에 계획대로 시작했음."
-        }
-      },
-      {
-        "article_id": "a188ab7c24c758c3110752e5",
-        "company": "Toray",
-        "candidate_id": "relevant",
-        "problems": [
-          "ungrounded_numbers:13"
-        ],
-        "rejected_copy": {
-          "summary_en": "Toray Advanced Materials Korea invested approximately 500 billion won between 2023 and 2025, primarily in the Gumi and Saemangeum national industrial complexes. At the Gumi National Industrial Complex, the company expanded production capacity by adding its 13th and 14th film production lines for multilayer ceramic capacitors, a third carbon fiber production line, and a second meta-aramid fiber production line. At the Saemangeum National Industrial Complex, it added a second polyphenylene sulfide production line.",
-          "summary_ko": "Toray Advanced Materials Korea는 2023년부터 2025년까지 Gumi National Industrial Complex와 Saemangeum National Industrial Complex를 중심으로 약 5,000억 원을 투자했음. Gumi National Industrial Complex에서는 적층세라믹콘덴서(MLCC)용 제13 및 제14 필름 생산 라인, 제3 탄소섬유 생산 라인, 제2 메타아라미드 섬유 생산 라인을 추가해 생산 능력을 확충했으며, Saemangeum National Industrial Complex에는 제2 polyphenylene sulfide (PPS) 생산 라인을 증설했음."
+          "summary_en": "Merck Life Science CEO Jean-Charles Wirth stated in an interview in Daejeon on October 29, 2026, that he has been impressed by Korea's evolution since his first visit in 2011.",
+          "summary_ko": "한국 바이오 산업 투자 배경 및 방한 소회 - Merck Life Science의 Jean-Charles Wirth CEO는 2026년 10월 29일 대전 인터뷰에서 2011년 첫 방한 이후 한국의 진화에 깊은 인상을 받았다고 밝혔음."
         }
       }
     ],
     "errors": {},
     "rejected": {
-      "ungrounded_numbers": 2
+      "ungrounded_dates": 1
     },
     "key_runs": [
       {
         "key": 1,
-        "requests": 35
+        "requests": 52
       }
     ]
   },
   "summary_reviewer": {
     "model": "gemini-3.5-flash-lite",
-    "articles": 62,
-    "requests": 62,
-    "cached": 0,
-    "reviewed": 66,
+    "articles": 117,
+    "requests": 56,
+    "cached": 66,
+    "reviewed": 126,
     "flagged": [
       {
         "article_id": "e6e902bd629f95dd3b8ecc4a",
@@ -467,6 +368,15 @@
         "note": "'플로시트' is a Hangul transliteration of an English noun and should be translated into an established Korean term."
       },
       {
+        "article_id": "a8ac476524f9fe04d1427966",
+        "company": "Tokyo Electron",
+        "candidate_id": "investment:5",
+        "check": "mismatch",
+        "copy_phrase": "announced organizational and personnel changes",
+        "source_phrase": "",
+        "note": "English states that the changes were announced, whereas Korean states that the reorganization and appointments are scheduled to be carried out."
+      },
+      {
         "article_id": "b6f62ba6678d965a1b070aef",
         "company": "Nexeon",
         "candidate_id": "investment:3",
@@ -476,13 +386,211 @@
         "note": "The sources do not state that the £53 million backing was provided for the purpose of developing advanced silicon anode materials."
       },
       {
-        "article_id": "a8ac476524f9fe04d1427966",
-        "company": "Tokyo Electron",
+        "article_id": "73386f1d724fe07a7b0c42c4",
+        "company": "EVG",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "산화물 프리 본딩",
+        "source_phrase": "",
+        "note": "The term 산화물 프리 uses a transliteration of the English word free rather than established Korean technical terminology such as 무산화물."
+      },
+      {
+        "article_id": "491c22866461a760bf7a7fc8",
+        "company": "Arkema",
+        "candidate_id": "investment:5",
+        "check": "certainty",
+        "copy_phrase": "appointed Anneli Carlot as Chief Financial Officer",
+        "source_phrase": "will join Arkema on January 1 st , 2027 and will be appointed",
+        "note": "The copy states the appointment as done, whereas the sources state it as future."
+      },
+      {
+        "article_id": "491c22866461a760bf7a7fc8",
+        "company": "Arkema",
+        "candidate_id": "investment:5",
+        "check": "certainty",
+        "copy_phrase": "선임했으며",
+        "source_phrase": "will join Arkema on January 1 st , 2027 and will be appointed",
+        "note": "The copy states the appointment as done, whereas the sources state it as future."
+      },
+      {
+        "article_id": "27bd59ec9592d59b832f566c",
+        "company": "Vestas",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "takt time",
+        "source_phrase": "",
+        "note": "The English term takt time should not be left in Latin script."
+      },
+      {
+        "article_id": "a5276265501fe9f6df724f6f",
+        "company": "Vestas",
+        "candidate_id": "investment:1",
+        "check": "mismatch",
+        "copy_phrase": "배출을 감축했음",
+        "source_phrase": "",
+        "note": "Summary_ko states that emissions were reduced, whereas summary_en states that it is helping avoid emissions."
+      },
+      {
+        "article_id": "a5276265501fe9f6df724f6f",
+        "company": "Vestas",
+        "candidate_id": "investment:5",
+        "check": "term",
+        "copy_phrase": "최고기술운영책임자",
+        "source_phrase": "",
+        "note": "The term 최고기술운영책임자 is a literal compound coined from English parts rather than an established Korean business term."
+      },
+      {
+        "article_id": "2d2ba0a7545222e650a7f87c",
+        "company": "Cognex",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "깊이 인식",
+        "source_phrase": "depth-sensing",
+        "note": "The English term depth-sensing is literally translated as 깊이 인식 instead of using the established Korean business term 깊이 감지 or 심도 감지."
+      },
+      {
+        "article_id": "2d2ba0a7545222e650a7f87c",
+        "company": "Cognex",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "차세대",
+        "source_phrase": "next-generation",
+        "note": "The product generation detail (next-generation / 차세대) appears in the source and Korean summary but is missing from the English summary."
+      },
+      {
+        "article_id": "87d911324f1b2439afaa9ea6",
+        "company": "Bayer",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "종양학 제품",
+        "source_phrase": "",
+        "note": "종양학 제품 is a literal compound translation of oncology products and is not an established Korean term."
+      },
+      {
+        "article_id": "4931ac9c590b53e492e5169b",
+        "company": "Bayer",
+        "candidate_id": "relevant",
+        "check": "certainty",
+        "copy_phrase": "Bayer committed €500 million",
+        "source_phrase": "This planned investment",
+        "note": "The copy states the investment as committed, whereas the sources describe it as planned."
+      },
+      {
+        "article_id": "4931ac9c590b53e492e5169b",
+        "company": "Bayer",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "committed",
+        "source_phrase": "",
+        "note": "English copy states the investment as committed while the Korean copy states it as planned."
+      },
+      {
+        "article_id": "7f64289faba17403518ccd29",
+        "company": "Nabtesco",
+        "candidate_id": "investment:5",
+        "check": "term",
+        "copy_phrase": "수석전무",
+        "source_phrase": "",
+        "note": "The job title Senior Executive Officer is rendered as a different rank or role."
+      },
+      {
+        "article_id": "7f64289faba17403518ccd29",
+        "company": "Nabtesco",
         "candidate_id": "investment:5",
         "check": "mismatch",
-        "copy_phrase": "announced organizational and personnel changes",
+        "copy_phrase": "Kazumasa Kimura 사장이",
         "source_phrase": "",
-        "note": "English states that the changes were announced, whereas Korean states that the reorganization and appointments are scheduled to be carried out."
+        "note": "The CEO title of Kazumasa Kimura is present in the English summary but missing in the Korean summary."
+      },
+      {
+        "article_id": "b1316920ff6fda821e46cf51",
+        "company": "Rio Tinto",
+        "candidate_id": "relevant",
+        "check": "mismatch",
+        "copy_phrase": "Rincon 프로젝트",
+        "source_phrase": "",
+        "note": "The detail that the Rincon project is fully owned appears in the English summary but is missing in the Korean summary."
+      },
+      {
+        "article_id": "b1316920ff6fda821e46cf51",
+        "company": "Rio Tinto",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "배터리 등급",
+        "source_phrase": "",
+        "note": "The phrase '배터리 등급' is a literal translation; the established Korean industry term is '배터리급'."
+      },
+      {
+        "article_id": "b1316920ff6fda821e46cf51",
+        "company": "Rio Tinto",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "채굴 수명",
+        "source_phrase": "",
+        "note": "The term '채굴 수명' is a literal compound; the established Korean term for 'mine life' is '광산 수명'."
+      },
+      {
+        "article_id": "a0d57017badb8d36b073e0ce",
+        "company": "Tokyo Electron",
+        "candidate_id": "relevant",
+        "check": "unsupported",
+        "copy_phrase": "nm-scale W2W hybrid bonding equipment",
+        "source_phrase": "machinery equipment",
+        "note": "The sources state only that a unit acquired machinery equipment without specifying nm-scale W2W hybrid bonding equipment."
+      },
+      {
+        "article_id": "d67e43c6feacfd340ccbc837",
+        "company": "Merck",
+        "candidate_id": "investment:5",
+        "check": "unsupported",
+        "copy_phrase": "향후 경영 계획 발표",
+        "source_phrase": "",
+        "note": "The copy states that future management plans were announced, which is not supported by the source."
+      },
+      {
+        "article_id": "26a73eaa01f6b953ad501892",
+        "company": "Cheng Uei Precision",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "첫 3분기",
+        "source_phrase": "",
+        "note": "The phrase 첫 3분기 is an unnatural literal translation of first three quarters instead of established financial terminology like 3분기 누적."
+      },
+      {
+        "article_id": "f8d79ea55535bf1a3d33d83e",
+        "company": "Cytiva",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "하류 공정",
+        "source_phrase": "",
+        "note": "The term '하류 공정' is a literal compound translation of 'downstream processing'; the established biopharma industry term is '정제공정' or '다운스트림 공정'."
+      },
+      {
+        "article_id": "f6fa3892e6084dddd52a7ad6",
+        "company": "Qualcomm",
+        "candidate_id": "investment:5",
+        "check": "certainty",
+        "copy_phrase": "신규 데이터센터 사업 부문 총괄 책임자 선임",
+        "source_phrase": "will lead Qualcomm's datacenter business",
+        "note": "The copy states the appointment as a completed fact while the sources state it as a future action."
+      },
+      {
+        "article_id": "f6fa3892e6084dddd52a7ad6",
+        "company": "Qualcomm",
+        "candidate_id": "investment:5",
+        "check": "unsupported",
+        "copy_phrase": "신규",
+        "source_phrase": "",
+        "note": "The sources do not state that the datacenter business is new."
+      },
+      {
+        "article_id": "387c13c41df09f6f1243f08c",
+        "company": "Thermo Fisher",
+        "candidate_id": "relevant",
+        "check": "term",
+        "copy_phrase": "임상 실험실",
+        "source_phrase": "",
+        "note": "The term '임상 실험실' is a literal translation; the established Korean term for clinical laboratories is '임상검사실'."
       }
     ],
     "enforce": [
@@ -526,6 +634,32 @@
         "problems": [
           "review_unsupported: The sources do not state that the £53 million backing was provided for the purpose of developing advanced silicon anode materials. Copy: \"to develop its advanced silicon anode materials\" Source: \"The Fund's recent £53 million backing for Nexeon demonstrates how targeted investment can help innovative businesses develop their technologies, scale their operations and create opportunities for future economic growth.\""
         ]
+      },
+      {
+        "article_id": "491c22866461a760bf7a7fc8",
+        "company": "Arkema",
+        "candidate_id": "investment:5",
+        "problems": [
+          "review_certainty: The copy states the appointment as done, whereas the sources state it as future. Copy: \"appointed Anneli Carlot as Chief Financial Officer\" Source: \"will join Arkema on January 1 st , 2027 and will be appointed\"",
+          "review_certainty: The copy states the appointment as done, whereas the sources state it as future. Copy: \"선임했으며\" Source: \"will join Arkema on January 1 st , 2027 and will be appointed\""
+        ]
+      },
+      {
+        "article_id": "d67e43c6feacfd340ccbc837",
+        "company": "Merck",
+        "candidate_id": "investment:5",
+        "problems": [
+          "review_unsupported: The copy states that future management plans were announced, which is not supported by the source. Copy: \"향후 경영 계획 발표\""
+        ]
+      },
+      {
+        "article_id": "f6fa3892e6084dddd52a7ad6",
+        "company": "Qualcomm",
+        "candidate_id": "investment:5",
+        "problems": [
+          "review_certainty: The copy states the appointment as a completed fact while the sources state it as a future action. Copy: \"신규 데이터센터 사업 부문 총괄 책임자 선임\" Source: \"will lead Qualcomm's datacenter business\"",
+          "review_unsupported: The sources do not state that the datacenter business is new. Copy: \"신규\""
+        ]
       }
     ],
     "discarded": 0,
@@ -538,83 +672,25 @@
     },
     "unchecked": [],
     "kept": [],
-    "first_flagged": 22,
-    "first_enforce": 5,
+    "first_flagged": 45,
+    "first_enforce": 8,
     "rounds": []
   },
   "box_writer": {
     "model": "gemini-3.5-flash-lite",
-    "targets": 3,
+    "targets": 1,
     "cached": 0,
-    "requests": 7,
+    "requests": 1,
     "written": 1,
     "nothing_new": 0,
-    "failed": [
-      {
-        "company": "JSR",
-        "article_id": "4a6474f516548f7c53a5a4c3",
-        "problems": [
-          "business_headline"
-        ]
-      },
-      {
-        "company": "Vestas",
-        "article_id": "a5276265501fe9f6df724f6f",
-        "problems": [
-          "source_quote_not_in_article",
-          "bilingual_percent_mismatch"
-        ]
-      }
-    ],
+    "failed": [],
     "errors": {}
   },
   "published_with_retryable_companies": [
     "Corning",
-    "DOW",
-    "Thermo Fisher",
-    "Amkor Technology",
-    "Qualcomm",
-    "Eli Lilly and Company",
-    "Boeing",
-    "Ouster",
-    "Applied Materials",
-    "ASML",
-    "Besi",
     "Vestas",
-    "Infineon",
     "Bayer",
-    "Merck",
-    "Schott Pharma",
-    "BASF",
-    "Evonik Industries",
     "Umicore",
-    "Solvay",
-    "Syensqo",
-    "Hexagon AB",
-    "ABB",
-    "Maxon",
-    "Siemens-Gamesa",
-    "Renishaw",
-    "Nexeon",
-    "Rio Tinto",
-    "EVG",
-    "Veolia",
-    "Airbus",
-    "Safran",
-    "Air Liquide",
-    "Arkema",
-    "Hitachi Metals",
-    "Toppan Holdings",
-    "Nabtesco",
-    "Asahi Glass",
-    "JSR",
-    "Shin-Etsu Chemicals",
-    "Tokyo Electron",
-    "Tosoh",
-    "Mitsubishi Chemical",
-    "Sumitomo Chemical",
-    "Asahi Kasei",
-    "Toray",
-    "Shanghai Electric Wind Power"
+    "Siemens-Gamesa"
   ]
 }

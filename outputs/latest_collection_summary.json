@@ -1,17 +1,17 @@
 {
-  "run_started_at": "2026-12-01T06:33:52Z",
+  "run_started_at": "2026-12-02T03:24:07Z",
   "collection_resume_version": 1,
   "collection_input_digest": "182304a33498781bc3cdf1fb7fe799e40a1c51c9ebeceb1c6b61bf9a5356c0e9",
   "html_network": {
-    "attempts": 195,
-    "skipped": 1,
-    "elapsed_ms": 185145,
-    "bot_challenges": 1,
+    "attempts": 64,
+    "skipped": 2,
+    "elapsed_ms": 79499,
+    "bot_challenges": 0,
     "challenge_skipped": 0
   },
-  "cached_company_count": 17,
-  "resumed_company_count": 58,
-  "retryable_company_count": 47,
+  "cached_company_count": 58,
+  "resumed_company_count": 18,
+  "retryable_company_count": 5,
   "collection_coverage": [
     {
       "company": "Australian Strategic Metals",
@@ -41,7 +41,7 @@
       "company": "Cytiva",
       "status": "incomplete",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Moderna",
@@ -89,78 +89,78 @@
       "company": "BorgWarner",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "DOW",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Thermo Fisher",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Amkor Technology",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Onsemi",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Qualcomm",
       "status": "incomplete",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Skyworks",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Eli Lilly and Company",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "GE Healthcare",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Boeing",
       "status": "incomplete",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "3M",
       "status": "incomplete",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Ouster",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Applied Materials",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
@@ -178,26 +178,26 @@
     {
       "company": "ASML",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Besi",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "NXP",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Norsk Hydro",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Vestas",
@@ -214,14 +214,14 @@
     {
       "company": "Infineon",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Schmalz",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Bayer",
@@ -232,32 +232,32 @@
     {
       "company": "Merck",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Schott Pharma",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "BASF",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Evonik Industries",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Heraeus",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Jenoptik",
@@ -280,32 +280,32 @@
     {
       "company": "Solvay",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Syensqo",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Hexagon AB",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "ABB",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Maxon",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Siemens-Gamesa",
@@ -316,32 +316,32 @@
     {
       "company": "Renishaw",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Nexeon",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Rio Tinto",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "HyproMag",
       "status": "incomplete",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "EVG",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Plansee",
@@ -358,179 +358,178 @@
     {
       "company": "Veolia",
       "status": "incomplete",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Airbus",
       "status": "incomplete",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Safran",
       "status": "incomplete",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Air Liquide",
       "status": "incomplete",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Arkema",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "DNP",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Hitachi Metals",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Toppan Holdings",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Nabtesco",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Asahi Glass",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "JSR",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Shin-Etsu Chemicals",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Tokyo Electron",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Tosoh",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Mitsubishi Chemical",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Sumitomo Chemical",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Asahi Kasei",
       "status": "completed",
-      "retryable": true,
-      "cached": false
+      "retryable": false,
+      "cached": true
     },
     {
       "company": "Toray",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     },
     {
       "company": "Cheng Uei Precision",
       "status": "completed",
       "retryable": false,
-      "cached": false
+      "cached": true
     },
     {
       "company": "Shanghai Electric Wind Power",
       "status": "completed",
-      "retryable": true,
+      "retryable": false,
       "cached": false
     }
   ],
-  "run_finished_at": "2026-12-01T06:42:21Z",
+  "run_finished_at": "2026-12-02T03:25:48Z",
   "company_timings": [
     {
       "company": "Australian Strategic Metals",
-      "elapsed_ms": 42,
+      "elapsed_ms": 6,
       "request_count": 0,
       "result_count": 5,
       "cached": true
     },
     {
       "company": "Cognex",
-      "elapsed_ms": 44,
+      "elapsed_ms": 41,
       "request_count": 0,
       "result_count": 9,
       "cached": true
     },
     {
       "company": "Corning",
-      "elapsed_ms": 508671,
-      "request_count": 10,
+      "elapsed_ms": 100335,
+      "request_count": 16,
       "result_count": 8,
       "cached": false
     },
     {
       "company": "Charles River",
-      "elapsed_ms": 39,
+      "elapsed_ms": 43,
       "request_count": 0,
       "result_count": 10,
       "cached": true
     },
     {
       "company": "Cytiva",
-      "elapsed_ms": 1863,
-      "request_count": 1,
+      "elapsed_ms": 43,
+      "request_count": 0,
       "result_count": 13,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Moderna",
-      "elapsed_ms": 28,
+      "elapsed_ms": 9,
       "request_count": 0,
       "result_count": 13,
       "cached": true
     },
     {
       "company": "West Pharmaceutical",
-      "elapsed_ms": 28,
+      "elapsed_ms": 10,
       "request_count": 0,
       "result_count": 9,
       "cached": true
     },
     {
       "company": "Dupont",
-      "elapsed_ms": 11,
+      "elapsed_ms": 10,
       "request_count": 0,
       "result_count": 9,
       "cached": true
@@ -544,67 +543,64 @@
     },
     {
       "company": "TIMET",
-      "elapsed_ms": 8,
+      "elapsed_ms": 7,
       "request_count": 0,
       "result_count": 1,
       "cached": true
     },
     {
       "company": "Air Products",
-      "elapsed_ms": 14,
+      "elapsed_ms": 7,
       "request_count": 0,
       "result_count": 10,
       "cached": true
     },
     {
       "company": "Chemours",
-      "elapsed_ms": 29,
+      "elapsed_ms": 11,
       "request_count": 0,
       "result_count": 11,
       "cached": true
     },
     {
       "company": "BorgWarner",
-      "elapsed_ms": 4085,
-      "request_count": 1,
+      "elapsed_ms": 6,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "DOW",
-      "elapsed_ms": 506977,
-      "request_count": 3,
+      "elapsed_ms": 10,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Thermo Fisher",
-      "elapsed_ms": 507029,
-      "request_count": 3,
+      "elapsed_ms": 10,
+      "request_count": 0,
       "result_count": 14,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Amkor Technology",
-      "elapsed_ms": 508589,
-      "request_count": 22,
-      "result_count": 12,
-      "cached": false
-    },
-    {
-      "company": "Onsemi",
-      "elapsed_ms": 253978,
+      "elapsed_ms": 39645,
       "request_count": 2,
-      "result_count": 14,
+      "result_count": 12,
       "cached": false,
       "resumed": true
     },
     {
+      "company": "Onsemi",
+      "elapsed_ms": 60,
+      "request_count": 0,
+      "result_count": 14,
+      "cached": true
+    },
+    {
       "company": "Qualcomm",
-      "elapsed_ms": 507063,
+      "elapsed_ms": 41688,
       "request_count": 3,
       "result_count": 16,
       "cached": false,
@@ -612,31 +608,28 @@
     },
     {
       "company": "Skyworks",
-      "elapsed_ms": 256245,
-      "request_count": 2,
+      "elapsed_ms": 46,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Eli Lilly and Company",
-      "elapsed_ms": 506989,
-      "request_count": 3,
+      "elapsed_ms": 22,
+      "request_count": 0,
       "result_count": 16,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "GE Healthcare",
-      "elapsed_ms": 378767,
-      "request_count": 3,
+      "elapsed_ms": 21,
+      "request_count": 0,
       "result_count": 14,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Boeing",
-      "elapsed_ms": 506991,
+      "elapsed_ms": 62416,
       "request_count": 3,
       "result_count": 16,
       "cached": false,
@@ -644,23 +637,22 @@
     },
     {
       "company": "3M",
-      "elapsed_ms": 380143,
-      "request_count": 3,
+      "elapsed_ms": 26,
+      "request_count": 0,
       "result_count": 13,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Ouster",
-      "elapsed_ms": 506963,
-      "request_count": 3,
+      "elapsed_ms": 45695,
+      "request_count": 2,
       "result_count": 16,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Applied Materials",
-      "elapsed_ms": 506956,
+      "elapsed_ms": 64572,
       "request_count": 3,
       "result_count": 16,
       "cached": false,
@@ -668,21 +660,21 @@
     },
     {
       "company": "Magnix",
-      "elapsed_ms": 8,
+      "elapsed_ms": 41,
       "request_count": 0,
       "result_count": 2,
       "cached": true
     },
     {
       "company": "Prodrive",
-      "elapsed_ms": 6,
+      "elapsed_ms": 31,
       "request_count": 0,
       "result_count": 0,
       "cached": true
     },
     {
       "company": "ASML",
-      "elapsed_ms": 506943,
+      "elapsed_ms": 67107,
       "request_count": 3,
       "result_count": 13,
       "cached": false,
@@ -690,387 +682,355 @@
     },
     {
       "company": "Besi",
-      "elapsed_ms": 506860,
-      "request_count": 3,
+      "elapsed_ms": 15,
+      "request_count": 0,
       "result_count": 11,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "NXP",
-      "elapsed_ms": 390802,
-      "request_count": 3,
+      "elapsed_ms": 15,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Norsk Hydro",
-      "elapsed_ms": 274614,
-      "request_count": 2,
+      "elapsed_ms": 8,
+      "request_count": 0,
       "result_count": 13,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Vestas",
-      "elapsed_ms": 506920,
-      "request_count": 3,
+      "elapsed_ms": 85680,
+      "request_count": 5,
       "result_count": 16,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Heidenhain",
-      "elapsed_ms": 13,
+      "elapsed_ms": 4,
       "request_count": 0,
       "result_count": 10,
       "cached": true
     },
     {
       "company": "Infineon",
-      "elapsed_ms": 506867,
-      "request_count": 3,
+      "elapsed_ms": 31,
+      "request_count": 0,
       "result_count": 16,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Schmalz",
-      "elapsed_ms": 395054,
-      "request_count": 3,
+      "elapsed_ms": 19,
+      "request_count": 0,
       "result_count": 5,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Bayer",
-      "elapsed_ms": 506790,
-      "request_count": 4,
+      "elapsed_ms": 19526,
+      "request_count": 1,
       "result_count": 12,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Merck",
-      "elapsed_ms": 506797,
-      "request_count": 3,
+      "elapsed_ms": 16,
+      "request_count": 0,
       "result_count": 8,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Schott Pharma",
-      "elapsed_ms": 506740,
-      "request_count": 3,
+      "elapsed_ms": 10,
+      "request_count": 0,
       "result_count": 5,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "BASF",
-      "elapsed_ms": 506734,
-      "request_count": 3,
+      "elapsed_ms": 4,
+      "request_count": 0,
       "result_count": 13,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Evonik Industries",
-      "elapsed_ms": 506741,
-      "request_count": 3,
+      "elapsed_ms": 7,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Heraeus",
-      "elapsed_ms": 471271,
-      "request_count": 3,
+      "elapsed_ms": 5,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Jenoptik",
-      "elapsed_ms": 8,
+      "elapsed_ms": 7,
       "request_count": 0,
       "result_count": 10,
       "cached": true
     },
     {
       "company": "EMM(Umicore)",
-      "elapsed_ms": 6,
+      "elapsed_ms": 9,
       "request_count": 0,
       "result_count": 9,
       "cached": true
     },
     {
       "company": "Umicore",
-      "elapsed_ms": 506719,
-      "request_count": 3,
+      "elapsed_ms": 21444,
+      "request_count": 1,
       "result_count": 11,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Solvay",
-      "elapsed_ms": 506716,
-      "request_count": 3,
+      "elapsed_ms": 14,
+      "request_count": 0,
       "result_count": 11,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Syensqo",
-      "elapsed_ms": 506723,
-      "request_count": 3,
+      "elapsed_ms": 16,
+      "request_count": 0,
       "result_count": 6,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Hexagon AB",
-      "elapsed_ms": 506724,
-      "request_count": 3,
+      "elapsed_ms": 11,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "ABB",
-      "elapsed_ms": 506764,
-      "request_count": 4,
+      "elapsed_ms": 11,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Maxon",
-      "elapsed_ms": 506700,
-      "request_count": 3,
+      "elapsed_ms": 7,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Siemens-Gamesa",
-      "elapsed_ms": 506734,
-      "request_count": 3,
+      "elapsed_ms": 53937,
+      "request_count": 2,
       "result_count": 16,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Renishaw",
-      "elapsed_ms": 506664,
-      "request_count": 4,
+      "elapsed_ms": 6,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Nexeon",
-      "elapsed_ms": 506657,
-      "request_count": 3,
+      "elapsed_ms": 28,
+      "request_count": 0,
       "result_count": 6,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Rio Tinto",
-      "elapsed_ms": 506716,
-      "request_count": 3,
+      "elapsed_ms": 22682,
+      "request_count": 1,
       "result_count": 18,
       "cached": false,
       "resumed": true
     },
     {
       "company": "HyproMag",
-      "elapsed_ms": 495157,
-      "request_count": 3,
+      "elapsed_ms": 5,
+      "request_count": 0,
       "result_count": 4,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "EVG",
-      "elapsed_ms": 506671,
-      "request_count": 3,
+      "elapsed_ms": 21,
+      "request_count": 0,
       "result_count": 11,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Plansee",
-      "elapsed_ms": 3,
+      "elapsed_ms": 20,
       "request_count": 0,
       "result_count": 3,
       "cached": true
     },
     {
       "company": "Texcell",
-      "elapsed_ms": 2,
+      "elapsed_ms": 8,
       "request_count": 0,
       "result_count": 1,
       "cached": true
     },
     {
       "company": "Veolia",
-      "elapsed_ms": 506681,
-      "request_count": 3,
+      "elapsed_ms": 8,
+      "request_count": 0,
       "result_count": 8,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Airbus",
-      "elapsed_ms": 506693,
-      "request_count": 3,
+      "elapsed_ms": 24988,
+      "request_count": 1,
       "result_count": 9,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Safran",
-      "elapsed_ms": 506714,
-      "request_count": 3,
+      "elapsed_ms": 81661,
+      "request_count": 4,
       "result_count": 12,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Air Liquide",
-      "elapsed_ms": 506679,
-      "request_count": 3,
+      "elapsed_ms": 28793,
+      "request_count": 1,
       "result_count": 8,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Arkema",
-      "elapsed_ms": 396029,
-      "request_count": 2,
+      "elapsed_ms": 8,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "DNP",
-      "elapsed_ms": 335727,
-      "request_count": 2,
+      "elapsed_ms": 6,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Hitachi Metals",
-      "elapsed_ms": 507056,
-      "request_count": 3,
+      "elapsed_ms": 6,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Toppan Holdings",
-      "elapsed_ms": 506626,
-      "request_count": 2,
+      "elapsed_ms": 5,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Nabtesco",
-      "elapsed_ms": 506551,
-      "request_count": 2,
+      "elapsed_ms": 5,
+      "request_count": 0,
       "result_count": 14,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Asahi Glass",
-      "elapsed_ms": 506547,
-      "request_count": 2,
+      "elapsed_ms": 4,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "JSR",
-      "elapsed_ms": 506663,
-      "request_count": 2,
+      "elapsed_ms": 74184,
+      "request_count": 3,
       "result_count": 13,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Shin-Etsu Chemicals",
-      "elapsed_ms": 506540,
-      "request_count": 2,
+      "elapsed_ms": 13,
+      "request_count": 0,
       "result_count": 11,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Tokyo Electron",
-      "elapsed_ms": 506657,
-      "request_count": 2,
+      "elapsed_ms": 74783,
+      "request_count": 3,
       "result_count": 13,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Tosoh",
-      "elapsed_ms": 506558,
-      "request_count": 2,
+      "elapsed_ms": 17,
+      "request_count": 0,
       "result_count": 5,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Mitsubishi Chemical",
-      "elapsed_ms": 506546,
-      "request_count": 2,
+      "elapsed_ms": 18,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Sumitomo Chemical",
-      "elapsed_ms": 506558,
-      "request_count": 2,
+      "elapsed_ms": 7,
+      "request_count": 0,
       "result_count": 10,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Asahi Kasei",
-      "elapsed_ms": 506566,
-      "request_count": 2,
+      "elapsed_ms": 6,
+      "request_count": 0,
       "result_count": 12,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Toray",
-      "elapsed_ms": 506574,
-      "request_count": 2,
+      "elapsed_ms": 36392,
+      "request_count": 1,
       "result_count": 10,
       "cached": false,
       "resumed": true
     },
     {
       "company": "Cheng Uei Precision",
-      "elapsed_ms": 241695,
-      "request_count": 1,
+      "elapsed_ms": 8,
+      "request_count": 0,
       "result_count": 3,
-      "cached": false,
-      "resumed": true
+      "cached": true
     },
     {
       "company": "Shanghai Electric Wind Power",
-      "elapsed_ms": 506564,
-      "request_count": 8,
+      "elapsed_ms": 37040,
+      "request_count": 1,
       "result_count": 12,
       "cached": false,
       "resumed": true
@@ -1173,8 +1133,8 @@
       "fallback_found": 6,
       "fallback_search": {
         "rss_items": 31,
-        "in_period": 28,
-        "screened": 14
+        "in_period": 20,
+        "screened": 10
       },
       "fallback_noise_dropped": {
         "routine_notice": 1
@@ -4623,13 +4583,13 @@
   "trend_discovery_per_company": 4,
   "stock_commentary_dropped": 0,
   "external_noise_dropped": {
-    "target_not_mentioned": 7
+    "target_not_mentioned": 12
   },
   "search_screen": {
     "fallback": {
       "rss_items": 2097,
-      "in_period": 1709,
-      "screened": 1192,
+      "in_period": 1701,
+      "screened": 1188,
       "max_rss_items": 100
     },
     "trend_discovery": {
@@ -4644,40 +4604,40 @@
       "screened": 299,
       "max_rss_items": 49
     },
-    "fallback_cut_by_source_cap": 813
+    "fallback_cut_by_source_cap": 809
   },
   "body_quality": {
-    "body_rows": 532,
-    "title_near_start_share": 0.701,
+    "body_rows": 633,
+    "title_near_start_share": 0.735,
     "chrome_prefix_rows": 1,
-    "raw_entity_body_rows": 10,
+    "raw_entity_body_rows": 16,
     "login_wall_rows": 0,
     "cross_url_duplicate_body_rows": 10,
     "feed_summary_body_rows": 3,
-    "external_rows": 437,
-    "external_no_body_rows": 231,
-    "google_date_only_rows": 251
+    "external_rows": 432,
+    "external_no_body_rows": 125,
+    "google_date_only_rows": 156
   },
   "external_news_reserved": 18,
   "external_news_per_company": 3,
   "korea_news_found": 299,
   "korea_news_kept": 72,
   "korea_news_per_company": 2,
-  "google_news_rows": 437,
-  "google_news_decoded_count": 216,
+  "google_news_rows": 432,
+  "google_news_decoded_count": 321,
   "official_title_recovery_count": 0,
-  "google_news_unresolved_count": 2,
+  "google_news_unresolved_count": 3,
   "google_news_decode_failures": {
-    "article_page_http_429": 2
+    "article_page_http_429": 3
   },
-  "google_probe_paused_count": 154,
+  "google_probe_paused_count": 0,
   "google_probe_stats": {
-    "requests": 312,
-    "rate_limited": 4,
-    "cooldowns": 4,
-    "cooldown_ms": 180000,
-    "retried": 3,
-    "paused": 154
+    "requests": 94,
+    "rate_limited": 0,
+    "cooldowns": 0,
+    "cooldown_ms": 0,
+    "retried": 0,
+    "paused": 0
   },
   "feed_summary_body_count": 3,
   "company_count": 77,
@@ -4694,7 +4654,7 @@
   "date_range_mode": "explicit",
   "from_date": "2026-11-01",
   "to_date": "2026-11-30",
-  "lookback_days": 33,
+  "lookback_days": 34,
   "max_per_source": 6,
   "max_per_company": 10,
   "company_concurrency": 4,
@@ -4704,21 +4664,21 @@
   "max_detail_per_company": 10,
   "fallback_mode": "always",
   "fallback_min_results": 1,
-  "request_count": 192,
+  "request_count": 56,
   "fetch_retries": 2,
-  "retry_count": 8,
-  "result_count": 792,
+  "retry_count": 10,
+  "result_count": 787,
   "official_result_count": 355,
   "press_release_result_count": 171,
   "undated_result_count": 59,
   "date_status_counts": {
-    "confirmed": 647,
-    "conflicting": 37,
+    "confirmed": 627,
+    "conflicting": 52,
     "estimated": 49,
     "unknown": 59
   },
   "month_only_result_count": 8,
-  "date_conflict_result_count": 37,
+  "date_conflict_result_count": 52,
   "undated_with_body_count": 46,
   "link_policy": "proposed",
   "link_verdict_counts": {
@@ -6278,19 +6238,19 @@
     "index_or_category_page": 2
   },
   "published_at_source_counts": {
-    "time_tag": 40,
+    "time_tag": 41,
     "feed": 74,
-    "jsonld": 179,
+    "jsonld": 203,
     "listing": 46,
     "body_text": 41,
     "url": 6,
     "text": 1,
     "none": 59,
-    "meta": 94,
+    "meta": 159,
     "modified_cms": 1,
-    "aggregator_feed": 251
+    "aggregator_feed": 156
   },
-  "fallback_result_count": 437,
+  "fallback_result_count": 432,
   "companies_with_results": 76,
   "companies_with_official_results": 64,
   "companies_without_results": [
@@ -6314,7 +6274,7 @@
     "Thermo Fisher": 14,
     "Amkor Technology": 12,
     "Onsemi": 14,
-    "Qualcomm": 16,
+    "Qualcomm": 15,
     "Skyworks": 10,
     "Eli Lilly and Company": 15,
     "GE Healthcare": 13,
@@ -6342,7 +6302,7 @@
     "EMM(Umicore)": 9,
     "Umicore": 11,
     "Solvay": 11,
-    "Syensqo": 6,
+    "Syensqo": 4,
     "Hexagon AB": 12,
     "ABB": 12,
     "Maxon": 10,
@@ -6361,13 +6321,13 @@
     "Arkema": 12,
     "DNP": 12,
     "Hitachi Metals": 10,
-    "Toppan Holdings": 10,
+    "Toppan Holdings": 9,
     "Nabtesco": 14,
     "Asahi Glass": 10,
     "JSR": 13,
     "Shin-Etsu Chemicals": 11,
     "Tokyo Electron": 13,
-    "Tosoh": 4,
+    "Tosoh": 3,
     "Mitsubishi Chemical": 10,
     "Sumitomo Chemical": 10,
     "Asahi Kasei": 12,
@@ -6454,7 +6414,7 @@
     "Cheng Uei Precision": 1,
     "Shanghai Electric Wind Power": 6
   },
-  "error_count": 306,
+  "error_count": 193,
   "errors": [
     {
       "target_no": 2,
@@ -6532,49 +6492,9 @@
       "target_no": 3,
       "company": "Corning",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREtTWGVIQm5Wd25OVWFJN0h6U3ZHNTduNmk4TVVBa1pNZ2VQbVFDY051bV8yRDRXMTR2NGV6WkI4bm04X3hqelRaY0lTd1JvaU9CVFFVYmwtTUt1YlhrU0FRV0xxTjVrZy01RUFoYktlak9QS0ItNVh1NjZIZ2ZUeDFhZEtJb25xMHBTeExwa0p1UQ?oc=5",
-      "source_name": "Google News: TIKR.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 3,
-      "company": "Corning",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRnN0Z2ZfRnBSSHJVNkNUNnZGQUp0NW1qV0pxcXNabnA2d2dlajBIUGM1TU1IUFRqbzZhUWp4dVJVZjJrclBhNmh3cG83c25QTjlYVGNYVmY2RmNVU2J2RUZMaDhyU2NfVWxsM2V2X2VWZUJBbWVTaHdSeDZQS1RJWXFGbzdxQlBkci1xVHlsV2V6Z0NIU3d2NXhaQ0hZbzNGcldXaDVzUGhzNjZDZkljb04wMllsaS1WWFdJT2VObDEwNWxweWotOUNCcw?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 3,
-      "company": "Corning",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzFoT0dXWldMQm45Y1lhUUM5a2FCRXFjY2lHbkthZS0zU0RXMndZX2RVZDVRV01QV3dwZGs4TjJMMTRBMkVZLWlGMy0yLWhOTlcyeEtzNkVLYnZzWS1xazRuaUM1cnFzNFFoOXNUbS1TUnY1SzVGYTd6bVFLQTJpQk01Zkc2ZjJUX1U2N0I5QXdrWURfS2QtSHRvN0ktY0ZrNEJyOHZCLXJKUUJXLW1XTHljSVdNS3hlWEM2VkZhbHc?oc=5",
       "source_name": "Google News: ACKO Drive",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 3,
-      "company": "Corning",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGJXZ1lIQk8tbEdtbnlVSzNhR3cyMVdfdDFnVEZCc3dlbGNxSGlGWm5weGszTnQzZGtPaFNuemtrZ2F4ZzA5MzRKblB3a0RORVFSUlFxVzNtZjljUFJlelh3ME5wWTNUNjRtdWktWEZRRHhyeDZMQjZTTHJjeXpldlVYbm5udzNLcHYzQWtpME94RXVRa1FFdw?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 3,
-      "company": "Corning",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdEhnSTdEd0lzMzJ2M2syRV9SdHhxRklRM2NUT1FPSXRDeV9Ua0dndXFZVnZ1clROZGRjd1I2NTZVQXBtRWVfSzNYbEc5X1g4UVdscl9RMS1lS2xrZzJKczdPbDlUUzVGaExIRnkwNl9zNGZ3R1ZHOUZsSmgxQ2pKQUIyNXlpOGxwdG9IRlZrZy1PTnIyZ0NhQXg4dHNNWDhsMWRzc08yXy04bmxpMGQyVXFXS0d2TkRfeWdrZ0w4STB1cXF1RnhaVllnZVZidUlNcWdlLXo3REY0cktsRkh5STFn?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 3,
-      "company": "Corning",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xNEJ2MFM1MmpkcFNLbGxVMDR2alFxbEpmNDhnVHl3d3R2TVJVd080MV9vZThUek1fSGpOaG9xN0lIWlpwVkdHQS16S2gweUt3UXVKcDFsME1yQQ?oc=5",
-      "source_name": "Google News: www.tokenpost.com",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 5,
@@ -6742,7 +6662,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80S1AyYWlVYTZ5QlZkUDNKUUxKMVpQRTdEdEx2R2hwNzB4MXo1ckRNUmxHUFd5R0lIVTdEMHcxaDZJXzRpM3Jub2tCWl9nRExrdzhwRnJ1N3hwVTJXYS1DZDI4cFo?oc=5",
       "source_name": "Google News: BeInCrypto",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 15,
@@ -6770,78 +6690,6 @@
       "source_name": "Thermo Fisher - SEC Filings / Regulatory Filings",
       "kind": "filing",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "target_no": 15,
-      "company": "Thermo Fisher",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVJKcy0yeXg2NHl3aUZFdkFQSUtuZlNRWGlfR3FBSjNDUUM2YmZ4Znh3bFNvRGhrNzY5YW1zamEwUnowZ3BOYWw4NHlPS25RcnJGRFFfeWdaRE11VDQ0STFRdV8xbnd2bUF0a2RWVVlXWkhjeWpMMDliaWJyUEp0OXhaWFEwWkFXbGtHcm1GaVpKMC1ldVpuRDVPU1FOdXFtalJEdHJEY1Q4dExFbnZiTTVlZk1qbUpMZ2pmS3BGczA4SnloWnJmYmRiMFR0b0FONEdFQUU0cw?oc=5",
-      "source_name": "Google News: BioPharma APAC",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 15,
-      "company": "Thermo Fisher",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lcm5uUEktR3h4ZjFxMC1TLUZCbm9mR0xQb1ZrNnI0Z0xfUGxsNmwzVEF0bER2Y3lSRk04dnpCMUxabEtfN0s4S3dEblJyYVJkQlV6N21nbEQ?oc=5",
-      "source_name": "Google News: TOKENPOST",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 15,
-      "company": "Thermo Fisher",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU5ESHZtcVNxaG1lSGd2OWxDWlJJdC15QWFJald3Tk1TZjlUTGNoTHQwWlFxUnNSaHREamlaajczX3JzTGlTX09IeEoyczNwb3lSSDFXWVByZ3F0UVBsRlhhaEZ2cnhNck5vTTNWN1JTRmpoSEdEclh3aG1IRUlTSWxaOXEtcEl0OVJwOA?oc=5",
-      "source_name": "Google News: Wisevoter",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnJfbTV2eDRUWEtFRjdNLUFJXzR5blJ1ZkUzNVpWZFBZTjhlRXgyTEZFbUFjaUhoUzlpZ2p2TE1RV0NleWRtVUw4OTZrWXktRDZMMkVxMFlvNU5xZGVHYlY5bFhvdC1MamZvb1FqODZsb3RRQTV5S0dwQVZkSUZtRzVfeW85N19VUHJGMXVseDEyTzBFeEpJTGVDNVRDcUh4bXViZXpBcGN6N0oyQk1zZi1Vc0g?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lakhIUm1RUGVsUWtWOC1sSWRKdGdtMU5mNHQzVVpBU0JwMGtkZC1PaW54TkVVa19LY25tTTBLTWRoY01PanpFUEY0XzRiejQtTEQ0OUNKMld5a2xHZGlvRVhoVTlrNzVDZXpVOS1EaDY0QzFkX2c?oc=5",
-      "source_name": "Google News: BigGo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaExFX0J0cDBjLU96eHUwMUJLQ196b3BMOHRES1RSWUFPMFZRQjdiTDFkUnBZWFJvWVd3VVVPZncyLUJjNDNjdGlmeTZVcVZIWmtSSjRVdUFKdlV0a3lVR2l1TFY2MUp1cFA4UUU1X2E0dGczSmNmeFVERlhRNEhhdVdRS1dSS1IwY3RDMWVLZG8yZThMUFE?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW03ajB4bjBsM2cwVkl2Z29iVTl4MHlHUWJ5NGp1X3N1YUU4dTJaWUs4MFJwWVhzTmZyRllvNmNWQ21jSGJyVE52Mlg1ZmMxbk81b1M0RjdtWTZBZFFCa3ZfZWpoVkQ0eWVNTEFyRXZaX1JSSWxWbWVNWUd5OFJvQVFyS1pLaXRMc05aVkVmdmNsbk0wUUgzQUt2SkI0dGROUXplcVMyd0ZOcFAzbzg3Nk5B?oc=5",
-      "source_name": "Google News: Moomoo",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14U0hkV185VkJmZGswMzMtRFNqeWZreGtwWF8zaEJXLTdiVFdWSUdpSi1tZHN2bjZBRXIxa1RfcnN4TmJxV1FuLUlFeVZ4NVQ2?oc=5",
-      "source_name": "Google News: Trend News Agency",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 16,
-      "company": "Amkor Technology",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1JOaHVxdzZYbUM2cEJCTWhPdEFpMWVIQ3M0V1YyLXhwTVZac3d0OG1zSElRTnU1YlRDQ3M4b2VNR1ZMeW96WDNBVE1qYmpyQ24wdS1rXy11R2FEMW9sbFh5WXVIMnByM29xY1R6aVFaWmRUcDFHdmRBcWxGbkNnaHlod1FDNng3UmlnVjVGcG5rYmU4YzdPSmEtNzlZWUEtT2FSeGltTTlCMFBTS2RLR0g5MHVSQTM4N2c0eA?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 17,
@@ -6892,49 +6740,9 @@
       "target_no": 18,
       "company": "Qualcomm",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTV1TFRGQjVlTkc0TGVaOGJ1YUJxOTFER3RQaFFTU0Fab255RWJlRUFKRjN0MmhjZHFNcVlQbjRTbzNBUnZ1MkxFTF9wY0ZYY0pscXRuWDY2SHFCZG9jakJRN1lUM3lGMmVvaDFLb1ZnNmFraS1CWDc3dnAwVmdfX0Z0Wk1IZlc3ZUd5dXY5MVlLeDlxQjl6MHBzcm5WcUZzbTUtU1NFZmw4dw?oc=5",
-      "source_name": "Google News: The Weekly Driver",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 18,
-      "company": "Qualcomm",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UUU1QTVSQnRvVG84eGFidnpuUzdCRkxPWVBFLU5Mb1RmSnpFMjJ6Q25ONjFxOXZvNnFZVTZMa3hQNV9uc0FGaXZ1QVhzaWQ0aGE5bVgxY2VCTlNkRVVBOUtpM0ZIY21NWk1CemowQ1ROZ04xYnc?oc=5",
-      "source_name": "Google News: BigGo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 18,
-      "company": "Qualcomm",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHem93SFVRQXJ5OTdlSXNqY0xwTWpGY054cmdBVThPNU9LRXVRdHItSjhuLUV0MUZlQUM5a3NVM3AtWHZJZDM5ZHpLaVlIVFdOUi1fOEdybDZCck42Sk1pTDZPaUt4OGxOazFUUFdVRlpBX2dwSExjaFRXem1SUXM?oc=5",
-      "source_name": "Google News: Automotive News",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 18,
-      "company": "Qualcomm",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXU1YmNObjlSbDFmanEzM0pvRHBqZkRGSzV5Wm5CaEZUMEVtTlVzdG1OekU1YnIwYWI3Xzg1UVJRR29Bc3RvQU5MVmFnVE1OSVpoejVfX1RXOXNlZ0dPdl9Md1RERGV3R0ZCZEJqSHNOVkhSa3N0YXNYeUs3SFF5NlpET2loNl9jc1JOZ0hKYw?oc=5",
       "source_name": "Google News: Traders Union",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 18,
-      "company": "Qualcomm",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZmNLV2plUmpvX1JEb2VFcFRGd1hzRjJQdG44ZGNrX2g2Y2h2Q2dfRmRIT1QzS2UxcXRHUEttdVE0S01hR0Z4SUxpUHJoQTFTcXA5T0k4anpzTWFwTUhhV3psZDNrNzE3azdwTzA2Y0xrNEZBWVpEMHRkMHV0YTZfV0tzLThSaEYtVjhTRDJNT1JERHNFSVBKSmxzTUdKTlE?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 18,
-      "company": "Qualcomm",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDdMQkFTUkw5Z0tuV2VFWUhKUE1wQS1DZDU2aWZXc01yb3FuNTNnQUlQMktuWGtsMzVSWTlDMFdSSzZQZ1ViS1lYOHF6UWhISUZxQUsxSW9SWEpGMzg1NDFQc2Z6VVRXbkFmUVR6UDBaaHhHWjQxTXpKRFZ0ZFBCLXFPMXJhMGJxMlpqVTdRUE9oMUlTWkMtUEI3czlkV2NjQ2t4ZldEeWJhZw?oc=5",
-      "source_name": "Google News: Qualcomm",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 19,
@@ -6973,25 +6781,9 @@
       "target_no": 20,
       "company": "Eli Lilly and Company",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQVR2WXVjWm9lT3NFRnMwTkFfNGJCX01sZEkyQjlFY2JteUF0dHBLZ1VFZDFRZ245c0VXbG5hYzctb29QdEx4dm9sVmduSzNkY0VIYzh5dno0RGtWbEgxa0hrMjZJNTdyZHA0eUx3NFM4SHJrWGtXZlhvVHdlTnV3NA?oc=5",
-      "source_name": "Google News: IO+",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 20,
-      "company": "Eli Lilly and Company",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcjZRWlhzbG9SWWVKVjkteFVSNGhKeFk5QUh1UDMxa2ZLUlgxdVZXbUJXTHgxQTdYYzFlWDJJN0I2dzBLZ0ZSaDkzaHhQZUtDRU5xWVNzeHB0WUFma1FRTC00UjhSV25wQnFFQmw0Rlo2SnF0WHdSUHBUTVkwcnBpTWRSaDhjTDJIMGhWMHRnS0REY3Q3dGhrNFg4TGI0NS04R05pRXhRWG9jaEw4R2ZQMHdSWUV5VjVWZnZBQXNUMnd2WkU?oc=5",
       "source_name": "Google News: Telehealth.org",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 20,
-      "company": "Eli Lilly and Company",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXg2eGROWk5TZGxvYTdMX0E2Vm1qdVdzM1JnZTV2OElmWFdnNEVEaXhFVFBRaDBjS1FIdElzYzdSc1VYamNRRE92c2RHUXhoU0dOVmhpY3VKME5SVVdYOG5XcktlS3hMRnJZbTg2TDgxLWNXOUlwbkxVdTdrNVdzYnU2YmV3QUxQdUpTYlYtdVBXNHVhakZ3YWNVbGxUYzU0YXR1MHdtQlVBNUlMd2pFcjFXMmRUeEduakRuVFpyZHZhSzJWbXVmRmo0QXVuWV9KaEMtTTY1WThEWjc3M1E?oc=5",
-      "source_name": "Google News: RAPS",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 21,
@@ -7046,41 +6838,9 @@
       "target_no": 22,
       "company": "Boeing",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeE5kYzJHS2c0VFNzeEZqSVZYNXVMUEVyNlBHZF9SeEh3U0VjTmJMTk5jaHJQMVFWakF4U0FvTkdhaE9TNzA5bUt5clJweGFnN3VQSElzZkltbWJ0cGw4Nmd0aFdBcHpDT0c4dThaWU9rc1BDckozRUpWbXRma196d3N0WHJVNHhaV0NCSDdRa1VQdWhKbW9zQ3FfZXUyV0h4WFZnR25mUVdKeFQ4blRESTd0UkpPWFVOYWhtN0JTY0JFei03?oc=5",
-      "source_name": "Google News: Everett Post",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 22,
-      "company": "Boeing",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWWhFd0F0TlVuZXRpWmdhOXZ2ZnkxOEpJTFplVi1jQzRlM3BQVGlEOGxTbmNrZ1lJQ25kR3BOaVJEcUNvZk1kUGlTdjA5MkczLWZQV21VZndpS25rTXQ2YjlfUXlrck9LNE9MRE9jeUdHeldZSVpqdE9VeTNHNDA4aGdWZXBSckIzZkdxZk9qRktYOTVXSHhvZ2ptMEZQb1RQS2ZmOVhRWGVCOXEzLXVNRWxUal84WElpNVlXUWNScmRVQlRJMzBzV21UUERDTDJpZHpmN2dlZDc3aGRHUWdmUmlPWXI0RGRLLXc?oc=5",
-      "source_name": "Google News: Aviacionline",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 22,
-      "company": "Boeing",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTG9BQU90WDVSNTZQekVfaGlqbnVIVVo1QkNWSWE2REhhMmpRQVlfUUo1S3dzZGxEREtpeVpCNFlxMUZkVTJDcFU2SjdNNk5JZldubUpBNVN6LWk0Slg2MHVQeUhsaUtfM1EtNzVab19fd0VIUHltVnZ0b1JSWTdsS2tqXy0wSjU3ejlrMmZ6VnR3YmN3b3BnbkRLY2ZFYXZEbmFiU2owWWY4M0tkbFpFQTJFSmJGbkREYUl3?oc=5",
       "source_name": "Google News: StreetInsider",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 22,
-      "company": "Boeing",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51NnhjSlEzaEsyYUJiWHRmazVjZzB1TkRPSXJFaEYyZW8xTzZROHZtNkNKdTN3UWxnVW9fUEVhdGpmRmhHT3FYRWFwN3l0ZUVDQWFVWGtwVHg2WVlqV0hWb2c2QVFaWUVsTnZ1UDJQNWZqUE0?oc=5",
-      "source_name": "Google News: Avi-Go",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 22,
-      "company": "Boeing",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FTjVUZlptV2VtM3R3UDNjX0p5dnZKcm5nZjhDZUhnUXc0d3BVQTdkRGZneV9rTWNMd01FV0hjUEZpcU5BMHFnZTE1dDlfOUdtNUk1Y3BzSHc5YU1kSFc5WVd5ZFhhamw2RjlTeW5XZzFCLVk?oc=5",
-      "source_name": "Google News: Avi-Go",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 22,
@@ -7088,7 +6848,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nOU5VVnVhdjM0bjJsNW8xZW1Zbk1ha2ptZUt3WDI0ZkZTZXF0eGNXNmJqWmltS0VUVWVHRGNTSjBSangtc1p2Q2hlRVVJTHdMcmp6RWxtUUxsQmhPLVRF?oc=5",
       "source_name": "Google News: Flightradar24",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 22,
@@ -7096,7 +6856,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ydDNDaHRzQ2hOR3RVQkRHaWxTYTdyam9kRHhXeG9PYTFBZjRLMFpPMDQxeWxWM0Q5azlYbXQyOFB4dGpubFhvbFVMQVpLdUluMjFtYXU3ZFhoQlhlTElJ?oc=5",
       "source_name": "Google News: Flightradar24",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 23,
@@ -7135,41 +6895,9 @@
       "target_no": 24,
       "company": "Ouster",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xTU9NYU5UQ0trVXNtWDFhcG5DckR0aUprUkxIenBneDZGUlFXdnktSlZKc3FEdEwwQXp2dVJhMFhJcFV2RVJiN2lfUE1FUXN3QVFZWnhISGM5dnkwYWlCY2tLTGN0QmxEYkJnVGJqZ3E5Mm0xSkdhNldJWnc?oc=5",
-      "source_name": "Google News: ITS International",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 24,
-      "company": "Ouster",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3NiOEtMbXAtMUtVeHBrTjNETGFjdGFUU0t6TFlqb0M3MkpTc2NpRkhfXy13ektNNjd0ejB4dWtWSVlSUTU0bllIYnFweWo2MThZSzNYSmE4OFVKQWJZRTVJZV9PRzVMbERIZFJMSlVlWnd3ZXRRcVJNbERjQThlVnU4cVVfN1dFYmlITkVhZjhCN2lGQ0xv?oc=5",
-      "source_name": "Google News: Automotive World",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 24,
-      "company": "Ouster",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzFRWmt1dHdLRk42SnJIMWxvbmNRUHg1YlNsd0xuLU5ySk5RS1YtU3RvV1lmd3BWajZwQXBVdU1uU3FkY01CQ3YxcTY2dVVzSXJQR0dENEhZcG5VSDhIMjJzYWVQbzJOcDBLenhSNEtNWWtvdDIwNV83dURxTXBlUS0tc2FwZw?oc=5",
       "source_name": "Google News: Axios",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 24,
-      "company": "Ouster",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGNXTTNsNjh2SDRpV1NaZm0zckVKZWlsWWhNRFA0NWlaM2RRV1NWckxDaEV3Z2kxS1F6R3FOTDBLNy03anF0UHQ5VUVkSHRManc2MWxIR01rTXcwRHlGOTVsRmtfZmdOMUliOWRhdzNHSjhFOGl0Wkt6VnFNTGRDNWVQN09MQmVlNzJEVk5ZbTQ?oc=5",
-      "source_name": "Google News: Fierce Sensors",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 24,
-      "company": "Ouster",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX1M4bU5GN3d3ZmVBVDJ1NU0wYmtuaEllUFozZTB1ZEw5Yjktc05QcmNINGI0TDVpeXN4WUljLTBIdTRVcWgzVmM2T3lMQkJuYjJmcktYaTlFUzA0dktqR1dOd0pRckFGV0hPRTJLbElHZURaVEozRDBOR21abTFLR3ZLS1hvOTlTdzRsdDJHNTB3a29mb2dUZUZ5OVN6NEhQVHBGd19hR05yREhrUFZsVV9RSkV0akNraFk5U3U5U2dvam1pekJpMXM5OGx1eFpibWZVTFVEUkMzU1p2UTVRX3RySU9UMHFnNWRob1pFZEJjeHd0N0pwZ2hGVEI?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 24,
@@ -7177,55 +6905,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORFBSY2xqVVA2NkhIMU96dzN3V2VFV3g3M1ZUMmowUGtIeHFEX2Q4aDAybHJuQk56OGFEemZOQzZzczI0RXFYd1VzWnRKME1YZGh6MTlVam5ELXEyS1hQUmZGdkNJVjJVTkF3NDRENGVJSkJmOE1JamU0SzM5aVhoWElZY9IBiAFBVV95cUxQSzByTVh6b1E5X1BIMVFWSTVLM3FKNGZ0WUV6R0hQamRQTmY2Vzlib3FuSTZUWXVJTnc2SjZLZDR2anh0X2tnSVhaeDREZWZoSml3VWs4X3Q1SkU3NVBZbTQ4R1dLWkJDOW1wMjhqX0xjR3lJNkJSU25YZUVVZDVhT0N2RTJhZndP?oc=5",
       "source_name": "Google News: The Hill",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0xNNGtPbEE4cHBjYUVGVGdfTDRSekdjZFlGQ1ZuV0ZfcWxwRF9vNHhiQll6QmQ1U3JaRTdnUE1MTnFhTWVFTHgwbzY4QkhuNHpRVm5oRkp0QnBYY2ZCd3dKRTZ4dC10amw5VjRqc0dmcjV5RE9TeU9qOXN1dUZoMGtjUE9aVkRoVGVUdkZ0aGlocjdVUWtmcQ?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWXpzb0lTZE10dko5TzM3OGVSVE12VGFldDNkZnJXZGVMVmw1dVBZRWpkZnFuc21lVV9TTzRpWTdpRllhRnZ0Ui1VeTdwMHU4MjRVczRNZEN2WVVmcFVVcmUxTzE1X3Y1dl9sNDhmelFDRGpsRTFsNDc3NXNqc21XaWVRX1BaX0RTbExnaDFFSFFSRy0zUWloMm1TSzVsQkctVFB4Y3hYNGdxNHJyRHE5MFVYMWdsUUdkTTBSQmg5ckdPdWpWM0lV?oc=5",
-      "source_name": "Google News: Barchart.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaXlwRk5GVU9JcmlIS01TYzNHVkViUlBab0lDTUtETExTM2s1RkJfWm9yRE1pTXBORlJDYmtvemJtam81bE5hX1IyckgxQnQxZjVlRTE1Ym9qVFZaUjI3UUlQOTFmcF9NbnJlX2NPV1czQTQwQ2pTUV9zaVZ2WnpkRlU3YlFJZm5SMklNNVJLVzF1WHBNZGliT1oxWDJUWGJvSEdTV3pXX1VSSUpFQmhsREkzUGpSLVFjOVBCT3Z5dE9oSmEtTWx1VS1iM3I1dV9pb2wtZkV5aDBxMkdTTHRVSzhYMDBSQQ?oc=5",
-      "source_name": "Google News: marketscreener.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQk00a1V4bjVJbHNrd01VUWhNNTF2N2NpQVVJUmFRejFZSDBpejlGTkhJcU5ZOGp3MDhOaktBa2hsUTU0S2Y0Y2ZBenFsN255NXdIZm92M1o4cGEzNDI3T2s5Zk9TSGlaQU1DekJUNTFkRFlEMVlUOGd5eEpaU2Q1SDFkRElUSkk0WFYyZ24xcHdnTkhaaTNXeFZ3NHE4MlVHbnc?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NbjM3d0JScFpaVFVsVGE5c0V6UnYyNDF0dXFNMlV1bUNTOFVGeXotblpmR3ljLTlaRFhVZUwtbExmeHh2TmtCbHFIM0Z0LUF4RE9KUFFCdldfaktlYTNhVER2a2trWFFVTTFB?oc=5",
-      "source_name": "Google News: 國立成功大學 National Cheng Kung University",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 25,
-      "company": "Applied Materials",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTW03cG1kUHctdmRQQS16RW5jaVRHd0xseHFwV2xhbkdqSUtQeVo0TjBtRGd5Nkx3WTdfMVNWcUF3bGQ3ZG9NT25VMlNJczlCcmhfRzlTVVdwMDRCR2F2UlZqbG1FQ0R1M180MkZiUTZYaG51YU40dVF4cDVYaWtwSDBwR3pyX3VVM015VWwwN0VPWkhDOWxGU1V4ajhOdEVRZHlvMmIzQjh2dk0xNV9qSXhDdjF6aVV3cHQ5WERR?oc=5",
-      "source_name": "Google News: investingLive",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 25,
@@ -7233,7 +6913,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPakxQWS14QnRrTk0xVTBNdXJBX0hmU29LejVjVU4yRzVTZWlNQmlLV2c5LTZ6QmRJbmhERFZqUlhzN2ZkbEM3ZTRheDNnWDhjbU04OGR3bk10QWZTdWZCRDlEUjU3dVdfYXd2RkkxZ0ZPV0drcERfNWZoQmF0RzNRZ3pRSQ?oc=5",
       "source_name": "Google News: Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 28,
@@ -7250,31 +6930,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RY21xUm9haURoQ2FyWGdHbmdDazBDVi1tbk1mOTNVLU9mNmdOdWtWQTQtMmJFM1FRdEpMaXBTOEZYa0NPU2M5X3U5YVRyWW1Wc0duRk1MNS0?oc=5",
       "source_name": "Google News: TipRanks",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 28,
-      "company": "ASML",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTi1oNHROQmI0WFNQUTlmSVpoQldsRDhfZDhmZGFKWUR3VFFsMV80SC1NQjhfdGJBeW9qX3JCOHV2UWhiMEg5RzlhbGQxWlhheGRmekV2X2xzSzFXeWxZcDdhWU5Rc2J5VWdCWDREY3ZRd0RkRzJvNTRkNC1nb2pzTTJmcUNvQXQyLXJEQVpXaGRfUnR5TlZZ?oc=5",
-      "source_name": "Google News: Startup Fortune",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 28,
-      "company": "ASML",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGRBckZVeEZkNnIyXzNlUnUtZDJrLWdoTU1XbXhqc1pDbUFuNnFRbjA5Sy1fck83enhuOTVmNnc3ckFWdk5GNVhTdE1VNVpRZ19QUW1rMG5Zd2hqZlpnX1dpcmc2djg3b0QxY2h2ei1BU0QzVTktMFpIbWZxcnRsaWRFS1hJUV9ORDlQUg?oc=5",
-      "source_name": "Google News: digitimes",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 28,
-      "company": "ASML",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenFkazUxN0xlZEhsbjhEaTRtOHNjbjY4S3VCeHlTaWRzTjU5QU5tNm9BQzdNZzA2by1SX2VTRW45aURJald1VTh3UVB2V0hGMGw1Z0lNY2RzV292em9QT242aHg0WEpaMTdLMDFaV2UzcnFQbXMwSVJqV3VPYnF4Qi1kcVRtNHNfZjd4d1FzX21HVGctWlZPVC1FalVoLWR6VzZiVV9yZFJjbDRReWppMTRWXzBRRUh6TkE?oc=5",
-      "source_name": "Google News: 24/7 Wall St.",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 28,
@@ -7282,7 +6938,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EcnJkNEZ0VFpYOUx5M1l5cVk5TmIwOHZydzVBb0pCNGdmdzJOdHJBTUdscTBOLUpYVXFFQlNGMkNyc3k5ZExCZmFKdkpEVXhoS1ZqSzRaTFg4MXNlczQ3UHBPY3RnUlhyRGFuak9nT1ctMk5sT0lucA?oc=5",
       "source_name": "Google News: Semiecosystem",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 28,
@@ -7290,31 +6946,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmpSNjQ3cmpBMXZzMnZETE91cE93TmxvbzBIZ3Atb1hMTHBZOHNHUTB4LURROHItdW1uVmdsQU1CMXA2TjJuM2Vla2VUVE03aW9nSFpacFdNcXJhSzdyVy1FS2Zsd0V0NER6alI1M0NIc2R2TXJ6Qlk1M1ptS2NYZi1NXzFPT2JTWDgwLUxSSWZ0c3QwV0lud3hHdEtNN1hLTlRaMUhqNE50b0VvV2xv?oc=5",
       "source_name": "Google News: Bloomberg.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 28,
-      "company": "ASML",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWNSb29ZQlBNclFMV3dUQ1hVUGVEQ0Nxa2JZV2paemtnVDFzWXZXbENnT0JRUWJGZjZFckd5STBNakpkZk5NMnh2U29mNHA4amlUdEFDRmJjNUpmWU9pTUgxbUUyUnFOMFNGN2wzWHZ5ZWxlTmVhZnNuVUJPVHdjTklqUE9zYlVwc2l1SkZndXF3UkFsaTBMRm5qVDlzdw?oc=5",
-      "source_name": "Google News: Startup Fortune",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 29,
-      "company": "Besi",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdV9xZWZKTTFZMnZDWUJFQ090VEtxOW41am1BVnU4bzhGSGdabmRwQ3NscERsMzVwcENURWxPRzZqQlZQUVRRcHpLSGQ4NHVwRXRJQTU1NXE2SjdVMjBZV25aNFQtZDAwTWNrY3VDT1lXX3pib3RnUUNOc2lQeVlQd2NBSW1xUXZkNnFSRWpRcDM2d2ZtOTZUOUxkSEo3bmNBMnhjN2lB?oc=5",
-      "source_name": "Google News: 24/7 Wall St.",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 29,
-      "company": "Besi",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnVVa2ZPNWdjTlhFaEFXYmU3NUhuN3BOV2dsbVlnZ013TS1XSGRjcnF6bjJiLUViejhLY2l3NkxOYXlGLV9rUUpKY0tJbTZHb1hsR2xVMjZ2LVB4Z0l1eHJjSFlSRzEtaEVQS0VwZGtMUW5sa21pMm5adFZyeVpPTHk3TkZxM3JiWUw4SkJWQTJjOFpo?oc=5",
-      "source_name": "Google News: digitimes",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 31,
@@ -7339,23 +6972,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmSHo4SUhBVWxiTHVVVmp1MmMwUjhaZGREZEFsc0dwYTNYcEp4dTNyVlF0Sm1PMVg3RldpUGR2cmJHa3ZudElMTlVzZW5JS3Ayc2dqNnBGSkVwUWtJSVF2bnowQ0RZTHhnZ1BmYkEzZk5SaVNTY0E?oc=5",
       "source_name": "Google News: Quartz",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 32,
-      "company": "Vestas",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdjIwQUVlN1lfVWtBeDZIUHVmeEVBU2RVc0J0U05vaFRxb1M3WU1UXzRLR3NKUGlzSW9Da0o4cHAtNWExYlJDZzdkUGNZd3dSX2RVSmtaeHhYV2hlcVZBNk40ejdzZVRtUWROdGgzVV93LTJGNk5NY0N1VWo5VnUwQUNxSjY4dlJBcVNTNUtoTzQzV3FMSG9UNkF0ekhkR1dEQXNVWC1xZl8xdWtkdjJ3VU0xeHhjVHlSSTVMa2hHQTRKQmRucUVJM1VnN0U4TUVrNllpNS1tbHRWNG1GUHFlTjVuX3Y?oc=5",
-      "source_name": "Google News: GreentechLead",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 32,
-      "company": "Vestas",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nMTQ2ZEZEWjY3WHN0TTZXTFpTYU0xMFNMSVlKMlhYZ2gtRjZlZGViZmY5SDZFUWRIUEVCUXV4LTh5enVKYWhoWTFWRHVhZVR4U0p3?oc=5",
-      "source_name": "Google News: eu.36kr.com",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 32,
@@ -7363,7 +6980,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbmZad0dYNFo1UWhCRExZS2JBVk5UT1h4bVdOaVlVSzZMcHhxa28wYUhTQ2dNZGZ0Qy1KTUtJUnJ1MFQ4RUNzdzVNRGxlSlgwd2RNZUZlOWROMzNPUzJJeDJoZEpVbkprODNfNGF1aXhTcE4wY1RMbmZZX1l3UE1oanVSeDBvUzREajJTamNzbUxZbF9MTzVCaDlvMm5xZ1hZQl83aGw1Z2l4dFpp?oc=5",
       "source_name": "Google News: Offshore Wind",
-      "error": "google_probe_paused"
+      "error": "domain_cooldown: www.offshorewind.biz"
     },
     {
       "target_no": 32,
@@ -7371,7 +6988,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMTJxUXIxVzJlMHNrZzNxd3hKeV8zYXFPS3EwcGJoTnFFdWM1dkx0ZWZ6MUdsWjd5RjdDc18ydlBWdkFHYzFGUm4wcDVlNVRSZ3JWWWlDOEdJbFZRVmRZXzY3Q0FIMWp1V3FBUEJuM1ZfYlB6RV9TWlpaTVFKVS1qdTRBenBndEp4QmpJOWNGTW1EYlVpRzBPNGc2T29UUzV3YjlnZA?oc=5",
       "source_name": "Google News: Wind Power Monthly",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 32,
@@ -7379,15 +6997,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNakg5TGFYZ3h5dlpOZFV2Wm9kM1VpTXBOd0lXMGthVXRuNGktVGdUM1E0aHVqS1ZCT1BOOGVvNDJjUUFPTF9Eb0tObC1oeGNFMmg4VmFMeXRjNkh3UzNLRVZucXh5clE3eWxIZ29Ralhkc0JVR2hyWXkxUnMtQm10OWQ4bWdtQ3I0QTZhN3lkaUQ5VDFMOVRpM2t6MWl6alJGQ2FQU25UeVo1QlBYRDhieDF5SVhEakhKUVBRbA?oc=5",
       "source_name": "Google News: Wind Power Monthly",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 32,
-      "company": "Vestas",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjlDT19oNkprd3U1YVdwTUVhRmVtTHlaTktwcnlDWXpYMlFuaXNTNGptNlhjUkNQam9BWWdWbGNlZG92bkoxUG84MWdKYXIzRmtKa2tnRnp5bS1KVFlLcTBTYjhYbGhueTVfM3VRUlpaeUxnUi1JemE5ZWNndUp5TUpjU01YcFdzN08tOWdDTjB1bFZwZ1FhYlRSV2FCQ3hD?oc=5",
-      "source_name": "Google News: energynews.pro",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 33,
@@ -7408,38 +7019,6 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "target_no": 34,
-      "company": "Infineon",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY21ueGd1bzZvM00tWDNLZzJuREtUajBHemxTV2xkcEpUMHZtNUQtb2M0eFA3MEF3SWpaU09YTGswbVdlQ1dWN05PQVV6ZFdrYzJSM1Q1WmxkR2dFV2d5U09xTzNhdkprRm9DRlNBWk0tRlpUUk1aczNHREZiQjQ4YUpITl9pVDFzbW5TQVdRcnI5cnNsZk5XcFM2VUR2dktqekpCVw?oc=5",
-      "source_name": "Google News: ELE Times",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 34,
-      "company": "Infineon",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMTJSLWdrTFRzek9QS1otaDNjNXZJZ2FReDdXMWxXdm1MVUlOVk41MWcySXd6MHFaOHk0X2lNZURWX3VWYnZkbVhRRGZDME5QZlB3ZlZvTDVyaE5VaTRMZG1Dak51THNQelRaM3Q5bG1PeGg1dlpHVkdPaTczSmYtTlg2UHRfYnE2czZBcGdFalhtTTFrQW5qZ3hCcGhHdi02YTUzQ0RFWVloX3VtOEwzd3EtNi1tcERkZEtHQzY2YTR2RmRvZ1ZpSG41VVRjYmNNOEhSMFhsVENRdDdSZGNqX0o1dU1TdVlyejI0?oc=5",
-      "source_name": "Google News: Fuel Cells Works",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 34,
-      "company": "Infineon",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDBuZHJhV0tvY2tTN0puWjZhTDB0anF3djJBbnB1S1RKUHpDRWVhcXcxY2FNUTd1dE55ZHJwYlgteVBxYXZRUW9lOUJOSWhhNFdMM2d6NmVfMm1jMDdKUENJSkk4S0hTTjN6Y0dfWUZEZDBEZDVtTGtoY0gyRHdvTDlVWTQ5WjJkRnp5TWFLU2JzSWQxWEwzMEQ1X1dCZ1d1LXktTnZWU05uNm1vWnI5WTRBSGZOcmRFaG10QlRHY1hJaG02ZkdB?oc=5",
-      "source_name": "Google News: Electronic Engineering Journal",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 34,
-      "company": "Infineon",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlYXVhdmN6V191MEJpR2xpUGMxcFg2b0RyelhJTUZ6ZFhwT2g3bV8zdEI1MVdCeENBdjhVelVxT1BKWmFRdDIwQTFUTVJfeUsyYjloSFlBU25RRkZfNFVQVWpkOGM1T0E?oc=5",
-      "source_name": "Google News: THE ELEC, Korea Electronics Industry Media",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 35,
       "company": "Schmalz",
       "source": "official_detail",
@@ -7454,14 +7033,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CUE1JampMZnEwenBrdlM3TEo3Z0g4Z3hpR2xVa0I4a3kwSjVyc2xDSmc0TjhkZEZMOFA1elUzWjg2WFYxWjNTdjlHQ0hIS0ZuZUl3enN1aFhqV2ZRQkNiUXFnRlFfN0tuUEY0eUJXT3BodTg?oc=5",
       "source_name": "Google News: 더파마뉴스",
       "error": "HTTP 429 Too Many Requests"
-    },
-    {
-      "target_no": 36,
-      "company": "Bayer",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ReHVBM2pvVEZNdEFQdTNzNEo5YmtxQTBwN2l0SUxrR2JXUzQyMkhwTE82ZjVQTW1tYVY1OTJXaGhoZzFQeS1LY2tiMzZ6VVNDMWZCeVdrc0pkYUlJZm9YUllEc1Uzb2htUUpLV1pvVkk0emwtYUE?oc=5",
-      "source_name": "Google News: BigGo Finance",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 37,
@@ -7535,30 +7106,6 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "target_no": 37,
-      "company": "Merck",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkt4SFRLMlVOaWltRXpTamZoR3F6LXFKazA1LXZBUmt4R1FBY2N2cm1JOXZPM1NBM00xcFBxTk9oa2IyVE41RklYTmJwaXBUX1FkTzl6LTVqTjJPYjFiUkFEXzhJMkZ0bVczUW9PNEVjeGtUOFRqT2lWaXU4dGRkdWJDZWdrSGYyS0NBYnoxNGV1UThKbFRFMFVlQTBrcWo3N3JVNg?oc=5",
-      "source_name": "Google News: Endpoints News",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 37,
-      "company": "Merck",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GaUMyV0Y5REFmYzJoRWIzTWp3V2lKSmtINml4WU1FR1ZPaUl1UVhySjl6SjB1SnYzVEFvMW5UOXJ4X2w5ZXRXa2VsUlJsWVI0VjJZR3kxVmlRMkJWZlhFNXJnX3FCQlU?oc=5",
-      "source_name": "Google News: THE ELEC, Korea Electronics Industry Media",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 37,
-      "company": "Merck",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Lemo0NGtsU0twYklGeVlQUTl0UEpOSUp0ZG9IQlMzQXhEN0FnYUVKV0JuakE4UTVFak9CQ1NmR0Y0SFpGSktDVU9MTjZnQWJZb1I5czhLSQ?oc=5",
-      "source_name": "Google News: The Korea Herald",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 38,
       "company": "Schott Pharma",
       "source": "official_detail",
@@ -7582,15 +7129,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1NyREQ0aWtMTUNyd0dNa3pYdEhFdUREeWE2T3RFclNRQ0FIdlRQSzFscXE4MzY3UFFKMmdZZDR1UHprMUVWYnM1NTU4emFKanNLeUw0Tzg5QkZyMlhBZE9ncFZxVS00eWt6ZElVdkI0ZFNBSUk2dFNDazFiNnVkM0lCLXVaZ25YZl9TYmp2enJYeGxsZUFNY2ZBczN0WWVnQ0VnQXZVMWN6bW9XVkdEdVJENHFQRWg2dWJzNVZoY1VlZTdOaHJN?oc=5",
       "source_name": "Google News: Investing.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 39,
-      "company": "BASF",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmFOWFk1cnh4WDBRbTd0Y1BRMlhhekk5TTRBTzdSSm85WlZTenZXNzdwOWxiMzF0SGZpT2tKUDdyVXQzZjE0M3FOcTBwV1pDRnlHY2JTQ0Fib2hZaHdIY2oycVgzR2twRTBUdmlrMmdNTFBfQmdZR19lVmZHY0l6eFpHSW01aTFBWENfdFJ6c1NtSWQ2M0djNVJ3?oc=5",
-      "source_name": "Google News: Automotive World",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 40,
@@ -7609,14 +7149,6 @@
       "source_name": "Google News: Reuters",
       "error": "HTTP 401 HTTP Forbidden",
       "unreadable_outlet": true
-    },
-    {
-      "target_no": 40,
-      "company": "Evonik Industries",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNUT2thazJZVmlBZ3FralhmRU93b1V4VmZ4M3E4QTlZNEhzcnhQVDVBams1aW9HS3JYZFUzLS1pRmMzYk1ranJidld0d0xXMVVYc3JXamZDVUx4LUhKZ2NRV2l6bHgyVmtaR2tpTXFSTW5FYlRzQzFCU0Y5OWV6dEJJd1BfSmVBX01fRXFpM1puTjkyQndHV1NvbVI1NFd3bjFwMUc2d1RCSTRYQ3VDOUhITXNwdFFxdWc?oc=5",
-      "source_name": "Google News: Bloomberg Law News",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 41,
@@ -7656,7 +7188,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84SUpycUFuRElQRTlkeE1GYkIyeUZDV2Fod2xlQzhTbnU3cjVDaTlFREZxSExaRVlWNnk0bTE3VElhRldIVGxIb3BwdmhUMjBscmZrZkhqaF9KaW5FdENpdGNydExFMy1uQWVrNi1yUVJ1WEwtdDBDVEpR?oc=5",
       "source_name": "Google News: Metaintro",
-      "error": "google_probe_paused"
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "target_no": 45,
@@ -7680,7 +7212,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdVdZOTRDLXdEQ1FEUFJROEVmSlFFWmE3YkFhTmhVYm9ESDgwR0d0NTRXeGFTQXdpOTgzaGNVNHV0Y0dEbWNBYTJZSEtJTlBKRUNmeV9XWHVIMTVWUkJCMV9mem5UWGIwRGJsQ2VjcmlITGlxQjhtRjh1MFlycVhyQVdsWV9rSVh3Y2hPUHBJQ1QtRWc5R2piaXBpY200Sk44VUg4ZdIBqgFBVV95cUxNTXgtaTNqZEE5bDdrd2d5S2p4N1pOVmtwT2JzN1NzT0QxY0RqYm95dHlXR0pnODBCU2JsaDB3bUVlWFQ3N1hHWjBnay1jZUMyVHNvZ3NiMjNaRG9idFBncUVrTTN5bzhnV2F3aXY3VDdZV05wUFlxTU9IaTRGVWRxdEl1X1VuUUZuc0pfcjJBQVNKVTBuTFlFWmI5eFQxal81QWJXanhEaDJmdw?oc=5",
       "source_name": "Google News: WSYR",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 46,
@@ -7781,44 +7313,12 @@
       "unreadable_outlet": true
     },
     {
-      "target_no": 46,
-      "company": "Syensqo",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWHZsLXctRGJQdHV0SUFjTzh2b0wtS0U4U2JTdFdqVjVfaWVlRFJYV2lIdmhMMExvLUs5LTlCT3QxNFpJYk1MaXNfdFRhSXl1dWd1NEZCeHR4X1BMY25KaHUzcDIyc0hDZElBdHpuV29nTV9YRkNXQmpMcVQ4dXZEaU5DTUFWM3R6UkJNMC1PRFBROHUyRzFnamZSUGZuQVNZTGotODVZdUQ1Rkp3eHYwRG1ZVHBtcE9Bd2RfTmp4ampFMURmYjA1VjA4QldwdXkzSk5weWd5V2w2dTJvR29iYVF0MVkwbFd6d1V0YjAtX1drSGtPbU1MWWczenh5TkxzeU5uQ2pmVQ?oc=5",
-      "source_name": "Google News: The Australian",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 46,
-      "company": "Syensqo",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZEIwNTFZQm5HOEZZUnVrQS1GaTFCNUU1WGNsdlU4ZExWZEt6Uy1nenNsdno0UFliVDdpb1ZXTHh5SUVReTFyd0ozY1RVakY0VklZRjJWemxldktleWZhLXA5X09qWDlRUE9JRTlOTVl3Y1lCVTdsaDVxQkFLWS1ibUREWGJVaEhNVU1WbS1SUFdEYWtEdzY3ZDhPV1hRdDdYQjMtRmpkVnFIUzFKemJSbFNKRzVOYWxWb3JuMThRdVp1VFk0NTlGZ01ZVVd0TEpsMmFwVDNKdldoUW5PQjJLLUQySzhBLUsxY2pzbUFrSVAzNmd1QjNwRFlZLUNqMTg3ZzhhOE5vSHFHZlk?oc=5",
-      "source_name": "Google News: The Australian",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 47,
       "company": "Hexagon AB",
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcGpUTERrXzg4WVVpeTQ3c3dfX0RXR2ZxLXBWeWt0YVBHZ3loYWlpY2lFVXpqaVFKU3pzeWsxWi16ai0yalUtRDN0dUJKNFNsQVBxNXk4eUEzQmdGX0NQd085S2VWbzExQ3c2VnFMbzhGa0NEWEJweTNZdHpmaUlPZW13T0pIbEd6eWVFdkgyZkU3NmJDZUp4SGVtVjNUOHctR2ZGMXp6Yw?oc=5",
       "source_name": "Google News: The Engineer",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "target_no": 47,
-      "company": "Hexagon AB",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOamRBREJUMkNLVXg1T25fN0NySFNCbHMxdGYxcnlQRFF3REtWZGVoU2xyWkpISXhKalZjUXctbDhSRWRleUduZVJKTld3MGpjcmc2TEJoWENPUDlrMzlRMGtEQWoyMHBERGVLOVFIeEpHRXoxVmJsTWl0TTNKQzFGTDF4V1lmcklGRzE3RlBJZHBmb19tTWZqX29wWFMwZEZFeVY0MGxYVzF4Q3JubG1QSGtxb0xIcmtsUTFWYklnWElRT0NPNmc?oc=5",
-      "source_name": "Google News: Tech Times",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 47,
-      "company": "Hexagon AB",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmh4VE1KRTlHakNpZW11RWtVTDNrczVFakhTVGxobHVQcU91RjQ1OWVpM09LMDJEcXJXYjdCcFZDMFdMMzlJWW1OYTM1enZqdm9oM2lUQWxhb0M1Z1JTSVU5UGlCdElxdWlmVGlMd1hmVTY5aWxZNlJBWTZSSC00eWtZTzhhZw?oc=5",
-      "source_name": "Google News: Wisevoter",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 48,
@@ -7840,33 +7340,9 @@
       "target_no": 48,
       "company": "ABB",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSk5jQ0hiRTIwM3Zuc2VKTVF6a1E1bUlCYVRpUmNDMzd0REE0MDVMM3VFbm1ST014aXlYSGNJY1hlQVNPdkhkSFlxWVZtRDNRc3h0ZEhLZFg0RFlpd0R0VG5ULWtVQmZKc01aRk44d3NCcjUwekVKUnp6Nlh4ODNHU3dnZzc?oc=5",
-      "source_name": "Google News: ABB",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 48,
-      "company": "ABB",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFaTFVUXhKREFNcFd1NTZ3amdLbXUxRHpnS3U0d1BmMVNYRkU4RWlmNDhIOWdDU084VXJxaU1CN2RwWk5iUEdJOERTUENYck41aFV1QWlRQU5SbnJwaTIxUk5KbUwyQWpCQTk0eGRIV19UYzdSMUZ6UGZ0V3Y?oc=5",
-      "source_name": "Google News: Tennessee Municipal League",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 48,
-      "company": "ABB",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTHBxVGMzT1FvNFVEWUlkdE56aDZPakdJc2RFNUpEU0VENDJqbjdkMDdxZzcwd2F4SXRRUmhjMHhkcWUxTXpNakpIbVdKR3NpRmJhNkx1RE0zVUlkeG5VZnRMUzM3U0ZKRzFMdW1pMDNzNmVQTmtRQVdtMlJQWlFLS1FCV2h6N1BoSzlsa0luQkpJUDJmbGhBd09iSWx4RVVPYmdWeGdjX21oSmt5c0p0a2NRd2lfX1ROdFFXNFJsVlBESWpKUkpKREI1cFhnUkp5TzczNHhUcWtKZw?oc=5",
       "source_name": "Google News: Data Center Dynamics",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 48,
-      "company": "ABB",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQY3ItRE9YbHhDV0p4OUNVMmpWVC01aEhqU2RreFMyck1aeUZLZDVQdURCOFByeGZZVGY1cUFBUlYwbnZ0ZERBRVVxWWl2aHhycUQ5OTFidEE1S3c0bEtPcEo3anVuS1BxSHFuSFRnUGMwU1ZLUDlTMjVHdVpaanJQLUF5MDJCVXkwME5tQ0s2QWs3M0NacTlqTHBwWmFtLUVrcnl4NkJBb2JuRU5qUG5EWkxMZVVCeDByaG9qOWs0dlllbW9uZ1ljUFZYRHlIQ3FSUF8tTlRDX2RpenNMX0wwc0RDcGUxR1NmMVh2VGZNOEJhaW5RQXBZZGpXcC1yNHhobEc2TUthMGgxZlVTOTBPRE9hSVBUcGJsQkFXbjAyRkhGdXpjMUluMFRjdy0?oc=5",
-      "source_name": "Google News: The Capitol Forum",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 49,
@@ -7890,15 +7366,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM2ZuZGZaQW15a2hJUzVtWFEyVzdFdUQwcUdVTmpkNngyTmJOM29nSTcza1VEVzZtOUppbjBWN0g2YW1vcU9selRQNTFXQUwtakRYQlZYVV83NWlVV1NUNzlkLVNqUWpZRTd6X3dHbUw2M3N2VC14VENKYjRYV2JRUDNEUThleXdNVlZRNnBtX19hQ2puWXZXc2FnVk45bVEzRjBKQVpCVTFSd2JiLVZDdmo2LU5XckU1MHZCMXI3MHJGcmFZamVua1RyeTA3elpGRm9YdFE5SjRmUQ?oc=5",
       "source_name": "Google News: Pinkbike",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 49,
-      "company": "Maxon",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdUEtOGxXbFJTbTZTZ1RKc3pKUURqSGdUaTJqZ2QtRjJCMWl4WFFfUncwLVBDSTZuRFFfS3Zyajd1a3ZkRVNJYjZRWlNQOG1SaUtWLWJyRUNOTnVFaldUdWRpbkVGMzhWb0pEaFdwNXpnWjY5MVVtUUZBRk1LbkFCcFl3?oc=5",
-      "source_name": "Google News: LaughingPlace.com",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 50,
@@ -7912,17 +7380,9 @@
       "target_no": 50,
       "company": "Siemens-Gamesa",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2dwWE5GMGtLU09xdjc1dHpYYWY5Q21CcTdLYVpsUFFoT0JScTAxR2dwRHZNMjFxWjJhWE05c0k0SE10MTJWcVZmaW1Rb1lvY0lxS3Bfc0F2M0g3NjlFWG5qWkRncVJmaW9SaXJLQnBwSDMxRE00ZE5zU1I3bmpWUUVmVnpMZVVGVlFzdi1QZw?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 50,
-      "company": "Siemens-Gamesa",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYnFsaW9BWVR3MHRwazVYWF80ZnJ2SllJNnJsb2Rnc3VSekZwZ05BVmhIUllJNFFEWm9fS1E4STdWcENrcGFYM0VnemVWTGg2cWFTQjVLZndpTUx2UmNGeWJTYUROVEJQQWxSb0VaNGwtMmRyVGlLNTVaZU91dlRvcDhFY3JQdjRwb2ctLUFUeHU2ZVRPWmdYOUFmZVRxeVNjVmo3d1d4NXJUcGdrRVE?oc=5",
       "source_name": "Google News: Renewables Now",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 50,
@@ -7930,7 +7390,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSE5iX3FWeUVXVTlJZEhaSmZYZ0VLb3owdXFTVzRyVTdfbjd0TDQ1X2JJRjZ4NHpYVTh0S0Z6c3psMm54MDN6ZlVfbEVGbDZQUkR3UmM5bGUyanozWlZhU2JGa0dIQ1ZHdFpXYXUxVG1idE5BNFpENktmZWRvdW9BMzlHTGFWamgxeW1kQVU5ck9FVVl1eG50OVU3UWVqMzFOaEtLbENhUQ?oc=5",
       "source_name": "Google News: Offshore Wind",
-      "error": "google_probe_paused"
+      "error": "HTTP 429 Too Many Requests"
     },
     {
       "target_no": 50,
@@ -7938,15 +7398,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHRjb1Nteng5d0JhcWk1WE8zYzc2eGtUWUM0YVpzMHJrbnZqc3Fialp4Y045Skw1Y2xudHQxcXJDVk83ZWJ2NnNOYnRPY1V2ODN4UVVVSTVpcTNwZzFYcmthaE41NXpJaWUteWludTZXREhMX0hqT1NmUTJIVW1fNVJKR0F3ckk0WUR1LWVqbXE5cWpfc2tKRVJYTTFyTmh6VHp4RUxySkN4allhMW1iU3FjcnNKNDEyY1ZTVzhR?oc=5",
       "source_name": "Google News: Wind Power Monthly",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 50,
-      "company": "Siemens-Gamesa",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRIQkhUaVpLbkIyMVFlQWhMMDZZV3B2QTkxa05QY2lDYmxNWHVCOUhTN0NRX3U3eUNoVXhkbW5pclVpbXViR2tNa2gxUEgzd0hiUmRiRUY5Y1lnVUpuWkl2RkNERF80Y2Yzcmc4ZVdmSVZBYV9xTWd4QVFoZzNTNlpaemQzZ0k1UGEySjRKSWhoTTlSTWg5MkRaTE9ua3RmeHFOS091NjFlOEFHQlpYVUZWbEpUZzh5ZUpkSHN5bVI2OVJBcVpWTA?oc=5",
-      "source_name": "Google News: Construction Review",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 51,
@@ -7965,20 +7418,12 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "target_no": 51,
-      "company": "Renishaw",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREVqNVZCOGdsRkJNaDJrc1ZuSGtqWTBTZ1lXa1lXUnlVY19ONUZnVU1yS3k1cFlRS1ZmaDJwNzZmXzlTWnBQdk1mRlBPNUtPQ2J3ZFlsRkM3R3JDX19BTkNLZkZvdnhKZzkwZHV1dVgwRklhWXN1dVhORS1KN3AxQXNlNTZGcnd2NDBWOFpNYlFjU0RreDltTzY4NElXc3VUMXlISVh6VnYxX1R0RERwYVhRSmwxMWhydXZV?oc=5",
-      "source_name": "Google News: Bizcommunity",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 52,
       "company": "Nexeon",
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0ZjVkQ1TkJpRVdpWmZ1dmlua2xhRHdUSWZ1SV9XWnl3bmxqY1NEdnRKcDgtY1d1Y2gxTFZXeVA1Y3Zxb3drdVdvWE5KS3EwUC16V2szNTJsMTdtYlhkVjl4MXBSR3R3WHk3d0J5WGJNc2F2bzFQd1QtYnpFa0x0U0FjdXVGQzJZaWs4UENPU1RtbHVGN0hzS0tKd3lQRkVYdlNmV1hXVklpSGprbWc?oc=5",
       "source_name": "Google News: Tracxn",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 53,
@@ -7992,41 +7437,10 @@
       "target_no": 53,
       "company": "Rio Tinto",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
-      "source_name": "Google News: C&EN",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 53,
-      "company": "Rio Tinto",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeC1ndFV5WmJHcmgzVkJNak1lQlJOeTZ6WFBoSEpaQTl0X0NRSlRZTUFqUmlCZV8yM1FQRjFIdnNCcGJRYjNjdk9qd2VVY2JVRDZYNlVjbThlbF9CZ0tFMkhfMzJfVEt6akdtb1VfMkt3RDc0bmh5cmlXUGdqOEpUaVJGVkM1Z21OQ0tacnRmYVZqd0ROeWZrOE1xS2ZCRzZRWVF0aG05aFZoMlk0SkJvb3hoSUc4ZXM?oc=5",
-      "source_name": "Google News: HazardEx",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 53,
-      "company": "Rio Tinto",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm1sMlF6MkVPV09KTlNHYXpGR3VqU2ItRUJ5VEw5VnF1cmZJRkhZMVdhak9GUnc1WHlDemZUM3NmWkVYQWY4dTNvM001WUJmaXVoY285Tl9OWGUwS2hOOU1sZE9EeGtYNmE1ZlRIdVc2RGpXN2gwSW0zTUpTczgwUkJkV0hSRkFmSEV0c0FOT2RraUQ1eWNaQmxiYW5TejVjNG1INDJUYVpxRWVtVlYzMTFTTmk?oc=5",
-      "source_name": "Google News: TradingView",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 53,
-      "company": "Rio Tinto",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcEU4M19MQkc0T0ZzMFJvU29nQnBoLUNnbjBjbXc1UlNCaUhFOUpMTHhCTlNZODJBSGR0VUloelJ2b3hVWk9pZnpsYlQ0dk1uLTRCWFVVWGlwX1B0QUxxb00wdUVLYkpabmwzS1oyR1dmZklYdFZEM1BhYzZId1hNbGI5SFJOQnBDcWlTQk1qUlQ4aVBoemR4MjFWbVgyTm9hTG1yaUJqN0tUVTBQRl8ybnRTS3lhcmc?oc=5",
       "source_name": "Google News: Reuters",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 53,
-      "company": "Rio Tinto",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTUFUYkdYcDJkSTZxbW96SVZXcEEzMFNtSTJJNnRuMFJIQ3pUN0dDYW9sOFpDZFNuZlRJTXZFQ2xMR2RGamlSQWhGdEpxY0tuZWZRYlV0Y18tYmtkV0JFcWtRWlMzLVpLeDViZEVpMzdVS1RMUFVhNVJfMjlZVGpTdkRiNUpqRXVEdGc?oc=5",
-      "source_name": "Google News: gCaptain",
-      "error": "google_probe_paused"
+      "error": "HTTP 401 HTTP Forbidden",
+      "unreadable_outlet": true
     },
     {
       "target_no": 54,
@@ -8068,30 +7482,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55emJDQ25HNlhwcklfZjNWdFlfV3hob0tPR01aOENvMkh1bTRmV002ZzRTVGRCanpvbHRSdEJza0lkUGkzNGp1ODJmNU9EM0hCT0MyMUNTdGcycVp3dU5ZWkV1REVHeTJvSjdZ?oc=5",
       "source_name": "Google News: TechBullion",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "target_no": 55,
-      "company": "EVG",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWlR3Y293ODdRY2pBWklSRGJ4YlFMbS1qVkRiYWxLRHZYU01KZkdjSnlpMlBXczAwRVJXNWNtVkVpRjZfTnlHZTRzenFRQzBZc2xhQ0NjNmVKVzVlZTdTQ2gxWWJjX1lPOGtxUHY4SzRZX3paTTlHaXQ4MmVvaTNWbllDNmdwcnVZeFV0Tm9tWGw5TFd3aU8waGcxdW5YQlFFV0xtTUc4NkJub2xwVlF4ekxQbW9SS0pKT0FsYm9oYTZqTE0yWS1vdTdRLUZjT2VCSWdscjliVlpQWjVvXzlGQURwZW41NmVHTnhFMHNINkZCRGNHa0E?oc=5",
-      "source_name": "Google News: 24/7 Wall St.",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 55,
-      "company": "EVG",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMllRaks1QmN6cTN0VVRvUTBHNWZXbmR5X3ZkOUJsSndUdk9jdzJoUVgwMHJNdGVtbzd1NGJlV1lyZHFsT2ctTS14cGNhUkZDRDVzalE5Zl9pd2gxeHQ5a2JGY1p1UzVIdUsyNG9rcDBuWWZOb3BPNFVOLWdzbnVPTEY0QlY2Ym5yVms1R28xQl9GZw?oc=5",
-      "source_name": "Google News: TechInsights",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 55,
-      "company": "EVG",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalp6MFBYV1FJd01RbEVUZlZ5b3laV0g1bngtaWY0M3JHcE5jM3lPNmtydko3b05vNHBKc29PSDY0SlZvUV9vVFkwUFh2M0F4X1F1YjZzTEs4MGh0ak5URTJiNm5TYjJBYTlTVXZVUDZBaDhWUWRFZS13T0ZQZk1QbVdEUExRTVRycnBFYjJxcXEtRVU5MzJGbUhMUmVpWFdOOHNuUUxPMUxZT1E2?oc=5",
-      "source_name": "Google News: Elektronikpraxis",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 56,
@@ -8185,33 +7575,9 @@
       "target_no": 58,
       "company": "Veolia",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSVdsV3o4QlFac1dfaGtFUDlHZ2J5Nk9hcVRPdGwwRFptODc1Rko0VnB5d1gyU1BWWFJUdkRlMWpMLW5QMEtPcURmS2ZXamRwaDFHRWMxNzNHNEY2UU1Ub1ljX2pnalJCWHVVNTNCWGZsU2dHYjc5N2dCUDZheUN6cG1EZmM0OVp6Y3pnQ1BNVmhlLWNNRy1GQkdVZXhZN2s?oc=5",
-      "source_name": "Google News: Waste Dive",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 58,
-      "company": "Veolia",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY294ZThWVTJrUTF0QmNKS0tyV2p6N1VmZmgwemJHMlpDYTdmY0FvYnVKa2paZ1dsMjJaOURvYjlvM25KNlYtRzdncXJsWVZrOXgwS1JEMlR5cUJJbHBZc2lld2FOQXlCYWZMUGNBVWtTd05WaXQ0VGRDcC01N3NUVkdVY1VJaGN4RTNGQnV6Zw?oc=5",
-      "source_name": "Google News: townsquaredelaware.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 58,
-      "company": "Veolia",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1d1cDhXZHN5MFFjLVRIbGpLSU1GcUhaWnk1NmNnVVpmRmRqS2NlYzgzNjdOUWJ2a0xub0dZVlhOb2FtV3JGV28xTWhMaUdUbkhoNF8tbE9MR2dEX2Jyc1U2WUlLZmJ3b3R0Ym9OQ2RGTmNqdU8xYTlmemdZdjhLZWtvTUJkOHBmUUlxbElnaXJZY3ZKTDNHMFM2c09COVRocDc2SVhoTEF5T2JR?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 58,
-      "company": "Veolia",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcEpmWjNkYlpaRW5aNXlwSlUxeHk3cklsUWc3MFA2UVBOUkpSN1FwblZkVnRyY2NSY3hLNUxreE83RDJLWklGOHdxVXRRcjltZEFkOG91eGZkNk9zQjVxcFZrZjg0Y3JwTnlHcFNySEhNNUF5T0M5d3ZSTFpmcjVYME5uNmJsaS04cU9mUEhTaTZna1VQS0laWEJUZUlRVG1FeGx3ajhKLWFVRHZkQXFyZVBLZkp2aFZsV2JkLVRYaTduSjdEelRuS0YwT3FrWVRITUFpSzRtZTRuOXROSmx2SlZFcmdDS0o5UW5wMnUxSWRmMGhaeXljVHlLUXpXRnZlajhWVw?oc=5",
       "source_name": "Google News: الموقع الرسمي لرئاسة الجمهورية",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 59,
@@ -8296,25 +7662,9 @@
       "target_no": 59,
       "company": "Airbus",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUt3SE1GaUl5dzMyaVc4R2oxSDQ1dUVUbVB6RkJCeHVpYWFUd2tCUk5GaE5yX0VPWDJZN3FsVnBvMTR2UHpWOTJ3ckFGaDk2SExhMkxna0NBcUswUEFlQVFtODZWOEFLUElqUVpIc1pQak9jenI0NHlNcnE5QUpsMTVpMTkwM1U2SmtzMWFJUElJUQ?oc=5",
-      "source_name": "Google News: AviTrader Aviation News",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 59,
-      "company": "Airbus",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUd5MFgxaWtPeXg3WTF1eldYS3JSYzgzaE5nTXZIRTlhd09FUUtyMm95YXBGTWVLN3RNTl9mOFZKWFU1MTZRSFM4S1ktdC1MWmc0TWxsMzlHMjFETWN2T1J4SjZYYzA3N1pIOU85Snlfd3JYVmROUFM0ano2bnpCeUtlQkxQemZVOVE?oc=5",
       "source_name": "Google News: Runway Girl",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 59,
-      "company": "Airbus",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkZ5aGZFWEY0ZDFVVmVtMnYxcTJUeHdKZFd4NklieThkNFRzMVdPYmpfVF9taGdMOUhELXhNWXhhUUN4SkxkdVZtMlk3Mjl6UENVRW1CQUVRMnZjSlV3NEZIUmkxb0ZiSGRMaUpwVW82U0Zpa3NwcmZZWGtha01kY200OTJJaUxZNmhKVEdzb0RGcE1ZZWxlODBaZUtjMVQ0eEtWRmduWjZXU2NBNWhkcmFvVE5kNG9USGFqSHVB?oc=5",
-      "source_name": "Google News: Aerospace Testing International",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 59,
@@ -8322,15 +7672,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05eTNFMEFjOXZzYlRtMFFHYnMya2tmN2c2SG05ejBNSU1oRVdVam4tekNUcmxIN3BuTHR3dTNscFRhUGJIVWprSXNWLUwzWGh2Z0N0WjVWRVl4N3JtM3Jr?oc=5",
       "source_name": "Google News: Flightradar24",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 59,
-      "company": "Airbus",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcnR3ZVdSb3JDM0xRemJ4WTlQSURsd0VBdkRiM1lPbTJtR0l4VDZiU09LZDZCUWJpQmZMRDExSkEtV2ZxUnJITFhyYWhPbkdidVlVdlBFdUVCUGI5cFc0dFZ4UlIxRDZBajcxajNHRDZacFlNQXdNaEd2eWZTN2VGbnlR?oc=5",
-      "source_name": "Google News: Simple Flying",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 60,
@@ -8391,23 +7733,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmwxZXhwMWFDNXZVSTdmcWJfSEVlLUYweFdDcTkzRDNhQnZEb29oUndkVVlKek5FUlVsYmNlR3BXNjJCUjRZTTVLR09IaDBMLWNienFFQnZtSjR4TTd1cnBKOG5Bd0NVQnA0TXU1X3prbXIwWlJvc200TkczdXNabnpwb3lpQm90ZTY0VzAwOVNJb2kzNVBr?oc=5",
       "source_name": "Google News: Safran",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWXJWVWF4RG1Ca3N5TE5BcU44em5WRGQtVTBfc1ZPNDVuV3RvTFNyTTA3dDlsc1FockpGdG5MT1RXSmc1WmxwbUxVYzdkYmpmZFh3dFNJMHJGbkl5VjFZeUFwdHJLLVZZLTZINUw4YjVPM2t3NVNVVWVYcWFNMW9SUzJBY2VHSTlHZHhZc2pOTFFxeGpIWTAwU0dCenJNVTVuemRCNmpyeWZtbTkxYktoaXNqd0dVd3VqTno2NdIBwgFBVV95cUxNWFJZMEFXaXFpV3pQdHYybWNERkk3azVpSEJ3bDE2dWV6VUlvTGVHNTI5SkNkaHM1UE4tMHV0VVdtUGU5ZDdta1BXa0tybzNuOEh5N2Z0NWJjTDVwazhrRnVrSVZNdDYyaGhrSHZNVFJMTVhBQ2ttR3c3VmIxWERPU25vMTlHRVdMZjNraXE3azZ1aTN2YjVjNnFkZE9wMDI3bUMtWDJEQU5MdXBzMS1Yam9VQlZlNFVfal9aX2sxNkJZdw?oc=5",
-      "source_name": "Google News: NST Online",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzk0X1BSZExiZXVVSEFhM2FyNGg0SW85MVNpbE0zRmd6SC1sWm5BemZkOGMxZmZNdF9NRl9icW8tVVo1dTY1c2xMRDVkVURJX3RFNUFVWUV2elRodkRQX0Z5dWs4UTNPRzQ1LTh4VTRfVXBKSjU0NTFBTTJVSDR4LWQyMWpqbTN6eGpqdEJTNVNSeU9V?oc=5",
-      "source_name": "Google News: Vietnam.vn",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 60,
@@ -8415,39 +7741,8 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTXRTdDAzZ1VMSjNrcEpISElhMmE3QzJQZFhIS01vdEhzRm9XOXR2U0V6ZG5sU0lwRTBIVXUtYjVleU92bWp3Wl80cFFzbGR0aVQ4eC15M0UxZGxocmY0RXV6M0JuU0VqTmxLM2xsVXVMaVdET205cVlydENvVFA2VUxFT1d6OEJ5NHZTT0I4OVJMUUlQaWo5bm1fVlZFSmhUbFBPRkpWVEV0Qlg1YzZWWTdtWjNsc0tCYTZvWFBnQmVmY0tpeUFDcElNd0dfcUdhd0dQU2tiQTlIREVoLVhybVZB?oc=5",
       "source_name": "Google News: Electronic Design",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HSUhac0M1MklxS21leFRwQ2J5VXltTnI2dlA0OW1aYktZNFpRWEFRUmhsRGo4d2xhdGsydEpXblptQjFDd2gwcW9MOGhSN3I2U09pR3V3TVJRckpod3IxLXpCTnZ6NkJubS1jbGIzMXJqSjQ?oc=5",
-      "source_name": "Google News: Avi-Go",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdWtudFFkX19VY3hLeXgtSThHMVlab1RGTmhkYzBWNHhLTFB3d05rMEhxdFUtTHFpR0xJbmhBOTdoRnUzeC1wUnVkUkFRYzZfaGk2VTNMYlpMbnZQYUhzV3pvVkZiaGlTeEJpbVNmVTkxb0Eyb2ozYlg2OS03V01MeTY2djZ2dDczaDNEcW5lalhCUnBmRlHSAZsBQVVfeXFMTlFpSmFQMkhzZ1lTbUJXcGM1TFJ1cjZSekFoR3BqZnVWU2FKek1Pc0xwTDRwZ1hyZmY1dEdVdUt6bndUSXZJWjdTY1JxX3NlS2RXdHdvd0ZHRTNDRzNPU05iZHdfdjFSb1lBZHJSUnN0NFk4Z1lFVXBGNUt3c3NyY0xpd2xpQVVGc2VzZTJXajJmYTdlNHN5dG9ocTA?oc=5",
-      "source_name": "Google News: AeroTime",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTBSVDY5YWZ3ajB1UW5hcEVUa3liY3BoMnY5NVdZVlNLWXlRcVpWcUFvMDRFNUdnalp0SjllZ0ZRaDhoYWNRS1lvZkdkell2b2ZQclI3N055RXRGOUdLVkRkcjh6aklIcVA0bnJRejJ4ck1aTXZPVENrU2g4QVd1ZzVRU2ZxV251QzhaUDRiaXkxU1QweHVVNWR5Nkp1dDA?oc=5",
-      "source_name": "Google News: Military Embedded Systems",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 60,
-      "company": "Safran",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbk5KSmFpbldvdDJHSjlfVlBYOW5PS0ViZG1ENW1DYUxvdnRYNWFDbVQzWk9GeE5wVEZvQnVNR0VNcUN3UWg4dlo5RmF1TW1wX3dWMHFFTERsRzNlYTJOaHFwVUhiZTNncVdkU2lBZER2OVA4VzdLakRNSXVfVzRIWjRtYl9jQXNFdFFoSXpNSFpjaEpCQjlZ?oc=5",
-      "source_name": "Google News: Defensehere",
-      "error": "google_probe_paused"
+      "error": "publisher_url_unresolved",
+      "decode_failure": "article_page_http_429"
     },
     {
       "target_no": 61,
@@ -8513,25 +7808,9 @@
       "target_no": 61,
       "company": "Air Liquide",
       "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNczlNZmdaR19SMmpBVDNhYXBmcVJ6QTYzQl8zcUU4U0VEUl9uamlwUF85eVByRDBEeVdLN1NlV09ZWXJocXZsVmUtT3I0el9OS2RuMkN4d0ZqRnU1cmE3NXJjTGRHbDZnZ1Qxd1hjMjNiQXQ0eWxBSVRjRjEwYjcyalNjQ1RiN0E3MFFKTHpnOERjRnJDUUVlQVNQMmdGZy1IVDBBLU02cUNtQVpFNk1MWnJRMms1NTdJRUdQQ1ZmcGFfUUZ3a0tqb3JlOA?oc=5",
-      "source_name": "Google News: marketscreener.com",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 61,
-      "company": "Air Liquide",
-      "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSDNfLUJhNTV4c185ZXJQUmJpUkg2LXVSOUp5dkpQQnlyVmtMMjlJX1JmVThaUm0yZkV6TWhQbjludmNnTkZwX3B0U0xjT1NWNm1zcndFUjVLcmVWQ3dOVDJtcDQwMjFZc3dQNXVfc1ZCSFBLOE1lLVJvMWJ4VExvbFlnMTNaNElBcXAtcEY3emRHQWRrdS1VaWhGcjlQbUhNYVFUU2VUbmk4MWlOZHBj?oc=5",
       "source_name": "Google News: ChemAnalyst",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 61,
-      "company": "Air Liquide",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WeldoNnpjOXFUcWlHWHpkcVd4NjNra2JpNVVyWkE2eVFhcmFJTDNsdnZSa2szaTI1NEU1NVUxVUdfcEswWG1IOHdKUnFDbmM1Y3BwcGIwbw?oc=5",
-      "source_name": "Google News: The Korea Herald",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 61,
@@ -8539,15 +7818,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUU5kM0wzUHZBaDV1MmkyWkFaQ01YWHdMQ01ZMHJlSEJUOEpDLXVmX2QtVmQxanhZaHBobXJCeVgtb3g4dGZxU1g3TXFGRUczUG8tQk53dUJnOGYwTGktYVhITGhzVzVickR5c2pHTnIwUzdoa3VGOUhXcjZ4cTNhRW1nT3JGbHVUOFVaNjdFZ1pvM1lxWnU4Z0RVVTRDTHlSSnRUbkFqWUVieXZL?oc=5",
       "source_name": "Google News: gasworld",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 62,
-      "company": "Arkema",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPanZnZHF4b0dka2JSOXFncjVQTWtYRGtmWThSTW9qbE1yTGxJbDZXdDljeTY1OWJ3UlN5akdyb0Y2aVJfMVVVUjlaN1l2RzFja0w2VmpXc0ZsM3NYY1UxcktKbko3OHdtdlhlNm92Tk84VHZFZmw3VDIzbC15YWk4emhEenY0SS1DVHRwVUh6bVc1Qy1mbkFra1Z2U0JkUmh5ekw3SVdqR2dhOHhRaUFYVjBhbWp0My1zZG0zOWRXTVR0d0EtNmUtVFF5Ty0?oc=5",
-      "source_name": "Google News: 3D Printing Industry",
-      "error": "The operation was aborted due to timeout"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 64,
@@ -8583,52 +7854,12 @@
       "decode_failure": "article_page_http_429"
     },
     {
-      "target_no": 64,
-      "company": "Hitachi Metals",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTzFDOXQ2VkF6aVRTOFp2eUxwVVY0X0ZkVkMwSmtSYTRLb1ZwVnR6X3BTYjBiM1pSanJSNXN3WVkyZXpGMWctcEJPdFAxZlVQVDBTRzNxNE5ETmtGdWlUSXMxblpIdGEzM3FKMnM2el9tWGdHSjN3NWdSNVNMY2FDYUxwNmdxQmpOcVB3cVkxN0NzWVVYLXZvSVBoYXlld19mdU82Q2w1OGFwbjBzRGJRQk9DX2dfclBIVVFpOWpJU3JZX3pKTjU2MjA3MkRCdDdMckRuMXlyeVN1anR6Z0hGeGZfMnRtZGRQNFlyUnRn0gHzAUFVX3lxTE5LRnJRQUNCWDZNaHJzQV9SallJRlkxZlhOaXpMRHAwaWRRNjRHQlppN2VEV09KeWM0VmU3MWdIOTZHVTg4bGszampuT2kzb0g0NFRjZWE2c2R0ckFDQ0FfcHNpSTJYNTlJS3hTT213OHAwbHdCTEFxeVlGZHRhS0tKdjR6SWZpVlExbmd6TjhaWmVJRzc4VTltZkRCMTdlcndPOHpQeHRwZGRMdkU5SXE0NGZHVDFacVJLZFNOcGk0aVJJOHNNQXFkeC1ZWklTUks0Qy1aV2JkRFZhVDlzbmJBR2tTZmZKWE5lR1UydVg1cHNrdw?oc=5",
-      "source_name": "Google News: Deccan Chronicle",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 65,
-      "company": "Toppan Holdings",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVVCWXBKT05SWHR6a0hmMnkwRmtUT2ZDUUx6STdDWjZsSi1BOFhXYjBSVW0xc2NWdUFWNVJHN1BIaFFHNVc4cV9OQkRwRkRXN3hRenExbEhvdGZCeXJ6eUlPWW9XUzhqV0tXdElLQmFfaGNYYnp2VUpsQjFwTmUwV0dyaFpybTVFOVhNc01YV1ptR3hqTms2aVRPbDlBdHdsa3BldlhQTjBfcFJEMVl1TnBkR08za1hYX3ZZMmFjamJNMWRIT1JZY20zSEh4TFp1dGtqTm1n?oc=5",
-      "source_name": "Google News: Singapore Economic Development Board (EDB)",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 65,
-      "company": "Toppan Holdings",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRlVGS3I5UGZrcmFMeW04Z01ydUJibllnWGt1TE9kYUVFUGZld2lIVXNsMDZnSTk0VVBIZW9jVjBxU3lmSC0xTm9JR2dRamQyME9RVnM1WXVMWktmU2UyeFI5TU9Jc1pCMFQyMEVXNUtEcW50bXVKeHc0Z2llUXh6QzJvUzFPTmVXa2ZjblY5LWNJUQ?oc=5",
-      "source_name": "Google News: Plastics News",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 65,
-      "company": "Toppan Holdings",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pT29mUFVhbEFzNUFXOEs1SmN3TjJldnFjQXRfLXhiWVN0SURxN3QxcXViTlFmVXBxa25NVFpJcURhNGZmX0pnT1F0TWZGTS1TbmFrSmJfazI3Vi1EaTVzcFBmSU8zaTZJTncxbGp0Z2dtN05Dd1Q2S2h5eW4?oc=5",
-      "source_name": "Google News: Medium",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 66,
       "company": "Nabtesco",
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wRm5xZnhWdGhaZFZGd0RwRWJ4Yzc2TVhMMFdQSFhjU2VLd01VTC16dnRJR2d4Wi1vOV9aYV92Y25QdVVabzV6TDFxSERUT2xyVlpFalFaZDFzRUhObVZ3?oc=5",
       "source_name": "Google News: Traders Union",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "target_no": 66,
-      "company": "Nabtesco",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzJwLWVHTGZ3QnpKVk9Fang3RkttVzhlQU13NXVDek1XbXBfWDZqRVZ5bm0xNlN2UFE4a09DS3ZUQTBEQkI2TFF2NXh2bjVkVzNIeEJrSzlfZ2hXTDhpWFhFUWREeWwwUjR2Nk1xQmstUUdQZ1V2ZWxZbGIxdTFfNExJYzFxdw?oc=5",
-      "source_name": "Google News: marketscreener.com",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 67,
@@ -8660,31 +7891,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kSnEyY3lqZnFwNzVidGsyd3dQTEJtTUU2ZXdEVks3U2M3ME5xMFRiYmwxcmZjY0Q5Rzh2T2dUS2gyRWZLNFFxa0FDWmVTVVFsNloxOEFrYnVHSmU5d2xhd2xjb28?oc=5",
       "source_name": "Google News: Traders Union",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 68,
-      "company": "JSR",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVjRJOWtlM3FQUFFYUzl6QlJ0eFBuamllWWVmVi1GV2dvaUV2YjU5NFllNks0R0JuajY2M1N3V0hqT3Q2MjlETkRLNjlRS0N1OHJiZjljWUcxV0R0RjRyZ1FZekVPSDJtbVhadEhscTlFenRjY1VPcGFtZkFvYkJLamNHZXdzVHE3VnFLeWE0c2FDSzNTOU1zYWlGVjZJRWtRUlZQcjRhUjlFbzdLcURuNWdieUt5azBwWldfS0hxVWJ1eFY1ejh6Wm9RMA?oc=5",
-      "source_name": "Google News: TrendForce",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 68,
-      "company": "JSR",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnE0d0dyZG9pM2c3NmJ0RDBmVU15LUlrV3pVWi0taVQyc3pBUmFKZzZONVBNTUhwNUtKWWYzTk1wNnpWd04wel9TVjhVOFZvOVliVDZoWkRCZWlzLUhaV3huWFlDY1R6b2hVa0t0RG5yb2o3OEs3STdMV2lTRjc4WDR1bUYtX3BZQ21OSVhRSQ?oc=5",
-      "source_name": "Google News: CHEManager",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 68,
-      "company": "JSR",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUdabWJ2bEJtNXpxNGFsZ3d2d3RnOXBNMUdmSWN2RTlGclFfeXd2WVROTnVha1hMUVd0Mlk1Z1UybDZuYnBrUlMtV2dnczUtM2hrcFBFZE5RcW8xcm1xVWtzWi0xeUc4MmNZWnFOeC1fVE44NThSc09yWkRBRkwyZndEMkUxSUV4RjdUekwzZEVqN3hWSjJ2QjhhQjM3VjRpODhxbHdIVQ?oc=5",
-      "source_name": "Google News: Startup Fortune",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 68,
@@ -8692,7 +7899,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9zcEdFUlB1Wl91T3NVdWVEWlBEcmpFei1aNm1sSG9ucHB0NjVVUGF5M0UyOGZZaHpHc1dJZjNJVGpSR3BLUGFyXzJFNmhUcVphYmxFYjBjTVQyeXZfcmt3YjQ4NnNfaU9lMXhTTU45SFNrTmxOR2c2Yw?oc=5",
       "source_name": "Google News: Semiecosystem",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 68,
@@ -8700,63 +7907,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FSFNILVk2ZnBzNGdDN0c1eWtuY0FQQk16QWpHbTZDWU5JRlNjWlVDcUNjNkIyRHJZOUxsTnNtdHNUYUxZX0lXUUFMTzdqWEFFUXJfS21aVk56LUtTQUN5TGFPRVRLamJkQWV0cF9VUVVEczluZG40?oc=5",
       "source_name": "Google News: TNGlobal",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 68,
-      "company": "JSR",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPME1JMHFhSnF3R3hRRFZmbE1tSFJNWU9TYUlySHVmSUY4VUNSRkl6X3RGS1NDSURjLXV5akYzS252SVBTMFNJODV2MVMwSmJqeEdUZTFJUWhPVGhGbWZLbzFjN21UQnpxWGxvSElvVHl4Z1lpMDlQVUFGYUROWEZubDNpWElQamlHa19vM0xiRGVmUFNLbDJoNkFEbEJVVkFpSWZEMlVkZWc0c2h6OWdyZzhmaU1aWXh0UV9JRw?oc=5",
-      "source_name": "Google News: FinanceAsia",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 69,
-      "company": "Shin-Etsu Chemicals",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSFVGU1hTM2wwRzU4WjlpbUhndTQteUlCbzR4VEJ0SmlNQTFLZ00wTXZYUnQtSVdxRENnXzJUX0JTcXJ3ckJrdnNwVzZBa3JxcVpGeTdBZ3pfakhxWDFCZ3NaT1pPM1NHTFVjN2thX3YzeU5t?oc=5",
-      "source_name": "Google News: Rare Earth Exchanges",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 70,
-      "company": "Tokyo Electron",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdDdIaGZ6YjZsYllBeUZXYzA1UmtRbFEyM25RdlFUN0RXRE45Yi1WQzFIWTNKa1cxUElETUZpZnFpeVVRRnI3aXNUbnA1NkpnUG1rYlFMQ2VGT0xIenlOSk0wdjhzUGNMR1dmWFdVSFFDYV83dWVlYURfSWF2WUZ1UTZxaVdsaFN5aTlHVTFrWFFxb2lyY0Jmaw?oc=5",
-      "source_name": "Google News: Startup Fortune",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 70,
-      "company": "Tokyo Electron",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRNWZTZ2RsZklOVTdvNnlsemp5cFp4UkdaTVB1QzNJbExrUWdMZDVBWmVORk5tYzlTM2kydFlVQWFsQl9Zam4zQTdnQkNQU2VtVXVIWUZYZjRIaTZOVTdqMFNFNkdtWTFoZXh2WDhPVWZxSzB2MzAtRWFBbw?oc=5",
-      "source_name": "Google News: Crypto Briefing",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 70,
-      "company": "Tokyo Electron",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXpGM1NHZU1LMExZd1owZ1ZXVy0tOVJrQVFtazJIZkVJejVzYmJXeUpSU1lTclpHNFA5VG55cUJUMzZNSkw4aGZQdDdkR01DZjhiQ1Z3U0tGX0dBSk5HenJnUGFfZ3pOLWVBemRJWi1GNnAzV1UtQmM5VC1NQ2FDOFpkWlhvWWxiUHFTRGY5dUFXbG9kRk9J?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 70,
-      "company": "Tokyo Electron",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iMUdZUHJudkg1T1d4QzcyYklwakVjNF92VkRiZzYyZWpvc3BKVkQ5M25paDBweWxrODVRN21nZmZrdDJUbWM2MEkwU1pXS3g4aU5xYlVn?oc=5",
-      "source_name": "Google News: 헤럴드경제",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 70,
-      "company": "Tokyo Electron",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15aU9SRXB4cmktZ1BDY2NfdjctbS1oWHIxMl9zcXdzWWJLeHN3RmdHdlpfb3VXZTFOTEhYRzc3WnZ3ZE5PWWFkT1hXeHU4TUlLdzU1UmFlTWNWcC1BU3V1bC1HNVZLYXd3OW5CaFBZYkxhQ0hLbkE?oc=5",
-      "source_name": "Google News: BigGo Finance",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 70,
@@ -8764,7 +7915,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ0QzNkowbnBtaVI4b0tabWlyNk05SHpMTGpidWUzWEhucWw5c0RnSWdaZl9Sajd6cUhGMDVfX3RzZDlZOEFXR1M5MHkzcGJ3N0Z6aFd5R19PYUlObEIxblFRQUNIQWs4d0NCMG1ITHhsSmVNRzdIbm9CWFBHM2g3bmV0ekNGYnIwSjdCdi1xM3RjbFg3aFpiRkpnSnlEWGxWYzh3aUhrNHBYSjdveVFsOEVn?oc=5",
       "source_name": "Google News: BBN Times",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 71,
@@ -8783,20 +7934,12 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "target_no": 71,
-      "company": "Tosoh",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWExhSUVsWUVyYU1MdWNuVGRadE5MVjc0LVJmb01RbkJ3NGQ0WG9Cc2FRcFFFZl9WRVV4NjRVSk5OM3pJbk5QeVVGVXNqdkJ0RzRjRW9kTWZzQ1JqYU9vTThuZi1SYVR0ZzlCbEtpVGZkNVlKRUR2dU5xb2M1QVd4SldVZ2JfNG05VTc0N3M4MEl4bEU?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 72,
       "company": "Mitsubishi Chemical",
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaDdXZ2o1R2g1SDBNSldUcDlFYmVhZy1kUGpyeW1qZDE5MFdfUzBaZ0wtTGU2QldmX1JBbHFKcWhLOHBCRnc2MUpUSjI1R1IwaGgtMmx1eDBOdHFWX04xc2pfYkNVek5zRFJnWHlWTHBsaGZhaWVuXzNXS3k2RWd4dVV6SDA2Umg5ZHM4QjB3WjNVbUJiYkd2RG43RWZFcnNFTjRNUDJjdXlTbGFjcFhaM1daMUVaQQ?oc=5",
       "source_name": "Google News: Quantisnow",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 73,
@@ -8807,44 +7950,12 @@
       "error": "HTTP 403 Forbidden"
     },
     {
-      "target_no": 73,
-      "company": "Sumitomo Chemical",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcV9jTDJUSVRzUkJmSDBKckpvV1dmYzRtU3RSN18yanZnMjdhNy1xX2RnYzQ3bXBTYUptbUY2UVR2VkNYS2lHYWd2Tkl4ejVNRHlFRWQ1cjZRM2ppV3hlaHRBbElqTGJGbnBLd0FCYzVGbnNGeklBazROWENiUjQ5dFBCUUM?oc=5",
-      "source_name": "Google News: Univest",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 73,
-      "company": "Sumitomo Chemical",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUl8wcG4zMDVYTU5BM0lUbWRIbEVjRXZIQTVvalNkMld5VGxTLV9La3hkclpXc3EyYVc3SzluYjdISFZFcVo5YTFPQ09XakNLZTdCVVNkRmJSMmJBY3BpTE1ER2pjQ3ZCSXFEZDdrMklYWmRCWWtub3NVbkhYRU12dTFOMVl2V0pIbUk4WjMyX0M5MjFU?oc=5",
-      "source_name": "Google News: CNBC TV18",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 74,
-      "company": "Asahi Kasei",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzlBLWtjdERUZHBBLXdDb0UzMDdzR3hTTlJua3pldjNmNjN0ZVkzWHNEUUxpUlFTQWx5MXZoZDdNTGhPSjZxUnlaVmJKT2ZOWWwyQlhLSGI1VTZ1Z3JRZTU1SkxlbzhNVHJJMDc4SENtbmdMTXZpNldjUVdxUXR0dUVnOTJEaWJG?oc=5",
-      "source_name": "Google News: Wisevoter",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 74,
-      "company": "Asahi Kasei",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbU1abTdZY09jVE5Wd2VQd3puNHhsZ0xfRmttNms5WktIbHdyMExHalhJTi1NLVVJcjY5TGVSTXQ4c085akxoQl9mZE41bldtcGJXbmVUQzRMU2h3S2lWTG1BemV6MEJKeEIzS1kxb3RVTkZDZnF2cDBtRTdJb0VjUFZZQ1JMeDV6VWtqNlZueTlLazNackdjLU16TGU?oc=5",
-      "source_name": "Google News: ChemEngOnline",
-      "error": "google_probe_paused"
-    },
-    {
       "target_no": 74,
       "company": "Asahi Kasei",
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0g1bUM4QXh3dVZfcGZjZWhXMjVVOERYWW9KcnplQXN4a3MyXzNKVmVmZG9YYWxKeF8wOHlLNXhaX0pJSjBvUWdOZGl3clRXcWhvUHpMSXFaUVgtUHF3TGsyRWc1R1FlbUItSlk2aEE2WEMtWU9xZk80eU4ydzMyZ2VKUmN6U0otN1BuQ0Fyd2NOa3ZZS0FqMmxZT1BqdVY2MUlJMXJueV9DZU9uRkE?oc=5",
       "source_name": "Google News: ChemAnalyst",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 75,
@@ -8861,38 +7972,6 @@
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDFlQXI5WXphN2t3Rmx6M1BQeXdyOEdlRW40RkpRbEU4cFBpU0h1MDg3YW9XZnhJMG1BdGQ4VWFPNnpuMEw1OEtlMy1nTy1xak1mcnRMY2xYUFkyR3hhSTNSdUJFTVZYc3hkd2ZlbllieUluSDBLVWlEcTQwOVZvRjVaTUFCSjVaRFpmMlRDalNDYzZzWERqT3UtQWhxRk9OaF9BWi1uX0J3Y3RpdURYaEo5NElMczhoWDctR2JoRUxYajU2VE1v?oc=5",
       "source_name": "Google News: Filtration and Separation",
       "error": "HTTP 403 Forbidden"
-    },
-    {
-      "target_no": 75,
-      "company": "Toray",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbzFCVGRIc1pFNFdvMGJuQ0h2amxENmRSX2tEeXU4OWdpM1V5RFZ1dUFJbzFvQVYzSVcyYzA3SFFDdExXZ2kyYk9jdHlvd3hVVG04ME5LRlAxR3QxS0ZiUzc5eEcwSHIzek1nYkJmektsdEZ4N2g1d2hzREd4TG94TGlMSVgtdmZBRnV4TGxvNnJzRzNDdlMzN1BTY1c?oc=5",
-      "source_name": "Google News: Yahoo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 75,
-      "company": "Toray",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jR3UzbnlBZk9ZXzkydzRrNW5kUHRnWmtKZENJSHM1THZmVnhwU3NEOGlFVjJFam8zLVFfTC1WaEtvaGVxMGpKWnJjYTFNRnliNGpmREVjaFNaZ2J2MGxteG1lSlBjU3M?oc=5",
-      "source_name": "Google News: THE ELEC, Korea Electronics Industry Media",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 75,
-      "company": "Toray",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ObGxyM0RBQWoyeGN0RVZJQjZ0c1lWYnMtcEtRLUJpdS1kZ1pUcWtfUDJtdWoxUWoyTmp6cFM1S3YzbWpBcjRLNGEtVk9LMU5jTGp0dHdDUHZabTVvakRvOUNwMXU0QlpyLTBnYS1qUWpfeXNXN3c?oc=5",
-      "source_name": "Google News: BigGo Finance",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 75,
-      "company": "Toray",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNko1aHRCVkRoSnlzOU83aTVzVEVBbWtLVElVOXhwZW53d1cyWjdLREo1RmJoblZlYXlvZW9iQTlVY3dfNk9qdDFqMjR3QUQ1bVFucGZ4WU1VNEhBMlM4TGstdDZ1bEdoRW1jTWlUSEN5SDA2ZzRlSGdiV054NFRTWmhSZ1lvNUNOS1pIMy00eERNNXFoU3p4TlhzUy1lWkFNWU4wZVhLZmE4VEpmcldYRmt1NGpVSm9ta2hadThMT0g5blduYVR0em1TZ0d3cDN0aVZFUmRFaEhFcjRyMENiUUhFNTdCbV9KY25HaXVyLU5Pc1Q1?oc=5",
-      "source_name": "Google News: www.ctiweb.co.jp",
-      "error": "google_probe_paused"
     },
     {
       "target_no": 77,
@@ -8956,23 +8035,7 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdTNXcnlrMUwzU20xZEhiekM3WlRCd2ZERGRiZkEwcDM5blBKVC1peV9tbW4tb0hTRXplWW5VVmtqQ0ROV0pzcFU0RjZESVJoV3puV1lZSjIxbTJZWndGUjBtSnhsYUotSGp5bEthWXBDVGdnQ3o2SktPeU1XTWh4dXZVTExMaEh6VWliOGR3UEVTdnR6SlA0c3VIektDVzRZdmZCQ0NMbmZmVjBEQjNERkpJb09WdnpDNDlRdEVXU0RLTVhLc0dBNDdRaWdPNkNfeUptZHlvRVZjcFVVNGtzQ2pJT0F2MkxKQnJDVTJR?oc=5",
       "source_name": "Google News: The Malaysian Reserve",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 77,
-      "company": "Shanghai Electric Wind Power",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGkwSllqZUR0a3U1Um52Rkw5TjZmSjlkMjNkY0ZFaDl2b1BpdmZUWmxkSU1oX2dac0lDbXE1NWNxSmY3aFRtS3dTakg2b0tnYlAyczdVb2pPbFVYZzZhb1JnZHI4bkhvSDA2NGN2MHgzWm5QLURleVhSeFFNLXRRTnRiQWRvejY4RkNBSEpnVm9zYUJjTUwwdFgwRS0tTDNON3RONEppYnlxblJ4?oc=5",
-      "source_name": "Google News: Zawya",
-      "error": "google_probe_paused"
-    },
-    {
-      "target_no": 77,
-      "company": "Shanghai Electric Wind Power",
-      "source": "official_detail",
-      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJtdkZEaHgxazFSTms4TEd5Vl9waHQyMnhocnlwam5VTFVGMm1xQ3VENXZwd3VJb3V4TDVlRU9GTTN5am1tQXlnTUxzam0zcDdPcDQ0dDJ3NGRFM1pPbXVYVFVMY05TQVpyN2VXakNaUVlneURGUmI4anAxVmhQZ0lIc0FzR1A1LURnRGM2MzU0X3l6Mlk2U1JNdUhEWE9sWjdiZWx4WVZwbUdoRDRtZlItQ2lFVC0xUmNBYWRzaVFaZENqN3Jv?oc=5",
-      "source_name": "Google News: IndexBox",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     },
     {
       "target_no": 77,
@@ -8980,13 +8043,13 @@
       "source": "official_detail",
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemU4OU94dXFCUUtxQ0R2YUdvbFhDeFFwRE1hdE5YSkVYRWJtNVhEZURqM1NJVUxmeXdOM2NaNlFjc2dBcVZCT3RZc1pqQVpHc1ZPbGVMUTBHcDFnWmR3V0FLNVhQRHl5ejZlcHdpRzYzRlU2SWRxbW9mc05MTmw3UFgxSl9hRHd5RFNIY2lpRGVXYWtOTWJHWHNxd2RMazd5TlE?oc=5",
       "source_name": "Google News: Renewables Now",
-      "error": "google_probe_paused"
+      "error": "HTTP 403 Forbidden"
     }
   ],
   "outputs": {
-    "json": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/company_signals_20261201T063352Z.json",
-    "csv": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/company_signals_20261201T063352Z.csv",
-    "summary": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/collection_summary_20261201T063352Z.json",
+    "json": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/company_signals_20261202T032407Z.json",
+    "csv": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/company_signals_20261202T032407Z.csv",
+    "summary": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/collection_summary_20261202T032407Z.json",
     "latest_json": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/latest_company_signals.json",
     "latest_csv": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/latest_company_signals.csv",
     "latest_summary": "/home/runner/work/monthly_global_signal_monitoring/monthly_global_signal_monitoring/outputs/review_work/2026-11-01_2026-11-30/latest_collection_summary.json"
@@ -9321,37 +8384,14 @@
     {
       "company": "Thermo Fisher",
       "monthly_articles": 14,
-      "needs_review_articles": 2,
+      "needs_review_articles": 0,
       "date_pending_articles": 1,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "collection_incomplete",
-        "no_body",
-        "needs_review"
+        "collection_incomplete"
       ],
-      "follow_up": [
-        {
-          "title": "Thermo Fisher Sells Cornell-Developed Electron Detector - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU5ESHZtcVNxaG1lSGd2OWxDWlJJdC15QWFJald3Tk1TZjlUTGNoTHQwWlFxUnNSaHREamlaajczX3JzTGlTX09IeEoyczNwb3lSSDFXWVByZ3F0UVBsRlhhaEZ2cnhNck5vTTNWN1JTRmpoSEdEclh3aG1IRUlTSWxaOXEtcEl0OVJwOA?oc=5",
-          "publishers": [
-            {
-              "publisher": "Wisevoter",
-              "home_url": "https://wisevoter.com/"
-            }
-          ]
-        },
-        {
-          "title": "Thermo Fisher Scientific Introduces Gibco VaxEvo CD 293 Medium for Adenovirus Vaccine Production - BioPharma APAC",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeVJKcy0yeXg2NHl3aUZFdkFQSUtuZlNRWGlfR3FBSjNDUUM2YmZ4Znh3bFNvRGhrNzY5YW1zamEwUnowZ3BOYWw4NHlPS25RcnJGRFFfeWdaRE11VDQ0STFRdV8xbnd2bUF0a2RWVVlXWkhjeWpMMDliaWJyUEp0OXhaWFEwWkFXbGtHcm1GaVpKMC1ldVpuRDVPU1FOdXFtalJEdHJEY1Q4dExFbnZiTTVlZk1qbUpMZ2pmS3BGczA4SnloWnJmYmRiMFR0b0FONEdFQUU0cw?oc=5",
-          "publishers": [
-            {
-              "publisher": "BioPharma APAC",
-              "home_url": "https://biopharmaapac.com/"
-            }
-          ]
-        }
-      ],
+      "follow_up": [],
       "date_follow_up": [
         {
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNc2JtS2wxV0swMW5XZmY1ZTFiYm4zLXRVZ0hUR3l1WFRHMk5IeHpWNDlSWlRQYVA2emFfT0VhLXFfcHE5b3ROUkFHc210b0pBdHF2b0c3LXBiWnoyRUpTbUJvV05JajRxRUtEXzJlOWYxRjlOTEpxdnZreG4zcnI3NmRSUmZMaDlEakxtSlFySTJUUkJnLV8zbGtnNlU3eVNVbE5qem1MLXJ4aDY1eGZOTmNJVmRmYVd6VGlkTjVBajk4SzktclNaWGV0S1MzZFNkZUtXbEt3?oc=5",
@@ -9363,35 +8403,12 @@
     {
       "company": "Amkor Technology",
       "monthly_articles": 11,
-      "needs_review_articles": 2,
+      "needs_review_articles": 0,
       "date_pending_articles": 0,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "needs_review"
-      ],
-      "follow_up": [
-        {
-          "title": "Amkor's Communications Business Weakens: Can a Recovery Take Hold? - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS1JOaHVxdzZYbUM2cEJCTWhPdEFpMWVIQ3M0V1YyLXhwTVZac3d0OG1zSElRTnU1YlRDQ3M4b2VNR1ZMeW96WDNBVE1qYmpyQ24wdS1rXy11R2FEMW9sbFh5WXVIMnByM29xY1R6aVFaWmRUcDFHdmRBcWxGbkNnaHlod1FDNng3UmlnVjVGcG5rYmU4YzdPSmEtNzlZWUEtT2FSeGltTTlCMFBTS2RLR0g5MHVSQTM4N2c0eA?oc=5",
-          "publishers": [
-            {
-              "publisher": "TradingView",
-              "home_url": "https://www.tradingview.com/"
-            }
-          ]
-        },
-        {
-          "title": "Amkor: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaExFX0J0cDBjLU96eHUwMUJLQ196b3BMOHRES1RSWUFPMFZRQjdiTDFkUnBZWFJvWVd3VVVPZncyLUJjNDNjdGlmeTZVcVZIWmtSSjRVdUFKdlV0a3lVR2l1TFY2MUp1cFA4UUU1X2E0dGczSmNmeFVERlhRNEhhdVdRS1dSS1IwY3RDMWVLZG8yZThMUFE?oc=5",
-          "publishers": [
-            {
-              "publisher": "Yahoo Finance",
-              "home_url": "https://finance.yahoo.com/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": []
     },
     {
@@ -9423,47 +8440,15 @@
     },
     {
       "company": "Qualcomm",
-      "monthly_articles": 16,
-      "needs_review_articles": 3,
+      "monthly_articles": 15,
+      "needs_review_articles": 0,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "collection_incomplete",
-        "needs_review"
+        "collection_incomplete"
       ],
-      "follow_up": [
-        {
-          "title": "Why Automakers Are Shifting Autonomous Driving Budgets Toward Edge AI in 2027 - The Weekly Driver",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTV1TFRGQjVlTkc0TGVaOGJ1YUJxOTFER3RQaFFTU0Fab255RWJlRUFKRjN0MmhjZHFNcVlQbjRTbzNBUnZ1MkxFTF9wY0ZYY0pscXRuWDY2SHFCZG9jakJRN1lUM3lGMmVvaDFLb1ZnNmFraS1CWDc3dnAwVmdfX0Z0Wk1IZlc3ZUd5dXY5MVlLeDlxQjl6MHBzcm5WcUZzbTUtU1NFZmw4dw?oc=5",
-          "publishers": [
-            {
-              "publisher": "The Weekly Driver",
-              "home_url": "https://theweeklydriver.com/"
-            }
-          ]
-        },
-        {
-          "title": "Why data, not distance, may determine winners in autonomous driving - Automotive News",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHem93SFVRQXJ5OTdlSXNqY0xwTWpGY054cmdBVThPNU9LRXVRdHItSjhuLUV0MUZlQUM5a3NVM3AtWHZJZDM5ZHpLaVlIVFdOUi1fOEdybDZCck42Sk1pTDZPaUt4OGxOazFUUFdVRlpBX2dwSExjaFRXem1SUXM?oc=5",
-          "publishers": [
-            {
-              "publisher": "Automotive News",
-              "home_url": "https://www.autonews.com/"
-            }
-          ]
-        },
-        {
-          "title": "Beyond the model: How startups are turning AI into real-world outcomes - Qualcomm",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDdMQkFTUkw5Z0tuV2VFWUhKUE1wQS1DZDU2aWZXc01yb3FuNTNnQUlQMktuWGtsMzVSWTlDMFdSSzZQZ1ViS1lYOHF6UWhISUZxQUsxSW9SWEpGMzg1NDFQc2Z6VVRXbkFmUVR6UDBaaHhHWjQxTXpKRFZ0ZFBCLXFPMXJhMGJxMlpqVTdRUE9oMUlTWkMtUEI3czlkV2NjQ2t4ZldEeWJhZw?oc=5",
-          "publishers": [
-            {
-              "publisher": "Qualcomm",
-              "home_url": "https://www.qualcomm.com/"
-            }
-          ]
-        }
-      ],
+      "follow_up": [],
       "date_follow_up": []
     },
     {
@@ -9556,7 +8541,7 @@
     {
       "company": "Boeing",
       "monthly_articles": 15,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -9568,16 +8553,6 @@
         {
           "title": "China eVTOL News Briefs: Suppliers' Roles in CE-25A and W5000 Test Flights, Boeing Executive on C919 Progress, C919 Safety Alliance Priorities - Avi-Go",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51NnhjSlEzaEsyYUJiWHRmazVjZzB1TkRPSXJFaEYyZW8xTzZROHZtNkNKdTN3UWxnVW9fUEVhdGpmRmhHT3FYRWFwN3l0ZUVDQWFVWGtwVHg2WVlqV0hWb2c2QVFaWUVsTnZ1UDJQNWZqUE0?oc=5",
-          "publishers": [
-            {
-              "publisher": "Avi-Go",
-              "home_url": "https://avi-go.com/"
-            }
-          ]
-        },
-        {
-          "title": "Boeing to Take 19.75% Stake in Archer Aviation as Archer Acquires Wisk Aero, Insitu and SkyGrid - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FTjVUZlptV2VtM3R3UDNjX0p5dnZKcm5nZjhDZUhnUXc0d3BVQTdkRGZneV9rTWNMd01FV0hjUEZpcU5BMHFnZTE1dDlfOUdtNUk1Y3BzSHc5YU1kSFc5WVd5ZFhhamw2RjlTeW5XZzFCLVk?oc=5",
           "publishers": [
             {
               "publisher": "Avi-Go",
@@ -9617,7 +8592,7 @@
     {
       "company": "Ouster",
       "monthly_articles": 16,
-      "needs_review_articles": 4,
+      "needs_review_articles": 1,
       "date_pending_articles": 1,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -9626,42 +8601,12 @@
       ],
       "follow_up": [
         {
-          "title": "Robots are becoming the new battleground for lidar - Fierce Sensors",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNGNXTTNsNjh2SDRpV1NaZm0zckVKZWlsWWhNRFA0NWlaM2RRV1NWckxDaEV3Z2kxS1F6R3FOTDBLNy03anF0UHQ5VUVkSHRManc2MWxIR01rTXcwRHlGOTVsRmtfZmdOMUliOWRhdzNHSjhFOGl0Wkt6VnFNTGRDNWVQN09MQmVlNzJEVk5ZbTQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "Fierce Sensors",
-              "home_url": "https://www.fiercesensors.com/"
-            }
-          ]
-        },
-        {
-          "title": "Indra selects Ouster Lidar for tolling - ITS International",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xTU9NYU5UQ0trVXNtWDFhcG5DckR0aUprUkxIenBneDZGUlFXdnktSlZKc3FEdEwwQXp2dVJhMFhJcFV2RVJiN2lfUE1FUXN3QVFZWnhISGM5dnkwYWlCY2tLTGN0QmxEYkJnVGJqZ3E5Mm0xSkdhNldJWnc?oc=5",
-          "publishers": [
-            {
-              "publisher": "ITS International",
-              "home_url": "https://www.itsinternational.com/"
-            }
-          ]
-        },
-        {
           "title": "Lidar and AI are making traffic lights smarter - Axios",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYzFRWmt1dHdLRk42SnJIMWxvbmNRUHg1YlNsd0xuLU5ySk5RS1YtU3RvV1lmd3BWajZwQXBVdU1uU3FkY01CQ3YxcTY2dVVzSXJQR0dENEhZcG5VSDhIMjJzYWVQbzJOcDBLenhSNEtNWWtvdDIwNV83dURxTXBlUS0tc2FwZw?oc=5",
           "publishers": [
             {
               "publisher": "Axios",
               "home_url": "https://www.axios.com/"
-            }
-          ]
-        },
-        {
-          "title": "Indra scales Ouster Rev7 LiDAR across tolling projects - Automotive World",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3NiOEtMbXAtMUtVeHBrTjNETGFjdGFUU0t6TFlqb0M3MkpTc2NpRkhfXy13ektNNjd0ejB4dWtWSVlSUTU0bllIYnFweWo2MThZSzNYSmE4OFVKQWJZRTVJZV9PRzVMbERIZFJMSlVlWnd3ZXRRcVJNbERjQThlVnU4cVVfN1dFYmlITkVhZjhCN2lGQ0xv?oc=5",
-          "publishers": [
-            {
-              "publisher": "Automotive World",
-              "home_url": "https://www.automotiveworld.com/"
             }
           ]
         }
@@ -9677,7 +8622,7 @@
     {
       "company": "Applied Materials",
       "monthly_articles": 15,
-      "needs_review_articles": 4,
+      "needs_review_articles": 3,
       "date_pending_articles": 2,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -9692,16 +8637,6 @@
             {
               "publisher": "Morningstar",
               "home_url": "https://www.morningstar.com/"
-            }
-          ]
-        },
-        {
-          "title": "AMAT Q4 Earnings Beat on Record Semiconductor Systems Sales - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOb0xNNGtPbEE4cHBjYUVGVGdfTDRSekdjZFlGQ1ZuV0ZfcWxwRF9vNHhiQll6QmQ1U3JaRTdnUE1MTnFhTWVFTHgwbzY4QkhuNHpRVm5oRkp0QnBYY2ZCd3dKRTZ4dC10amw5VjRqc0dmcjV5RE9TeU9qOXN1dUZoMGtjUE9aVkRoVGVUdkZ0aGlocjdVUWtmcQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "Yahoo Finance",
-              "home_url": "https://finance.yahoo.com/"
             }
           ]
         },
@@ -9770,17 +8705,18 @@
     {
       "company": "ASML",
       "monthly_articles": 13,
-      "needs_review_articles": 4,
-      "date_pending_articles": 2,
+      "needs_review_articles": 2,
+      "date_pending_articles": 3,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
+        "date_pending",
         "needs_review"
       ],
       "follow_up": [
         {
-          "title": "Netherlands Tells Washington It Won't Take Orders on ASML's China Sales - Startup Fortune",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWNSb29ZQlBNclFMV3dUQ1hVUGVEQ0Nxa2JZV2paemtnVDFzWXZXbENnT0JRUWJGZjZFckd5STBNakpkZk5NMnh2U29mNHA4amlUdEFDRmJjNUpmWU9pTUgxbUUyUnFOMFNGN2wzWHZ5ZWxlTmVhZnNuVUJPVHdjTklqUE9zYlVwc2l1SkZndXF3UkFsaTBMRm5qVDlzdw?oc=5",
+          "title": "Albany's New High NA EUV Center Runs First Wafers on ASML Machine - Startup Fortune",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTi1oNHROQmI0WFNQUTlmSVpoQldsRDhfZDhmZGFKWUR3VFFsMV80SC1NQjhfdGJBeW9qX3JCOHV2UWhiMEg5RzlhbGQxWlhheGRmekV2X2xzSzFXeWxZcDdhWU5Rc2J5VWdCWDREY3ZRd0RkRzJvNTRkNC1nb2pzTTJmcUNvQXQyLXJEQVpXaGRfUnR5TlZZ?oc=5",
           "publishers": [
             {
               "publisher": "Startup Fortune",
@@ -9797,26 +8733,6 @@
               "home_url": "https://marklapedus.substack.com/"
             }
           ]
-        },
-        {
-          "title": "Why My Analysis Points to Nearly 40% Semiconductor Equipment Growth in 2026 - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPenFkazUxN0xlZEhsbjhEaTRtOHNjbjY4S3VCeHlTaWRzTjU5QU5tNm9BQzdNZzA2by1SX2VTRW45aURJald1VTh3UVB2V0hGMGw1Z0lNY2RzV292em9QT242aHg0WEpaMTdLMDFaV2UzcnFQbXMwSVJqV3VPYnF4Qi1kcVRtNHNfZjd4d1FzX21HVGctWlZPVC1FalVoLWR6VzZiVV9yZFJjbDRReWppMTRWXzBRRUh6TkE?oc=5",
-          "publishers": [
-            {
-              "publisher": "24/7 Wall St.",
-              "home_url": "https://247wallst.com/"
-            }
-          ]
-        },
-        {
-          "title": "DIGITIMES Insight: TSMC, ASML's 2031 photomask target puts High NA EUV suppliers on the clock - digitimes",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGRBckZVeEZkNnIyXzNlUnUtZDJrLWdoTU1XbXhqc1pDbUFuNnFRbjA5Sy1fck83enhuOTVmNnc3ckFWdk5GNVhTdE1VNVpRZ19QUW1rMG5Zd2hqZlpnX1dpcmc2djg3b0QxY2h2ei1BU0QzVTktMFpIbWZxcnRsaWRFS1hJUV9ORDlQUg?oc=5",
-          "publishers": [
-            {
-              "publisher": "digitimes",
-              "home_url": "https://www.digitimes.com/"
-            }
-          ]
         }
       ],
       "date_follow_up": [
@@ -9824,6 +8740,11 @@
           "url": "https://investor.asml.com/news/share-buyback",
           "title": "Share buyback",
           "reason": "추정 근거(body_text)만 확인됨"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTi1oNHROQmI0WFNQUTlmSVpoQldsRDhfZDhmZGFKWUR3VFFsMV80SC1NQjhfdGJBeW9qX3JCOHV2UWhiMEg5RzlhbGQxWlhheGRmekV2X2xzSzFXeWxZcDdhWU5Rc2J5VWdCWDREY3ZRd0RkRzJvNTRkNC1nb2pzTTJmcUNvQXQyLXJEQVpXaGRfUnR5TlZZ?oc=5",
+          "title": "Albany's New High NA EUV Center Runs First Wafers on ASML Machine - Startup Fortune",
+          "reason": "게시일 근거가 서로 어긋남"
         },
         {
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qNThlRFUxU1lXM3hiUTdwc0M5T2t0cElFUkR1YTktNzFJMWRsNGhnMTNpYzJWZ19YS1J4aXJXUmkzNW5BSGRYTlhaVDZKY1o4?oc=5",
@@ -9835,25 +8756,12 @@
     {
       "company": "Besi",
       "monthly_articles": 9,
-      "needs_review_articles": 1,
+      "needs_review_articles": 0,
       "date_pending_articles": 2,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "needs_review"
-      ],
-      "follow_up": [
-        {
-          "title": "The Next AI Chip Shortage May Be the Machines That Make HBM - 24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdV9xZWZKTTFZMnZDWUJFQ090VEtxOW41am1BVnU4bzhGSGdabmRwQ3NscERsMzVwcENURWxPRzZqQlZQUVRRcHpLSGQ4NHVwRXRJQTU1NXE2SjdVMjBZV25aNFQtZDAwTWNrY3VDT1lXX3pib3RnUUNOc2lQeVlQd2NBSW1xUXZkNnFSRWpRcDM2d2ZtOTZUOUxkSEo3bmNBMnhjN2lB?oc=5",
-          "publishers": [
-            {
-              "publisher": "24/7 Wall St.",
-              "home_url": "https://247wallst.com/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": [
         {
           "url": "https://www.besi.com/products-technology/product-details/product/esec-2009-ssie/",
@@ -9947,7 +8855,7 @@
     {
       "company": "Vestas",
       "monthly_articles": 16,
-      "needs_review_articles": 9,
+      "needs_review_articles": 8,
       "date_pending_articles": 5,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -9988,22 +8896,12 @@
           ]
         },
         {
-          "title": "Offshore Wind Turbine Suppliers in 2027: Major Orders, Project Investments, Reliability Risks and Technology Outlook - GreentechLead",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdjIwQUVlN1lfVWtBeDZIUHVmeEVBU2RVc0J0U05vaFRxb1M3WU1UXzRLR3NKUGlzSW9Da0o4cHAtNWExYlJDZzdkUGNZd3dSX2RVSmtaeHhYV2hlcVZBNk40ejdzZVRtUWROdGgzVV93LTJGNk5NY0N1VWo5VnUwQUNxSjY4dlJBcVNTNUtoTzQzV3FMSG9UNkF0ekhkR1dEQXNVWC1xZl8xdWtkdjJ3VU0xeHhjVHlSSTVMa2hHQTRKQmRucUVJM1VnN0U4TUVrNllpNS1tbHRWNG1GUHFlTjVuX3Y?oc=5",
+          "title": "Vestas Cuts About 180 Office Positions in Denmark, Including 115 in Aarhus - energynews.pro",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjlDT19oNkprd3U1YVdwTUVhRmVtTHlaTktwcnlDWXpYMlFuaXNTNGptNlhjUkNQam9BWWdWbGNlZG92bkoxUG84MWdKYXIzRmtKa2tnRnp5bS1KVFlLcTBTYjhYbGhueTVfM3VRUlpaeUxnUi1JemE5ZWNndUp5TUpjU01YcFdzN08tOWdDTjB1bFZwZ1FhYlRSV2FCQ3hD?oc=5",
           "publishers": [
             {
-              "publisher": "GreentechLead",
-              "home_url": "https://greentechlead.com/"
-            }
-          ]
-        },
-        {
-          "title": "Vestas Evades Responsibility for Installation Vessel Shutdown: 22.5 Billion Yuan South Korean Offshore Wind Power Project Stalled Over Wind Turbine Contract Dispute - eu.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nMTQ2ZEZEWjY3WHN0TTZXTFpTYU0xMFNMSVlKMlhYZ2gtRjZlZGViZmY5SDZFUWRIUEVCUXV4LTh5enVKYWhoWTFWRHVhZVR4U0p3?oc=5",
-          "publishers": [
-            {
-              "publisher": "eu.36kr.com",
-              "home_url": "https://eu.36kr.com/"
+              "publisher": "energynews.pro",
+              "home_url": "https://energynews.pro/"
             }
           ]
         },
@@ -10093,25 +8991,14 @@
     {
       "company": "Infineon",
       "monthly_articles": 16,
-      "needs_review_articles": 3,
-      "date_pending_articles": 1,
+      "needs_review_articles": 1,
+      "date_pending_articles": 2,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "no_body",
         "needs_review"
       ],
       "follow_up": [
-        {
-          "title": "Infineon Introduces 4Tx/4Rx CTRX8144FS Radar Chip for Advanced Automotive ADAS - ELE Times",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY21ueGd1bzZvM00tWDNLZzJuREtUajBHemxTV2xkcEpUMHZtNUQtb2M0eFA3MEF3SWpaU09YTGswbVdlQ1dWN05PQVV6ZFdrYzJSM1Q1WmxkR2dFV2d5U09xTzNhdkprRm9DRlNBWk0tRlpUUk1aczNHREZiQjQ4YUpITl9pVDFzbW5TQVdRcnI5cnNsZk5XcFM2VUR2dktqekpCVw?oc=5",
-          "publishers": [
-            {
-              "publisher": "ELE Times",
-              "home_url": "https://www.eletimes.ai/"
-            }
-          ]
-        },
         {
           "title": "Infineon Earnings: Raising Valuation 13% to EUR 70 From EUR 62 Thanks to Data Center Strength - Morningstar",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSDg2U3otVGdmOUVMNjFDNE9rRHhiRF94RGtUaDJlbHRKazhjMDRwd2N5Q05RbXNCa1NfejMtTDhRQmFKeXVYSTNYbEc3MDFFS0pPUWJocXVHbHhxNEVxdzdmZDk2eGhKM3Naa291cG1ZNk1IVm55S0JrT3ZzeGE2YklRZjN3U3lIT3Eyck4xX29VblNjbThRUVJUTU9kQkN0U3RQcmlVUVRKTk5sZTc4SnowUnM1WEdJZ292S0M4bUNqM3NuRHVoOVowVDlMVWsycmtiMjZWOUppemcza3ZpVms2d2ExTVhTZi1iZGd3R2trcl9p?oc=5",
@@ -10121,16 +9008,6 @@
               "home_url": "https://www.morningstar.com/"
             }
           ]
-        },
-        {
-          "title": "Infineon and SOLUM strengthen collaboration on HVDC power solutions for AI data centers - Electronic Engineering Journal",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZDBuZHJhV0tvY2tTN0puWjZhTDB0anF3djJBbnB1S1RKUHpDRWVhcXcxY2FNUTd1dE55ZHJwYlgteVBxYXZRUW9lOUJOSWhhNFdMM2d6NmVfMm1jMDdKUENJSkk4S0hTTjN6Y0dfWUZEZDBEZDVtTGtoY0gyRHdvTDlVWTQ5WjJkRnp5TWFLU2JzSWQxWEwzMEQ1X1dCZ1d1LXktTnZWU05uNm1vWnI5WTRBSGZOcmRFaG10QlRHY1hJaG02ZkdB?oc=5",
-          "publishers": [
-            {
-              "publisher": "Electronic Engineering Journal",
-              "home_url": "https://www.eejournal.com/"
-            }
-          ]
         }
       ],
       "date_follow_up": [
@@ -10138,6 +9015,11 @@
           "url": "https://www.infineon.com/press-release/2026/infpr202611-035",
           "title": "Infineon to complete limited Share Buyback Program serving fulfillment of obligations under existing employee participation programs",
           "reason": "추정 근거(body_text)만 확인됨"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY21ueGd1bzZvM00tWDNLZzJuREtUajBHemxTV2xkcEpUMHZtNUQtb2M0eFA3MEF3SWpaU09YTGswbVdlQ1dWN05PQVV6ZFdrYzJSM1Q1WmxkR2dFV2d5U09xTzNhdkprRm9DRlNBWk0tRlpUUk1aczNHREZiQjQ4YUpITl9pVDFzbW5TQVdRcnI5cnNsZk5XcFM2VUR2dktqekpCVw?oc=5",
+          "title": "Infineon Introduces 4Tx/4Rx CTRX8144FS Radar Chip for Advanced Automotive ADAS - ELE Times",
+          "reason": "게시일 근거가 서로 어긋남"
         }
       ]
     },
@@ -10155,25 +9037,12 @@
     {
       "company": "Bayer",
       "monthly_articles": 12,
-      "needs_review_articles": 1,
+      "needs_review_articles": 0,
       "date_pending_articles": 1,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "no_body"
-      ],
-      "follow_up": [
-        {
-          "title": "Bayer Pays $3.25 Billion to Partner With Hansoh, Secures Global Rights to EGFR/c-Met Bispecific ADC - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ReHVBM2pvVEZNdEFQdTNzNEo5YmtxQTBwN2l0SUxrR2JXUzQyMkhwTE82ZjVQTW1tYVY1OTJXaGhoZzFQeS1LY2tiMzZ6VVNDMWZCeVdrc0pkYUlJZm9YUllEc1Uzb2htUUpLV1pvVkk0emwtYUE?oc=5",
-          "publishers": [
-            {
-              "publisher": "BigGo Finance",
-              "home_url": "https://finance.biggo.com/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": [
         {
           "url": "https://www.bayer.com/media/en-us/preview/2c3b85df05117bc879a33f262b1bc07b",
@@ -10191,7 +9060,7 @@
       "status": "incomplete_evidence",
       "reasons": [
         "collection_incomplete",
-        "needs_review"
+        "summary_failed"
       ],
       "follow_up": [
         {
@@ -10240,13 +9109,12 @@
     {
       "company": "BASF",
       "monthly_articles": 13,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 2,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "needs_review",
-        "no_body"
+        "needs_review"
       ],
       "follow_up": [
         {
@@ -10256,16 +9124,6 @@
             {
               "publisher": "C&EN",
               "home_url": "https://cen.acs.org/"
-            }
-          ]
-        },
-        {
-          "title": "Hyundai, Kia and BASF design concept seat for dismantling - Automotive World",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYmFOWFk1cnh4WDBRbTd0Y1BRMlhhekk5TTRBTzdSSm85WlZTenZXNzdwOWxiMzF0SGZpT2tKUDdyVXQzZjE0M3FOcTBwV1pDRnlHY2JTQ0Fib2hZaHdIY2oycVgzR2twRTBUdmlrMmdNTFBfQmdZR19lVmZHY0l6eFpHSW01aTFBWENfdFJ6c1NtSWQ2M0djNVJ3?oc=5",
-          "publishers": [
-            {
-              "publisher": "Automotive World",
-              "home_url": "https://www.automotiveworld.com/"
             }
           ]
         }
@@ -10286,25 +9144,12 @@
     {
       "company": "Evonik Industries",
       "monthly_articles": 12,
-      "needs_review_articles": 1,
+      "needs_review_articles": 0,
       "date_pending_articles": 0,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "needs_review"
-      ],
-      "follow_up": [
-        {
-          "title": "Evonik Sees More Buyer Interest After BASF’s Failed Takeover Bid - Bloomberg Law News",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNUT2thazJZVmlBZ3FralhmRU93b1V4VmZ4M3E4QTlZNEhzcnhQVDVBams1aW9HS3JYZFUzLS1pRmMzYk1ranJidld0d0xXMVVYc3JXamZDVUx4LUhKZ2NRV2l6bHgyVmtaR2tpTXFSTW5FYlRzQzFCU0Y5OWV6dEJJd1BfSmVBX01fRXFpM1puTjkyQndHV1NvbVI1NFd3bjFwMUc2d1RCSTRYQ3VDOUhITXNwdFFxdWc?oc=5",
-          "publishers": [
-            {
-              "publisher": "Bloomberg Law News",
-              "home_url": "https://news.bloomberglaw.com/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": []
     },
     {
@@ -10527,8 +9372,8 @@
     },
     {
       "company": "Syensqo",
-      "monthly_articles": 6,
-      "needs_review_articles": 2,
+      "monthly_articles": 4,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -10537,16 +9382,6 @@
         "needs_review"
       ],
       "follow_up": [
-        {
-          "title": "Orica chasing $1bn Belgian target - The Australian",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWHZsLXctRGJQdHV0SUFjTzh2b0wtS0U4U2JTdFdqVjVfaWVlRFJYV2lIdmhMMExvLUs5LTlCT3QxNFpJYk1MaXNfdFRhSXl1dWd1NEZCeHR4X1BMY25KaHUzcDIyc0hDZElBdHpuV29nTV9YRkNXQmpMcVQ4dXZEaU5DTUFWM3R6UkJNMC1PRFBROHUyRzFnamZSUGZuQVNZTGotODVZdUQ1Rkp3eHYwRG1ZVHBtcE9Bd2RfTmp4ampFMURmYjA1VjA4QldwdXkzSk5weWd5V2w2dTJvR29iYVF0MVkwbFd6d1V0YjAtX1drSGtPbU1MWWczenh5TkxzeU5uQ2pmVQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "The Australian",
-              "home_url": "https://www.theaustralian.com.au/"
-            }
-          ]
-        },
         {
           "title": "Orica in the bidding race for Syensqo’s Technology Solutions unit - International Mining",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT05rUmFMbmFDeGVGUkNsUzQ3a09VUVBQN3YyanJBbEJBa0Y3QXJheHIwcnU3eFczbHBWZnc5VEhDQnJVUWRtMXZ6M0xMeHBkcnlOc2hzNE9kYUNBSHZWZVphNEFCY1BHd2pnN3pHMmkzemgzcHJtQkdJQTYwNEZSSURkUW05M3h0c1J2ZnRpdk5hbjk5bVY3a0NZRTVveXc?oc=5",
@@ -10598,7 +9433,7 @@
     {
       "company": "ABB",
       "monthly_articles": 11,
-      "needs_review_articles": 3,
+      "needs_review_articles": 2,
       "date_pending_articles": 3,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -10614,16 +9449,6 @@
             {
               "publisher": "Forbes",
               "home_url": "https://www.forbes.com/"
-            }
-          ]
-        },
-        {
-          "title": "ABB announces continued expansion in Selmer - Tennessee Municipal League",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFaTFVUXhKREFNcFd1NTZ3amdLbXUxRHpnS3U0d1BmMVNYRkU4RWlmNDhIOWdDU084VXJxaU1CN2RwWk5iUEdJOERTUENYck41aFV1QWlRQU5SbnJwaTIxUk5KbUwyQWpCQTk0eGRIV19UYzdSMUZ6UGZ0V3Y?oc=5",
-          "publishers": [
-            {
-              "publisher": "Tennessee Municipal League",
-              "home_url": "https://ttc.tml1.org/"
             }
           ]
         },
@@ -10703,7 +9528,7 @@
     {
       "company": "Siemens-Gamesa",
       "monthly_articles": 16,
-      "needs_review_articles": 8,
+      "needs_review_articles": 6,
       "date_pending_articles": 3,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -10722,16 +9547,6 @@
           "title": "Analyst Presentation Q4 FY2026",
           "url": "https://assets.siemens-energy.com/dam/991522b0-f8bd-4c08-bc2a-b4ff00538589/2026-11-11_Q4_Analyst_presentation_final_-pdf_Original%20file.pdf",
           "publishers": []
-        },
-        {
-          "title": "Green Volt signs deal with Siemens Gamesa for offshore wind turbines - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2dwWE5GMGtLU09xdjc1dHpYYWY5Q21CcTdLYVpsUFFoT0JScTAxR2dwRHZNMjFxWjJhWE05c0k0SE10MTJWcVZmaW1Rb1lvY0lxS3Bfc0F2M0g3NjlFWG5qWkRncVJmaW9SaXJLQnBwSDMxRE00ZE5zU1I3bmpWUUVmVnpMZVVGVlFzdi1QZw?oc=5",
-          "publishers": [
-            {
-              "publisher": "Yahoo Finance",
-              "home_url": "https://finance.yahoo.com/"
-            }
-          ]
         },
         {
           "title": "Green Volt reserves 28 Siemens Gamesa turbines for 'world's largest' floating offshore wind farm - BusinessGreen",
@@ -10760,16 +9575,6 @@
             {
               "publisher": "Renewables Now",
               "home_url": "https://renewablesnow.com/"
-            }
-          ]
-        },
-        {
-          "title": "Zeevonk offshore wind farm in Netherlands selects Siemens Gamesa for turbine supply - Construction Review",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRIQkhUaVpLbkIyMVFlQWhMMDZZV3B2QTkxa05QY2lDYmxNWHVCOUhTN0NRX3U3eUNoVXhkbW5pclVpbXViR2tNa2gxUEgzd0hiUmRiRUY5Y1lnVUpuWkl2RkNERF80Y2Yzcmc4ZVdmSVZBYV9xTWd4QVFoZzNTNlpaemQzZ0k1UGEySjRKSWhoTTlSTWg5MkRaTE9ua3RmeHFOS091NjFlOEFHQlpYVUZWbEpUZzh5ZUpkSHN5bVI2OVJBcVpWTA?oc=5",
-          "publishers": [
-            {
-              "publisher": "Construction Review",
-              "home_url": "https://constructionreviewonline.com/"
             }
           ]
         },
@@ -10805,7 +9610,7 @@
     {
       "company": "Renishaw",
       "monthly_articles": 9,
-      "needs_review_articles": 3,
+      "needs_review_articles": 2,
       "date_pending_articles": 2,
       "deferred_articles": 1,
       "status": "incomplete_evidence",
@@ -10819,16 +9624,6 @@
           "title": "annual report 2026 147871",
           "url": "https://www.renishaw.com/resourcecentre/en/download/annual-report-2026--147871",
           "publishers": []
-        },
-        {
-          "title": "Green space, greater value: How conservation strengthens property investment - Bizcommunity",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREVqNVZCOGdsRkJNaDJrc1ZuSGtqWTBTZ1lXa1lXUnlVY19ONUZnVU1yS3k1cFlRS1ZmaDJwNzZmXzlTWnBQdk1mRlBPNUtPQ2J3ZFlsRkM3R3JDX19BTkNLZkZvdnhKZzkwZHV1dVgwRklhWXN1dVhORS1KN3AxQXNlNTZGcnd2NDBWOFpNYlFjU0RreDltTzY4NElXc3VUMXlISVh6VnYxX1R0RERwYVhRSmwxMWhydXZV?oc=5",
-          "publishers": [
-            {
-              "publisher": "Bizcommunity",
-              "home_url": "https://www.bizcommunity.com/"
-            }
-          ]
         },
         {
           "title": "Miskin at 15: Renishaw marks milestone with major site expansion - PES Media",
@@ -10897,24 +9692,14 @@
     {
       "company": "Rio Tinto",
       "monthly_articles": 18,
-      "needs_review_articles": 3,
-      "date_pending_articles": 3,
+      "needs_review_articles": 2,
+      "date_pending_articles": 4,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
         "needs_review"
       ],
       "follow_up": [
-        {
-          "title": "Can lithium mining take off in Europe? - C&EN",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "C&EN",
-              "home_url": "https://cen.acs.org/"
-            }
-          ]
-        },
         {
           "title": "Rio Tinto clears $144 million Resolution Copper investment months after court dispute - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb3VyVkZ2MEtDeWhiQy1BdERhSUNUN3Z3aGdCWUYzRzdZM3g5LXR4RG41NFBENnd0SmlrUF9rNnFvYmxCZUY2YUdfR1R6YTJQYV8tbVhNWjgzYmY0VDVCTDcybDVIaWFKamUycUhLT0FqWllGWVlyRGZrc3psQS0tTU1jcVhvdHBTWTFQeFJ3V2NlTzRoY2dYWWI2VDBkM3BXWXMxXzlReURBdGpBOEo3SHNsMm5wb1A1d2x5eXFsTWtNVFgyWkVwTVRMWWJhY05vcUZyLXJ3SFZUZElvYks2SnhUWVVPNkhYMEE?oc=5",
@@ -10951,6 +9736,11 @@
           "url": "https://www.riotinto.com/en/news/stories/how-aluminium-is-made-and-why-it-matters",
           "title": "How aluminium is made and why it matters The journey from red rock to the metal we use every day",
           "reason": "게시일 근거가 전혀 없음"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa01nb3B6SjJnSXo3ZzJDOXVMWlNsdm9VT0RzTjFFRGd6ankwc2U4OUtKMkwxWHVOZVphUU1sMFd2cFRPR2M2eF9ITG1qQldvbkQ5WTdIZjcycGlaNi1fT1NIc2VLMjN2eVhfQ0FZdlVZTE1NSWhnbUJIY1Ntd3hETm5DRVl5SzVQVHRzbGhuSmlCRVlYUFNmdlM0SQ?oc=5",
+          "title": "Can lithium mining take off in Europe? - C&EN",
+          "reason": "게시일 근거가 서로 어긋남"
         }
       ]
     },
@@ -11002,7 +9792,7 @@
     {
       "company": "EVG",
       "monthly_articles": 8,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -11017,16 +9807,6 @@
             {
               "publisher": "Adelaide Now",
               "home_url": "https://www.adelaidenow.com.au/"
-            }
-          ]
-        },
-        {
-          "title": "Advanced Packaging for Quantum Computing - Elektronikpraxis",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNalp6MFBYV1FJd01RbEVUZlZ5b3laV0g1bngtaWY0M3JHcE5jM3lPNmtydko3b05vNHBKc29PSDY0SlZvUV9vVFkwUFh2M0F4X1F1YjZzTEs4MGh0ak5URTJiNm5TYjJBYTlTVXZVUDZBaDhWUWRFZS13T0ZQZk1QbVdEUExRTVRycnBFYjJxcXEtRVU5MzJGbUhMUmVpWFdOOHNuUUxPMUxZT1E2?oc=5",
-          "publishers": [
-            {
-              "publisher": "Elektronikpraxis",
-              "home_url": "https://www.elektronikpraxis.de/"
             }
           ]
         }
@@ -11071,7 +9851,7 @@
     {
       "company": "Veolia",
       "monthly_articles": 8,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -11089,16 +9869,6 @@
               "home_url": "https://www.presidency.eg/"
             }
           ]
-        },
-        {
-          "title": "Veolia Accelerates Its Growth-Focused Portfolio Transformation With €570M in Divestments Already Signed in 2026 Under Its €2bn Plan - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQV1d1cDhXZHN5MFFjLVRIbGpLSU1GcUhaWnk1NmNnVVpmRmRqS2NlYzgzNjdOUWJ2a0xub0dZVlhOb2FtV3JGV28xTWhMaUdUbkhoNF8tbE9MR2dEX2Jyc1U2WUlLZmJ3b3R0Ym9OQ2RGTmNqdU8xYTlmemdZdjhLZWtvTUJkOHBmUUlxbElnaXJZY3ZKTDNHMFM2c09COVRocDc2SVhoTEF5T2JR?oc=5",
-          "publishers": [
-            {
-              "publisher": "Yahoo Finance",
-              "home_url": "https://finance.yahoo.com/"
-            }
-          ]
         }
       ],
       "date_follow_up": []
@@ -11106,26 +9876,15 @@
     {
       "company": "Airbus",
       "monthly_articles": 9,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
         "collection_incomplete",
-        "needs_review",
         "no_body"
       ],
       "follow_up": [
-        {
-          "title": "Ex-Change Parts expands Airbus Helicopters partnership - AviTrader Aviation News",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcUt3SE1GaUl5dzMyaVc4R2oxSDQ1dUVUbVB6RkJCeHVpYWFUd2tCUk5GaE5yX0VPWDJZN3FsVnBvMTR2UHpWOTJ3ckFGaDk2SExhMkxna0NBcUswUEFlQVFtODZWOEFLUElqUVpIc1pQak9jenI0NHlNcnE5QUpsMTVpMTkwM1U2SmtzMWFJUElJUQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "AviTrader Aviation News",
-              "home_url": "https://avitrader.com/"
-            }
-          ]
-        },
         {
           "title": "Press Release: Cathay orders 14 additional Airbus aircraft - Runway Girl",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeUd5MFgxaWtPeXg3WTF1eldYS3JSYzgzaE5nTXZIRTlhd09FUUtyMm95YXBGTWVLN3RNTl9mOFZKWFU1MTZRSFM4S1ktdC1MWmc0TWxsMzlHMjFETWN2T1J4SjZYYzA3N1pIOU85Snlfd3JYVmROUFM0ano2bnpCeUtlQkxQemZVOVE?oc=5",
@@ -11142,36 +9901,16 @@
     {
       "company": "Safran",
       "monthly_articles": 12,
-      "needs_review_articles": 4,
+      "needs_review_articles": 2,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
         "collection_incomplete",
-        "needs_review",
-        "no_body"
+        "no_body",
+        "needs_review"
       ],
       "follow_up": [
-        {
-          "title": "The first hybrid electric aircraft designed entirely in Europe. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdzk0X1BSZExiZXVVSEFhM2FyNGg0SW85MVNpbE0zRmd6SC1sWm5BemZkOGMxZmZNdF9NRl9icW8tVVo1dTY1c2xMRDVkVURJX3RFNUFVWUV2elRodkRQX0Z5dWs4UTNPRzQ1LTh4VTRfVXBKSjU0NTFBTTJVSDR4LWQyMWpqbTN6eGpqdEJTNVNSeU9V?oc=5",
-          "publishers": [
-            {
-              "publisher": "Vietnam.vn",
-              "home_url": "https://www.vietnam.vn/"
-            }
-          ]
-        },
-        {
-          "title": "Tata, Safran to develop complex rotating parts of CFM LEAP engine - Defensehere",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbk5KSmFpbldvdDJHSjlfVlBYOW5PS0ViZG1ENW1DYUxvdnRYNWFDbVQzWk9GeE5wVEZvQnVNR0VNcUN3UWg4dlo5RmF1TW1wX3dWMHFFTERsRzNlYTJOaHFwVUhiZTNncVdkU2lBZER2OVA4VzdLakRNSXVfVzRIWjRtYl9jQXNFdFFoSXpNSFpjaEpCQjlZ?oc=5",
-          "publishers": [
-            {
-              "publisher": "Defensehere",
-              "home_url": "https://defensehere.com/"
-            }
-          ]
-        },
         {
           "title": "Safran and UVAD Technologies are joining forces to power the Falcon, a new-generation supersonic UAV - Safran",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT2ZITlNUQ3BHZnlGLWZzSkRaUGFRVXltbnNib1prLTVFZ1pqQlhSaEdFVldEb0Y1LW9HZVF2THp0NktiZnF0Y05IRk5yTjhGMXRmSzI1TFdSNGdiYlpNUkxwdEtMZUs0cWRHem9oOVMzblFkZXpQVjVuQmV5R3JLcl8wUmhLY0RweEdRb2lla1BHdm5aeW9ZM0tFNFFuS3Z0TTNQNlNpcS1GR1c0Yi0xc0loSjk2NGhGcVR5dmFJZFBBNWloejRXNWthdUVJbVVQaURacDYzNA?oc=5",
@@ -11198,7 +9937,7 @@
     {
       "company": "Air Liquide",
       "monthly_articles": 8,
-      "needs_review_articles": 7,
+      "needs_review_articles": 6,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -11255,16 +9994,6 @@
             {
               "publisher": "Air Liquide",
               "home_url": "https://www.airliquide.com/"
-            }
-          ]
-        },
-        {
-          "title": "Hyundai Motor, Air Liquide China partner on hydrogen mobility - The Korea Herald",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WeldoNnpjOXFUcWlHWHpkcVd4NjNra2JpNVVyWkE2eVFhcmFJTDNsdnZSa2szaTI1NEU1NVUxVUdfcEswWG1IOHdKUnFDbmM1Y3BwcGIwbw?oc=5",
-          "publishers": [
-            {
-              "publisher": "The Korea Herald",
-              "home_url": "https://www.koreaherald.com/"
             }
           ]
         },
@@ -11337,12 +10066,12 @@
     {
       "company": "Hitachi Metals",
       "monthly_articles": 5,
-      "needs_review_articles": 5,
+      "needs_review_articles": 2,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "no_body"
+        "needs_review"
       ],
       "follow_up": [
         {
@@ -11356,26 +10085,6 @@
           ]
         },
         {
-          "title": "YODOKO agrees to sell steel roll business to Proterial for ¥1.5bn and plans to exit rolls - Tokyo Brief",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVzlScy1XTm1ZZGtfX1N5dHhUNTR4NkhsOVpFbEdlM0plYmtublJRU0p6UWM5c1NJcTdJcTB0QTJwX1p5X1dSQ2hTUU55TEpQdkY2X2RMLXIwSnpEN2ZvckJUV3ROYm5LY3c0aEFuc093ZHJnU1A2amVTRGJtVHBqTGRhRnoxTjdHTEkwQXdJWQ?oc=5",
-          "publishers": [
-            {
-              "publisher": "Tokyo Brief",
-              "home_url": "https://tokyobrief.com/"
-            }
-          ]
-        },
-        {
-          "title": "YODOKO Announces Steel Roll Transfer to Proterial, Roll-Business Exit - TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0hYOGtWSmVHdXNCZkx1Wm1sMDR1Z19GSU9XalMxSWhTd096b2ZlY3pnLWdWd3NqVTlfNWN0aUZsRFRKU0RYdVdMdDJmU1BKaU9tUVluNkxlbkh5eGlCUlFXU0xaMDQ4aVlqT0wzTThvMnNUeW1QbTh0YVo2MWNidmpWX1NFWjEtNkFqYnhSdjdXZGpqUGU3U3laaWFkS2RoSS02UkNTN29kdGVwWThrbklPRDd4UTM0bFdONw?oc=5",
-          "publishers": [
-            {
-              "publisher": "TipRanks",
-              "home_url": "https://www.tipranks.com/"
-            }
-          ]
-        },
-        {
           "title": "Rare Earth Stocks Buy Hold Avoid 2025 Guide - Rare Earth Exchanges",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCVDhNeXFoU1ljdll2Q2Z4YnBRUlRIUk9jTFl5MURTMUxKWmVWdFdMeW9jS2tPYnh4bXNLRF9mbDh4a3c5ZUNnR1VsanJsajE4S0Z4cmJqVEFNc0xMdlVNRHdreHhyRWVBOURaZktzS2ZZT2I1LWdqWA?oc=5",
           "publishers": [
@@ -11384,23 +10093,13 @@
               "home_url": "https://rareearthexchanges.com/"
             }
           ]
-        },
-        {
-          "title": "AP Seeks Stronger Japan Partnership in Skills, Green Energy and Industrial Growth - Deccan Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTzFDOXQ2VkF6aVRTOFp2eUxwVVY0X0ZkVkMwSmtSYTRLb1ZwVnR6X3BTYjBiM1pSanJSNXN3WVkyZXpGMWctcEJPdFAxZlVQVDBTRzNxNE5ETmtGdWlUSXMxblpIdGEzM3FKMnM2el9tWGdHSjN3NWdSNVNMY2FDYUxwNmdxQmpOcVB3cVkxN0NzWVVYLXZvSVBoYXlld19mdU82Q2w1OGFwbjBzRGJRQk9DX2dfclBIVVFpOWpJU3JZX3pKTjU2MjA3MkRCdDdMckRuMXlyeVN1anR6Z0hGeGZfMnRtZGRQNFlyUnRn0gHzAUFVX3lxTE5LRnJRQUNCWDZNaHJzQV9SallJRlkxZlhOaXpMRHAwaWRRNjRHQlppN2VEV09KeWM0VmU3MWdIOTZHVTg4bGszampuT2kzb0g0NFRjZWE2c2R0ckFDQ0FfcHNpSTJYNTlJS3hTT213OHAwbHdCTEFxeVlGZHRhS0tKdjR6SWZpVlExbmd6TjhaWmVJRzc4VTltZkRCMTdlcndPOHpQeHRwZGRMdkU5SXE0NGZHVDFacVJLZFNOcGk0aVJJOHNNQXFkeC1ZWklTUks0Qy1aV2JkRFZhVDlzbmJBR2tTZmZKWE5lR1UydVg1cHNrdw?oc=5",
-          "publishers": [
-            {
-              "publisher": "Deccan Chronicle",
-              "home_url": "https://www.deccanchronicle.com/"
-            }
-          ]
         }
       ],
       "date_follow_up": []
     },
     {
       "company": "Toppan Holdings",
-      "monthly_articles": 8,
+      "monthly_articles": 7,
       "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
@@ -11410,12 +10109,12 @@
       ],
       "follow_up": [
         {
-          "title": "Japan FinTech Observer #191 - Medium",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5pT29mUFVhbEFzNUFXOEs1SmN3TjJldnFjQXRfLXhiWVN0SURxN3QxcXViTlFmVXBxa25NVFpJcURhNGZmX0pnT1F0TWZGTS1TbmFrSmJfazI3Vi1EaTVzcFBmSU8zaTZJTncxbGp0Z2dtN05Dd1Q2S2h5eW4?oc=5",
+          "title": "AST completes Singapore's first high-end FC-BGA substrate facility to meet growing AI chip demand - Singapore Economic Development Board (EDB)",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaVVCWXBKT05SWHR6a0hmMnkwRmtUT2ZDUUx6STdDWjZsSi1BOFhXYjBSVW0xc2NWdUFWNVJHN1BIaFFHNVc4cV9OQkRwRkRXN3hRenExbEhvdGZCeXJ6eUlPWW9XUzhqV0tXdElLQmFfaGNYYnp2VUpsQjFwTmUwV0dyaFpybTVFOVhNc01YV1ptR3hqTms2aVRPbDlBdHdsa3BldlhQTjBfcFJEMVl1TnBkR08za1hYX3ZZMmFjamJNMWRIT1JZY20zSEh4TFp1dGtqTm1n?oc=5",
           "publishers": [
             {
-              "publisher": "Medium",
-              "home_url": "https://medium.com/"
+              "publisher": "Singapore Economic Development Board (EDB)",
+              "home_url": "https://www.edb.gov.sg/"
             }
           ]
         }
@@ -11425,20 +10124,14 @@
     {
       "company": "Nabtesco",
       "monthly_articles": 14,
-      "needs_review_articles": 2,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "summary_failed",
         "needs_review"
       ],
       "follow_up": [
-        {
-          "title": "FY2026/12 Q3 Results Briefing Web-conference Material",
-          "url": "https://www.nabtesco.com/en/news/20261113-18973/",
-          "publishers": []
-        },
         {
           "title": "What comes after AI? Robots? - marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRzJwLWVHTGZ3QnpKVk9Fang3RkttVzhlQU13NXVDek1XbXBfWDZqRVZ5bm0xNlN2UFE4a09DS3ZUQTBEQkI2TFF2NXh2bjVkVzNIeEJrSzlfZ2hXTDhpWFhFUWREeWwwUjR2Nk1xQmstUUdQZ1V2ZWxZbGIxdTFfNExJYzFxdw?oc=5",
@@ -11481,7 +10174,7 @@
     {
       "company": "JSR",
       "monthly_articles": 13,
-      "needs_review_articles": 6,
+      "needs_review_articles": 4,
       "date_pending_articles": 3,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -11507,26 +10200,6 @@
             {
               "publisher": "C&EN",
               "home_url": "https://cen.acs.org/"
-            }
-          ]
-        },
-        {
-          "title": "Deal round-up: SoftBank and Grab’s AI tie-up; Mitsui Chemicals’ JPY1.84tn JSR deal and more - FinanceAsia",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPME1JMHFhSnF3R3hRRFZmbE1tSFJNWU9TYUlySHVmSUY4VUNSRkl6X3RGS1NDSURjLXV5akYzS252SVBTMFNJODV2MVMwSmJqeEdUZTFJUWhPVGhGbWZLbzFjN21UQnpxWGxvSElvVHl4Z1lpMDlQVUFGYUROWEZubDNpWElQamlHa19vM0xiRGVmUFNLbDJoNkFEbEJVVkFpSWZEMlVkZWc0c2h6OWdyZzhmaU1aWXh0UV9JRw?oc=5",
-          "publishers": [
-            {
-              "publisher": "FinanceAsia",
-              "home_url": "https://www.financeasia.com/"
-            }
-          ]
-        },
-        {
-          "title": "[News] Mitsui Chemicals Eyes Record $8.2B JSR Acquisition to Expand EUV Materials Business - TrendForce",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVjRJOWtlM3FQUFFYUzl6QlJ0eFBuamllWWVmVi1GV2dvaUV2YjU5NFllNks0R0JuajY2M1N3V0hqT3Q2MjlETkRLNjlRS0N1OHJiZjljWUcxV0R0RjRyZ1FZekVPSDJtbVhadEhscTlFenRjY1VPcGFtZkFvYkJLamNHZXdzVHE3VnFLeWE0c2FDSzNTOU1zYWlGVjZJRWtRUlZQcjRhUjlFbzdLcURuNWdieUt5azBwWldfS0hxVWJ1eFY1ejh6Wm9RMA?oc=5",
-          "publishers": [
-            {
-              "publisher": "TrendForce",
-              "home_url": "https://www.trendforce.com/"
             }
           ]
         },
@@ -11562,25 +10235,12 @@
     {
       "company": "Shin-Etsu Chemicals",
       "monthly_articles": 5,
-      "needs_review_articles": 1,
+      "needs_review_articles": 0,
       "date_pending_articles": 1,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "needs_review"
-      ],
-      "follow_up": [
-        {
-          "title": "China Rare Earth Patents and Export Controls 2026 - Rare Earth Exchanges",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vSFVGU1hTM2wwRzU4WjlpbUhndTQteUlCbzR4VEJ0SmlNQTFLZ00wTXZYUnQtSVdxRENnXzJUX0JTcXJ3ckJrdnNwVzZBa3JxcVpGeTdBZ3pfakhxWDFCZ3NaT1pPM1NHTFVjN2thX3YzeU5t?oc=5",
-          "publishers": [
-            {
-              "publisher": "Rare Earth Exchanges",
-              "home_url": "https://rareearthexchanges.com/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": [
         {
           "url": "https://www.shinetsu.co.jp/en/ir/ir-data/ir-briefing/",
@@ -11621,7 +10281,7 @@
     },
     {
       "company": "Tosoh",
-      "monthly_articles": 4,
+      "monthly_articles": 3,
       "needs_review_articles": 0,
       "date_pending_articles": 0,
       "deferred_articles": 0,
@@ -11667,26 +10327,18 @@
     {
       "company": "Sumitomo Chemical",
       "monthly_articles": 10,
-      "needs_review_articles": 1,
-      "date_pending_articles": 2,
+      "needs_review_articles": 0,
+      "date_pending_articles": 3,
       "deferred_articles": 0,
-      "status": "incomplete_evidence",
-      "reasons": [
-        "needs_review"
-      ],
-      "follow_up": [
-        {
-          "title": "Sharda Cropchem vs Sumitomo Chemical India - Univest",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcV9jTDJUSVRzUkJmSDBKckpvV1dmYzRtU3RSN18yanZnMjdhNy1xX2RnYzQ3bXBTYUptbUY2UVR2VkNYS2lHYWd2Tkl4ejVNRHlFRWQ1cjZRM2ppV3hlaHRBbElqTGJGbnBLd0FCYzVGbnNGeklBazROWENiUjQ5dFBCUUM?oc=5",
-          "publishers": [
-            {
-              "publisher": "Univest",
-              "home_url": "https://univest.in/"
-            }
-          ]
-        }
-      ],
+      "status": "reviewed",
+      "reasons": [],
+      "follow_up": [],
       "date_follow_up": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcV9jTDJUSVRzUkJmSDBKckpvV1dmYzRtU3RSN18yanZnMjdhNy1xX2RnYzQ3bXBTYUptbUY2UVR2VkNYS2lHYWd2Tkl4ejVNRHlFRWQ1cjZRM2ppV3hlaHRBbElqTGJGbnBLd0FCYzVGbnNGeklBazROWENiUjQ5dFBCUUM?oc=5",
+          "title": "Sharda Cropchem vs Sumitomo Chemical India - Univest",
+          "reason": "게시일 근거가 서로 어긋남"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd2lfdTFFSF9HWks2R2IzN2YxaDJTcGNmX05CbkVFUjJsa1lWR2RSY2dsUGo0a3lHemwzYkZTcEN4UHBsMkZUUGh0dEJKVDh1VTBiMGZ1TXI3eUdvdW5NNXVXUDluSEdhcndva21sQ0xocEVYdE82cHZGeG80VWlUb0YzN2QxeVE4RUE?oc=5",
           "title": "Sumitomo Chemical India Share Price Forecast to 2030 - Univest",
@@ -11702,39 +10354,18 @@
     {
       "company": "Asahi Kasei",
       "monthly_articles": 12,
-      "needs_review_articles": 4,
+      "needs_review_articles": 2,
       "date_pending_articles": 6,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "needs_review",
-        "no_body"
+        "needs_review"
       ],
       "follow_up": [
         {
           "title": "/content/asahi-kasei/us/en/fragments/news/news-fiscal-year",
           "url": "https://www.asahi-kasei.com/fragments/news/news-fiscal-year",
           "publishers": []
-        },
-        {
-          "title": "Asahi Kasei and JNC to expand photosensitive polyimide production - ChemEngOnline",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbU1abTdZY09jVE5Wd2VQd3puNHhsZ0xfRmttNms5WktIbHdyMExHalhJTi1NLVVJcjY5TGVSTXQ4c085akxoQl9mZE41bldtcGJXbmVUQzRMU2h3S2lWTG1BemV6MEJKeEIzS1kxb3RVTkZDZnF2cDBtRTdJb0VjUFZZQ1JMeDV6VWtqNlZueTlLazNackdjLU16TGU?oc=5",
-          "publishers": [
-            {
-              "publisher": "ChemEngOnline",
-              "home_url": "https://www.chemengonline.com/"
-            }
-          ]
-        },
-        {
-          "title": "Asahi Kasei Expands Pimel Output With JNC - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzlBLWtjdERUZHBBLXdDb0UzMDdzR3hTTlJua3pldjNmNjN0ZVkzWHNEUUxpUlFTQWx5MXZoZDdNTGhPSjZxUnlaVmJKT2ZOWWwyQlhLSGI1VTZ1Z3JRZTU1SkxlbzhNVHJJMDc4SENtbmdMTXZpNldjUVdxUXR0dUVnOTJEaWJG?oc=5",
-          "publishers": [
-            {
-              "publisher": "Wisevoter",
-              "home_url": "https://wisevoter.com/"
-            }
-          ]
         },
         {
           "title": "Asahi Kasei, Power to Hydrogen Join Forces to Scale Up AEM Electrolysis - ChemAnalyst",
@@ -11783,35 +10414,14 @@
     {
       "company": "Toray",
       "monthly_articles": 10,
-      "needs_review_articles": 4,
+      "needs_review_articles": 1,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
       "reasons": [
-        "no_body",
-        "summary_failed"
+        "no_body"
       ],
       "follow_up": [
-        {
-          "title": "Toray Advanced Materials Expands MLCC Film Capacity by 50% - THE ELEC, Korea Electronics Industry Media",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jR3UzbnlBZk9ZXzkydzRrNW5kUHRnWmtKZENJSHM1THZmVnhwU3NEOGlFVjJFam8zLVFfTC1WaEtvaGVxMGpKWnJjYTFNRnliNGpmREVjaFNaZ2J2MGxteG1lSlBjU3M?oc=5",
-          "publishers": [
-            {
-              "publisher": "THE ELEC, Korea Electronics Industry Media",
-              "home_url": "https://www.thelec.net/"
-            }
-          ]
-        },
-        {
-          "title": "Toray Launches Three Advanced Nanofiltration Membranes for Lithium Recovery, Wastewater Reuse, and Offshore Oil Production Applications - www.ctiweb.co.jp",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNko1aHRCVkRoSnlzOU83aTVzVEVBbWtLVElVOXhwZW53d1cyWjdLREo1RmJoblZlYXlvZW9iQTlVY3dfNk9qdDFqMjR3QUQ1bVFucGZ4WU1VNEhBMlM4TGstdDZ1bEdoRW1jTWlUSEN5SDA2ZzRlSGdiV054NFRTWmhSZ1lvNUNOS1pIMy00eERNNXFoU3p4TlhzUy1lWkFNWU4wZVhLZmE4VEpmcldYRmt1NGpVSm9ta2hadThMT0g5blduYVR0em1TZ0d3cDN0aVZFUmRFaEhFcjRyMENiUUhFNTdCbV9KY25HaXVyLU5Pc1Q1?oc=5",
-          "publishers": [
-            {
-              "publisher": "www.ctiweb.co.jp",
-              "home_url": "https://www.ctiweb.co.jp/"
-            }
-          ]
-        },
         {
           "title": "Toray launches advanced NF membranes for lithium recovery, wastewater reuse and offshore oil - Filtration and Separation",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcDFlQXI5WXphN2t3Rmx6M1BQeXdyOEdlRW40RkpRbEU4cFBpU0h1MDg3YW9XZnhJMG1BdGQ4VWFPNnpuMEw1OEtlMy1nTy1xak1mcnRMY2xYUFkyR3hhSTNSdUJFTVZYc3hkd2ZlbllieUluSDBLVWlEcTQwOVZvRjVaTUFCSjVaRFpmMlRDalNDYzZzWERqT3UtQWhxRk9OaF9BWi1uX0J3Y3RpdURYaEo5NElMczhoWDctR2JoRUxYajU2VE1v?oc=5",
@@ -11819,16 +10429,6 @@
             {
               "publisher": "Filtration and Separation",
               "home_url": "https://www.filtsep.com/"
-            }
-          ]
-        },
-        {
-          "title": "Toray Advanced Materials President Kim Young-seop Receives Industrial Service Medal - THE ELEC, Korea Electronics Industry Media",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JQUZBdjh5RUJRVlh1bXBCNGY1c3R3T0Q3Sk1ldURkMUlSMEtzNXpHTVlhZGFXV3ZKY3VocVhsRWk0eWFKYVB5NGxyMVhXTmJXRnFlTkRrRHhvRG5OYzU3M1N6TFVRRms?oc=5",
-          "publishers": [
-            {
-              "publisher": "THE ELEC, Korea Electronics Industry Media",
-              "home_url": "https://www.thelec.net/"
             }
           ]
         }
@@ -11849,7 +10449,7 @@
     {
       "company": "Shanghai Electric Wind Power",
       "monthly_articles": 12,
-      "needs_review_articles": 7,
+      "needs_review_articles": 6,
       "date_pending_articles": 0,
       "deferred_articles": 0,
       "status": "incomplete_evidence",
@@ -11871,16 +10471,6 @@
           "title": "变更募集资金投资项目公告",
           "url": "https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-11-19/688660_20261119_YF59.pdf",
           "publishers": []
-        },
-        {
-          "title": "Oman, China sign billion-dollar energy investment agreements - Zawya",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSGkwSllqZUR0a3U1Um52Rkw5TjZmSjlkMjNkY0ZFaDl2b1BpdmZUWmxkSU1oX2dac0lDbXE1NWNxSmY3aFRtS3dTakg2b0tnYlAyczdVb2pPbFVYZzZhb1JnZHI4bkhvSDA2NGN2MHgzWm5QLURleVhSeFFNLXRRTnRiQWRvejY4RkNBSEpnVm9zYUJjTUwwdFgwRS0tTDNON3RONEppYnlxblJ4?oc=5",
-          "publishers": [
-            {
-              "publisher": "Zawya",
-              "home_url": "https://www.zawya.com/"
-            }
-          ]
         },
         {
           "title": "OMAN INVESTMENT AUTHORITY SIGNS LARGEST-EVER INVESTMENT PACKAGE WITH CHINESE PARTNERS DURING HISTORIC STATE VISIT - The Malaysian Reserve",
@@ -11918,15 +10508,15 @@
   ],
   "review_failed_articles": [],
   "review_scope": {
-    "articles": 726,
-    "reviewed_articles": 726,
+    "articles": 721,
+    "reviewed_articles": 721,
     "review_failed_articles": 0,
     "adjudicated_articles": 0,
     "wording_fixed_articles": 0,
     "recheck_pending_candidates": 0,
-    "summary_failed_candidates": 2,
+    "summary_failed_candidates": 1,
     "date_pending_investment_rows": 19,
-    "date_pending_business_rows": 17,
+    "date_pending_business_rows": 18,
     "deferred_articles": 13,
     "collection_completed_companies": 58,
     "collection_incomplete_companies": 19

@@ -1,11 +1,11 @@
 {
-  "investment_signal_count": 95,
-  "companies_with_investment_signals": 44,
-  "approved_count": 41,
-  "near_miss_count": 54,
-  "report_signal_count": 34,
+  "investment_signal_count": 119,
+  "companies_with_investment_signals": 49,
+  "approved_count": 49,
+  "near_miss_count": 70,
+  "report_signal_count": 42,
   "date_pending_count": 7,
   "out_of_period_count": 0,
-  "companies_in_report": 21,
+  "companies_in_report": 25,
   "provider": "gemini"
 }
