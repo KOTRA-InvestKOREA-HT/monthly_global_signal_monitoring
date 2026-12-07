@@ -15,6 +15,7 @@ Collect public news, press releases, and IR material for 77 target companies, cl
 - `scripts/report_month.mjs`: the single definition of which month "the previous month" is (Asia/Seoul), shared by the Actions run, the crawl button and the dashboard.
 - `.github/workflows/collect-company-signals.yml`: stage 1 — collect, judge and verify (no report copy, no PDF). The dashboard button runs this with `auto_publish=true`, so a finished judgement starts stage 2; manual runs judge only unless that box is ticked.
 - `.github/workflows/publish-report.yml`: stage 2 — write the report copy for the finished judgement and build both PDFs. Also the dashboard's `발행만 실행` button.
+- `.github/workflows/monthly-schedule.yml`: starts last month's report without anyone pressing the button. On days 1–3 of the month (18:17 Asia/Seoul) it runs stage 1 with `auto_publish=true` unless that month is already published; day 4 only checks and fails if it still is not. `scripts/monthly_schedule.mjs` makes the decision and picks the issue number (last published issue + 1).
 - `app/`: Vercel dashboard and API routes for the `크롤링 수행` button and the web PDF download.
 - `api/report-view-model.py`: the Vercel Python function that computes the report content for the web download.
 - `scripts/extract_pdf_companies.py`: validates PDF page 2 against the canonical list.

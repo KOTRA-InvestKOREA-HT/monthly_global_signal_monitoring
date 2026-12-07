@@ -1,0 +1,73 @@
+name: monthly-schedule
+
+# 매달 초에 지난달 보고서를 사람 없이 시작한다.
+#
+# 이 워크플로는 무엇을 할지만 정하고(scripts/monthly_schedule.mjs), 일은 기존 두 단계가 한다:
+# collect-company-signals 를 auto_publish=true 로 실행하면 판정이 끝난 뒤 그 워크플로가 publish-report 를 잇는다.
+# 대시보드 버튼이 하는 일과 같으므로 두 워크플로와 대시보드의 상태 표시는 그대로다.
+#
+# 1~3일(한국 시간)은 시도하는 날이다. 지난달 보고서가 이미 발행돼 있으면 아무것도 시작하지 않는다.
+# 무료 한도는 하루 단위라, 1일에 한도로 멈춘 판정·문안은 다음 날 실행이 같은 기간으로 이어 받는다.
+# 4일은 확인만 한다. 그때도 발행돼 있지 않으면 이 실행이 실패해 예약을 만든 사람에게 GitHub 알림이 간다.
+# (시작된 collect·publish 는 GITHUB_TOKEN 이 만든 실행이라 실패해도 알림이 가지 않는다.)
+#
+# 호수는 마지막으로 발행한 호수에 하나를 더한다. 마지막 발행이 바로 앞 달이 아니면 짐작하지 않고 실패한다.
+#
+# 공개 저장소는 60일 동안 활동이 없으면 GitHub 가 예약 실행을 끈다. 발행 커밋이 매달 올라오는 동안은 해당하지 않지만,
+# 꺼졌으면 Actions 탭에서 이 워크플로를 다시 켠다.
+
+on:
+  schedule:
+    # UTC 09:17 = 한국 시간 18:17. 1일 오전에 돌리면 미국은 아직 지난달 말일이라 마지막 날 기사가 빠진다.
+    # 이 시각이면 미국 서부도 1일 새벽이다. 정각은 예약이 몰려 늦게 시작하므로 피한다.
+    # 날짜 범위의 끝은 scripts/monthly_schedule.mjs 의 LAST_ATTEMPT_DAY 에 하루(확인하는 날)를 더한 값이다.
+    - cron: "17 9 1-4 * *"
+  # 사람이 직접 돌리면 날짜와 상관없이 시도한다.
+  workflow_dispatch:
+
+concurrency:
+  group: monthly-schedule
+  cancel-in-progress: false
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      # collect-company-signals 를 실행하고, 돌고 있는 실행이 있는지 읽는다.
+      actions: write
+    steps:
+      # 마지막으로 발행한 호수와 기간은 커밋된 outputs/latest_ai_summary_summary.json 에서 읽는다.
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          package-manager-cache: false
+      - name: Decide what to do today
+        id: plan
+        env:
+          SCHEDULE_MANUAL: ${{ github.event_name == 'workflow_dispatch' }}
+        run: node scripts/monthly_schedule.mjs --github-output
+      # 두 단계 가운데 하나라도 돌거나 기다리는 중이면 시작하지 않는다(대시보드 버튼도 같은 때 거절한다).
+      # 같은 동시 실행 그룹에 기다리는 실행이 둘이 되면 GitHub 가 먼저 기다리던 쪽을 취소한다.
+      # GITHUB_TOKEN 이 만든 이벤트는 다른 워크플로를 시작하지 않지만 workflow_dispatch 는 예외다.
+      - name: Start collect-company-signals with publish to follow
+        if: ${{ steps.plan.outputs.action == 'start' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FROM_DATE: ${{ steps.plan.outputs.from_date }}
+          TO_DATE: ${{ steps.plan.outputs.to_date }}
+          ISSUE_NUMBER: ${{ steps.plan.outputs.issue_number }}
+        run: |
+          set -euo pipefail
+          for workflow in collect-company-signals.yml publish-report.yml; do
+            active=$(gh run list --workflow "$workflow" --limit 20 --json status --jq '[.[] | select(.status != "completed")] | length')
+            if [ "$active" -gt 0 ]; then
+              echo "::notice::$workflow already has a run queued or in progress. Not starting another; the next scheduled day checks again."
+              exit 0
+            fi
+          done
+          gh workflow run collect-company-signals.yml --ref "$GITHUB_REF_NAME" \
+            -f from_date="$FROM_DATE" -f to_date="$TO_DATE" -f issue_number="$ISSUE_NUMBER" -f auto_publish=true

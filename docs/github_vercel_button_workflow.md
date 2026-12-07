@@ -42,6 +42,37 @@ PDF builder. Keyword matching does not remove articles from the monthly review q
 Provider/model selection remains configuration; set the same values when comparing local
 and Actions results.
 
+## Monthly schedule
+
+`monthly-schedule` starts the same path as the dashboard button, without a person. It only
+decides what to do (`scripts/monthly_schedule.mjs`) and dispatches `collect-company-signals`
+with `auto_publish=true`; the two stage workflows and the dashboard status are unchanged.
+
+| Day (Asia/Seoul, 18:17) | Last month already published | Not published |
+|---|---|---|
+| 1, 2, 3 | nothing starts | starts stage 1, stage 2 follows |
+| 4 | nothing starts | the scheduled run fails |
+
+- "Published" means the committed `outputs/latest_ai_summary_summary.json` names last
+  month as its period. The publish stage commits that file only after both PDFs exist.
+- The free-tier quota resets daily, so a judgement or copy run that paused on day 1 is
+  resumed by the day 2 run for the same dates, and again on day 3.
+- The issue number is the last published issue plus one. If the last published report is
+  not the month right before, the run fails instead of guessing; start that month by hand
+  with `issue_number`.
+- Runs started by the schedule are created with the job's `GITHUB_TOKEN`, so their
+  failures notify nobody. The day 4 check fails the scheduled run itself, which notifies
+  whoever last changed the `cron` line (GitHub's rule for scheduled workflows).
+- Nothing starts while either stage has a run queued or in progress.
+- The run time is 09:17 UTC so that the previous month has ended in every US time zone.
+- A manual run of `monthly-schedule` attempts regardless of the day.
+- GitHub turns scheduled workflows off in a public repository after 60 days without
+  activity. Re-enable it in the Actions tab if that happens.
+
+The schedule does not look at collection quality. If Google blocks link decoding and the
+report publishes with companies listed in `published_with_retryable_companies`, later
+days treat the month as published; collect again by hand to pick those articles up.
+
 `prepare-report-brief` and `build-report-from-brief` were removed because their
 brief/merge scripts no longer exist. For review without a model API, use
 `npm run report:local` with [the local review instructions](local_report_review.md).
